@@ -1,6 +1,7 @@
-#  A Beginning A Muddle, and An End
+#  A Beginning A Muddle, and An End (SPANISH VERSION)
 
 This is the textbook in-progress for an introduction to proofs class. This course is really the shaping course for any math major.
 
-You can view the book at:
-[Book Website](https://robertvandermolen.github.io/muddle.html)
+A hard working and dilligent student named Ariana Cruz is helping me translate it into spanish
+
+
