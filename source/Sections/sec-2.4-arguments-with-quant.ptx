@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-3-4-arguments-with-quant" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Arguments with Quantifiers</title>
+<p>
+    We have seen in <xref ref="sec-3-1-arguments"/> that 
+    quantified statements can lead to interesting arguments. 
+    For example
+</p>
+<tabular halign="center">
+    <row>
+      <cell>All <m>A</m> are <m>B</m> </cell>
+    </row>
+    <row  bottom="minor">
+      <cell>All <m>B</m> are <m>C</m>  </cell>
+    </row>
+    <row>
+      <cell><m>\therefore \text{ All }A\text{ are }C</m></cell>
+    </row>
+  </tabular>
+  <p>
+    For example "All longshoremen are in a union" and "All unions have dues" 
+    thus we can conclude that "All longshoremen pay dues."
+  </p>
+<p>
+    Next, we have a far from complete list: 
+</p>
+<sbsgroup widths="55% 25%" valign="middle">
+<idx><h>argument</h><h>Universal Instantiation</h></idx>
+<idx><h>argument</h><h>Universal Generalization</h></idx>
+<idx><h>argument</h><h>Existential Instantiation</h></idx>
+<idx><h>argument</h><h>Existential Generalization</h></idx>
+    <sidebyside>
+        <p>
+            Argument:
+        </p>
+        <p>
+            Name:
+        </p>
+    </sidebyside>
+    <sidebyside>
+        <p></p>
+        <p></p>
+    </sidebyside>
+    <sidebyside>
+        <p>
+            <tabular halign="center">
+                <row  bottom="minor">
+                  <cell><m>\forall x\text{ }P(x)</m></cell>
+                </row>
+                <row>
+                  <cell><m>\therefore\text{ } P(c)\text{ where }c\in\mathcal{U}</m></cell>
+                </row>
+              </tabular>
+        </p>
+        <p>
+           Universal Instantiation
+        </p>
+    </sidebyside>
+    <sidebyside>
+        <p></p>
+        <p></p>
+    </sidebyside>
+    <sidebyside>
+        <p>
+            <tabular halign="center">
+                <row  bottom="minor">
+                  <cell><m>P(c)\text{ for an arbitrary }c\in\mathcal{U}</m></cell>
+                </row>
+                <row>
+                  <cell><m>\therefore\text{ } \forall x\text{ }P(x)</m></cell>
+                </row>
+              </tabular>
+        </p>
+        <p>
+            Universal Generalization
+        </p>
+    </sidebyside>
+    <sidebyside>
+        <p></p>
+        <p></p>
+    </sidebyside>
+    <sidebyside>
+        <p>
+            <tabular halign="center">
+                <row  bottom="minor">
+                  <cell><m>\exists x\text{ }P(x)</m></cell>
+                </row>
+                <row>
+                  <cell><m>\therefore\text{ } P(c) \text{ for some }c\in\mathcal{U}</m></cell>
+                </row>
+              </tabular>
+        </p>
+        <p>
+            Existential Instantiation
+        </p>
+    </sidebyside>
+    <sidebyside>
+        <p></p>
+        <p></p>
+    </sidebyside>
+    <sidebyside>
+        <p>
+            <tabular halign="center">
+                <row  bottom="minor">
+                  <cell><m>P(c)\text{ for some }c\in\mathcal{U}</m></cell>
+                </row>
+                <row>
+                  <cell><m>\therefore\text{ } \exists x\text{ }P(x)\vee Q</m></cell>
+                </row>
+              </tabular>
+        </p>
+        <p>
+            Existential Generalization
+        </p>
+    </sidebyside>
+</sbsgroup>
+<p>
+    These will be instrumental to our proofs involving quantifiers shortly! And since we will 
+    attempt to put them in more plain language...
+</p>
+
+<figure xml:id="how-to-quantifiers">
+<p>
+<alert>
+ The How-To's with Assuming quantifiers:
+</alert>
+</p>
+<tabular halign="center" top="minor">
+  <row header="yes" bottom="minor" left="minor">
+    <cell right="minor">Assuming</cell>
+    <cell right="minor">Can do</cell>
+    <cell right="minor">Name</cell>
+  </row>
+  <row bottom="minor" left="minor">
+    <cell right="minor"><m>\forall</m></cell>
+    <cell right="minor">It always works so use it for one that you <em>already have</em></cell>
+    <cell right="minor">Universal Instantiation</cell>
+  </row>
+  <row bottom="minor" left="minor">
+    <cell right="minor"><m>\exists</m></cell>
+    <cell right="minor">Can <em>produce</em> an element it works for and then you can use it</cell>
+    <cell right="minor">Existential Instantiation</cell>
+  </row>
+</tabular>
+<p>
+  <alert>
+   The How-To's with Concluding quantifiers:
+  </alert>
+  </p>
+  <tabular halign="center" top="minor">
+    <row header="yes" bottom="minor" left="minor" >
+      <cell right="minor">Want to Conclude</cell>
+      <cell right="minor">Must do</cell>
+      <cell right="minor">Name</cell>
+    </row>
+    <row bottom="minor" left="minor">
+      <cell right="minor"><m>\forall</m></cell>
+      <cell right="minor">choose an arbitrary one and then show it works for that one</cell>
+      <cell right="minor">Universal Generalization</cell>
+    </row>
+    <row bottom="minor" left="minor">
+      <cell right="minor"><m>\exists</m></cell>
+      <cell right="minor"><em>GIVE</em> an element and <em>then</em> show it works for that one</cell>
+      <cell right="minor">Existential Generalization</cell>
+    </row>
+  </tabular>
+</figure>
+
+</section>

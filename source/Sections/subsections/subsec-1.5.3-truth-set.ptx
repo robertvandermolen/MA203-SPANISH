@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="subsec-2-5-2-truth-sets" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Truth Sets and Predicate Forms</title>
+
+<p>
+    When we are discussing a general universe of discourse we will denote it as <m>\mathcal{U}</m>. We will also often need 
+    to speak of a predicate in general terms so we will use the <em>function</em> notation for predicates. Such
+    as for the predicate <m>x\geq 3</m> we can denote it by <m>P(x)</m>. And thus we can now determine that a statement like
+    <m>P(2)</m>, which is <m>2\geq3</m>, is false.
+</p>
+<p>
+    <idx><h>truth set</h></idx>
+    <idx><h>predicate</h></idx>
+    After setting our universe, we can now talk about the <term>truth set</term> of a predicate <m>P(x)</m>, that is,
+    the collection of all of the elements in our universe that make <m>P(x)</m> true. 
+</p>
+
+
+<example>
+    <idx><h>truth set</h></idx>
+    <p>
+        
+        The truth set for the open sentence "<m>x^2\lt 3</m>" depends on the universe of discourse. When the universe is set 
+        as <m>\mathcal{U}=\mathbb{N}</m> 
+    
+        then the truth set is <m>\{0,1\}</m>. When the universe is 
+        <m>\mathcal{U}=\mathbb{Z}</m>
+        
+        
+        then the truth set is <m>\{-1,0,1\}</m>. If the universe was to be <m>\mathcal{U}=\mathbb{R}</m>
+         then the truth set would be the open interval <m>(-\sqrt{3},\sqrt{3})</m>. 
+    
+    </p>
+
+</example>
+
+<definition xml:id="def-equiv-predicate">
+    <title>Equivalent Predicates</title>
+    <idx><h>predicate</h><h>equivalent</h></idx>
+    <idx><h>equivalent</h><h>predicate</h></idx>
+    
+    <statement>
+        <p>
+            For a fixed universe of discourse, we say that two predicates, <m>P(x)</m> and <m>Q(x)</m>, are 
+            <term>equivalent</term> iff they have the same truth set.
+        </p>
+        <p>
+            We will denote this as <m>P(x)\equiv Q(x)</m>
+        </p>
+    </statement>
+</definition>
+<p>
+    Now let's see an example of this in play with some, perhaps, unexpected results.
+</p>
+<example>
+<idx><h>predicate</h><h>equivalent</h></idx>
+    <idx><h>equivalent</h><h>predicate</h></idx>
+    <p>
+        The predicates <m>P(x): x^2+2x=-1</m> and <m>Q(x):x\lt 1</m> are equivalent in the universe 
+        <m>\mathcal{U}=\mathbb{W}</m>. They are not equivalent in the universe <m>\mathcal{U}=\mathbb{Z}</m>.
+    </p>
+    <p>
+        To see this is true notice that with the universe <m>\mathcal{U}=\mathbb{W}</m> both <m>P(x)</m> and <m>Q(x)</m> have no elements which make it true, that is both of their truth sets are empty. 
+    </p>
+    <p>
+        On the other hand for the universe <m>\mathcal{U}=\mathbb{Z}</m>, <m>P(x)</m> has the truth set of <m>\{-1\}</m> yet <m>Q(x)</m> has the truth set of <m>\{..., -3,-2,-1,0\}</m> and these two sets are clearly not the same.
+    </p>
+</example>
+<p>
+    This next example should work the way you expected.
+</p>
+<example>
+    <p>
+        The open statements <m>R(x):x^2=9</m> and <m>S(x):x=3</m> are equivalent in the universe <m>\mathcal{U}=\mathbb{N}</m>
+        but they again are not equivalent in the universe <m>\mathcal{U}=\mathbb{Z}</m>
+    </p>
+    <p>
+        For <m>\mathcal{U}=\mathbb{N}</m> the truth set for both <m>R(x)</m> and <m>S(x)</m> is <m>\{3\}</m> 
+    </p>
+    <p>
+        Yet, for <m>\mathcal{U}=\Z</m> the truth set for <m>R(x)</m> is <m>\{-3,3\}</m> but the truth set for <m>S(x)</m> is still <m>\{3\}</m>. 
+    </p>
+</example>
+
+</subsection>

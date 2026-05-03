@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-4-1-2-terms" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Terms</title>
+
+    <p>
+        <definition xml:id="defn-divisor">
+            <title>Common Divisor</title>
+            <idx><h>common divisor</h></idx>
+            <statement>
+            <p>
+                <m>\forall a,b,c\in\Z</m>, all non-zero, we call <m>c</m> a <term>common divisor</term>
+            of <m>a</m> and <m>b</m> iff <m>c</m> divides <m>a</m> and <m>c</m> divides <m>b</m>.
+            </p>
+            </statement>
+        </definition>
+    </p>
+    <p>
+        <definition xml:id="defn-gcd">
+            <title>Greatest Common Divisor</title>
+            <idx><h>greatest common divisor</h></idx>
+            <statement>
+            <p>
+                <m>\forall a,b,c\in\Z</m>, all non-zero, we call <m>c</m> the <term>greatest common divisor</term>
+                of <m>a</m> and <m>b</m>, denoted <m>c=\text{GCD}(a,b)</m> iff 
+                <ol>
+                    <li>
+                        <p>
+                            <m>c</m> is a common divisor of <m>a</m> and <m>b</m>
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            every common divisor of <m>d\in\Z</m> of <m>a</m> and <m>b</m> has 
+                            the property <m>d\leq c</m>. (every other divisor is smaller)
+                        </p>
+                    </li>
+                </ol>
+            </p>
+            </statement>
+        </definition>
+    </p>
+    <p>
+        <definition xml:id="defn-rational">
+            <title>Rational</title>
+            <idx><h>rational number</h></idx>
+            <statement>
+            <p>
+                <m>x \in \mathbb{Q} \text{ iff } \exists p,q\in \mathbb{Z}\text{ with }q\neq0 \text{ such that }x=\frac{p}{q}\text{ and GCD}(p, q) =1 </m>
+            </p>
+            </statement>
+        </definition>
+    </p>
+    <p>
+        <definition xml:id="defn-relatively-prime">
+            <title>Relatively Prime</title>
+            <idx><h>relatively prime</h></idx>
+            <statement>
+           
+    
+            <p>
+                <m>\forall x,y\in \mathbb{Z}</m> <m>x</m> and <m>y</m> are <term>relatively prime</term> iff  <m>\forall t \in \mathbb{Z}</m>
+                  <m>t|x</m> and  <m>t|y</m>  then <m>t=1</m>
+            </p>
+            </statement>
+        </definition>
+    </p>
+
+</section>

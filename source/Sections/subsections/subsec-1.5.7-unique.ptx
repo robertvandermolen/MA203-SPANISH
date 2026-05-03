@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="subsec-2-5-7-unique" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Unique Existence</title>
+<p>
+    There is a special case of the existential quantifier, that is used when you want to be very clear that there is 
+    only one special member of the universe that satisfies your predicate.
+</p>
+<definition xml:id="def-unique-exists">
+    <title>Unique Existential Quantifier</title>
+    <idx><h>unique existential quantifier</h></idx>
+    <idx><h>quantifier</h><h>unique existential</h></idx>
+    <idx><h>exists</h><h>unique</h></idx>
+    
+    
+    <statement>
+        <p>
+            For a predicate <m>P(x)</m>, the proposition <me>\exists! x\text{ }P(x)</me> is read 
+            <me>\text{"there exists a unique }x\text{ such that }P(x)\text{"}</me> and is true iff 
+            the truth set of <m>P(x)</m> has <em>exactly one</em> element form the universe. The symbol 
+            <m>\exists!</m> is called the <term>unique existential quantifier</term>.
+        </p>
+    </statement>
+</definition>
+<p>
+    The difference between the existential and unique existential quantifier is the number of elements of the universe that 
+    satisfy your open statement. 
+</p>
+<p></p>
+<example>
+<idx><h>unique existential quantifier</h></idx>
+    <idx><h>quantifier</h><h>unique existential</h></idx>
+    <idx><h>exists</h><h>unique</h></idx>
+    
+    <p>
+        Consider the next two predicates:
+    </p>
+    <ul>
+        <li>
+            <p>
+                <m>P(x):x\text{ is even}</m>
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>Q(x):x\text{ is prime}</m>
+            </p>
+        </li>
+        <li>
+            <p>
+                <m>R(x):x^2=4</m>
+            </p>
+        </li>
+
+    </ul>
+    <p>
+        The statement <me>\exists!x\text{ }(P(x)\wedge Q(x))</me> is true in the universe <m>\mathcal{U}=\mathbb{N}</m> as 
+        the only number satisfying the statement <m>P(x)\wedge Q(x)</m>, that is <m>x</m> is even and prime, is <m>2\in\mathbb{N}</m>.
+        The proposition <me>\exists!x\text{ }R(x)</me> on the other hand, is true for the universe <m>\mathcal{U}=\mathbb{N}</m>, 
+        as the only natural number to satisfy this propostion is 2, 
+        but not true for the universe <m>\mathcal{U}=\mathbb{Z}</m> as there are two numbers, namely +2 and -2 in the integers 
+        which make the predicate true.
+    </p>
+</example>
+<p>
+    The negation of the unique existential quantifier in words is:
+</p>
+<p>
+    Either "everyone doesn't" or "at least two do"
+</p>
+<p>
+    To write this out in symbols we have:
+    <me>
+        \sim(\exists!x P(x))\equiv (\forall x \sim P(x))\vee (\forall x\forall y [P(x)\wedge P(y)])
+    </me>
+    
+</p>
+</subsection>

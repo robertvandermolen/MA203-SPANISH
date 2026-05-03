@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="subsec-2-4-2-important-equiv" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Some Important Equivalences</title>
+    
+    
+    <p>There are a number of logical equivalences that are <em>very</em> important to become familiar with. 
+        We will build some of these truth tables for you, and leave the rest for exercises.
+    </p>
+    <historical>
+        <image source="/images/De_Morgan_Augustus.jpg">
+            <shortdescription>Augustus De Morgan</shortdescription>
+        </image>
+        <p>
+            Augustus De Morgan (27 June 1806 - 18 March 1871) was a British mathematician and logician. 
+            He is best known for De Morgan's laws, relating logical conjunction, disjunction, and negation, 
+            and for coining the term "mathematical induction", the underlying principles of which he formalized. 
+            De Morgan's contributions to logic are heavily used in many branches of mathematics, including set 
+            theory and probability theory, as well as other related fields such as computer science. 
+        </p>
+        <p>
+            *information from Wikipedia*
+        </p>
+       </historical>
+<theorem xml:id="thm-logic-laws">
+    <idx><h>logic laws</h></idx>
+    <idx><h>logic laws</h><h>double negation</h></idx>
+    <idx><h>logic laws</h><h>commutativity</h></idx>
+    <idx><h>logic laws</h><h>distributive</h></idx>
+    <idx><h>logic laws</h><h>absorption</h></idx>
+    <idx><h>logic laws</h><h>DeMorgan's</h></idx>
+    <idx><h>logic laws</h><h>associativity</h></idx>
+    <idx><h>logic laws</h><h>contrapositive</h></idx>
+    <idx><h>logic laws</h><h>Rob's Law</h></idx>
+    <idx><h>double negation</h></idx>
+    <idx><h>commutativity</h></idx>
+    <idx><h>distributive</h></idx>
+    <idx><h>absorption</h></idx>
+    <idx><h>DeMorgan's</h></idx>
+    <idx><h>associativity</h></idx>
+    <idx><h>contrapositive</h></idx>
+    <idx><h>Rob's Law</h></idx>
+    <title>Logic Laws</title>
+    
+    
+    <statement>
+        <p>
+        <sbsgroup widths="55% 25%"  valign="middle">
+            <sidebyside>
+                <p>
+                    <ul>
+                        <li>
+                            <p>
+                                <m>\sim (\sim P)\equiv P</m>
+                            </p>
+                        </li>
+                    </ul>
+                    
+                </p>
+                <p>
+                    Double negation Law
+                </p>
+            </sidebyside>
+            <sidebyside >
+                <p>
+                    <ul>
+                        <li>
+                            <p>
+                                <m>P\wedge Q\equiv Q\wedge P</m>
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                <m>P\vee Q\equiv Q\vee P</m>
+                            </p>
+                        </li>
+                    </ul>
+                </p>
+                <p>
+                    Commutativity Laws
+                </p>
+            </sidebyside>
+            <sidebyside>
+                <p>
+                    <ul>
+                        <li><m>P\wedge (Q\vee R)\equiv (P\wedge Q)\vee (P\wedge R)</m></li>
+                        <li><m>P\vee (Q\wedge R)\equiv (P\vee Q)\wedge (P\vee R)</m></li>
+                    </ul>
+                </p>
+                <p>
+                    Distributivity Laws
+                </p>
+            </sidebyside>
+            <sidebyside>
+                <p>
+                    <ul>
+                        <li><m>P\vee P\equiv P</m></li>
+                        <li><m>P\wedge P\equiv P</m></li>
+                    </ul>
+                </p>
+                <p>
+                    Absorption Laws
+                </p>
+            </sidebyside>
+            <sidebyside>
+                <p>
+                    <ul>
+                        <li><m>\sim (P\vee Q)\equiv (\sim P)\wedge (\sim Q)</m></li>
+                        <li><m>\sim (P\wedge Q)\equiv (\sim P)\vee (\sim Q)</m></li>
+                    </ul>
+                </p>
+                <p>
+                    DeMorgan's Law
+                </p>
+            </sidebyside>
+            <sidebyside>
+                <p>
+                    <ul>
+                        <li><m>(P\vee Q)\vee R\equiv P\vee (Q\vee R)</m></li>
+                        <li><m>(P\wedge Q)\wedge R\equiv P\wedge (Q\wedge R)</m></li>
+                    </ul>
+                </p>
+                <p>
+                    Associativity Laws
+                </p>
+            </sidebyside>
+            <sidebyside>
+                <p>
+                    <ul>
+                        <li>
+                            <p>
+                                <m>[P\implies Q]\equiv[(\sim Q)\implies(\sim P)]</m>
+                            </p>
+                        </li>
+                    </ul>
+                </p>
+                <p>
+                    Contrapositive
+                </p>
+            </sidebyside>
+            <sidebyside>
+                <p>
+                    <ul>
+                        <li>
+                            <p>
+                                <m>P\implies Q\equiv (\sim P)\vee Q</m>
+                            </p>
+                        </li>
+                    </ul>
+                </p>
+                <p>
+                    Rob's Law
+                </p>
+            </sidebyside>
+        </sbsgroup>
+    </p>
+</statement>
+</theorem>
+
+<proof>
+    <p>
+        We saw the double negation law in <xref ref="ex-double-negation"/>.
+    </p>
+    <p>
+        Next we will build the truth tables for two important ones, namely Rob's Law and contrapositive, 
+        then leave the rest as an exercise.
+    </p>
+    <figure>
+  <idx><h>contrapositive</h><h>truth table</h></idx>
+        <tabular halign="center">
+          <row header="yes" bottom="minor" >
+            <cell><m>P</m></cell>
+            <cell><m>Q</m></cell>
+            <cell><m>P\implies Q</m></cell>
+            <cell><m>\sim P</m></cell>
+            <cell><m>\sim Q</m></cell>
+            <cell><m>(\sim Q)\implies (\sim P)</m></cell>
+          </row>
+          <row>
+            <cell>T</cell>
+            <cell>T</cell>
+            <cell><em>T</em></cell>
+            <cell>F</cell>
+            <cell>F</cell>
+            <cell><em>T</em></cell>
+          </row>
+          <row>
+            <cell>T</cell>
+            <cell>F</cell>
+            <cell><em>F</em></cell>
+            <cell>F</cell>
+            <cell>F</cell>
+            <cell><em>F</em></cell>
+          </row>
+          <row>
+            <cell>F</cell>
+            <cell>T</cell>
+            <cell><em>T</em></cell>
+            <cell>T</cell>
+            <cell>T</cell>
+            <cell><em>T</em></cell>
+          </row>
+          <row>
+            <cell>F</cell>
+            <cell>F</cell>
+            <cell><em>T</em></cell>
+            <cell>T</cell>
+            <cell>T</cell>
+            <cell><em>T</em></cell>
+          </row>
+        </tabular>
+      </figure>
+    <figure>
+    <idx><h>Rob's Law</h><h>truth table</h></idx>
+  <p></p>
+        <tabular halign="center">
+          <row header="yes" bottom="minor" >
+            <cell><m>P</m></cell>
+            <cell><m>Q</m></cell>
+            <cell><m>P\implies Q</m></cell>
+            <cell><m>\sim P</m></cell>
+            <cell><m>(\sim P)\vee Q</m></cell>
+          </row>
+          <row>
+            <cell>T</cell>
+            <cell>T</cell>
+            <cell><em>T</em></cell>
+            <cell>F</cell>
+            <cell><em>T</em></cell>
+          </row>
+          <row>
+            <cell>T</cell>
+            <cell>F</cell>
+            <cell><em>F</em></cell>
+            <cell>F</cell>
+            <cell><em>F</em></cell>
+          </row>
+          <row>
+            <cell>F</cell>
+            <cell>T</cell>
+            <cell><em>T</em></cell>
+            <cell>T</cell>
+            <cell><em>T</em></cell>
+          </row>
+          <row>
+            <cell>F</cell>
+            <cell>F</cell>
+            <cell><em>T</em></cell>
+            <cell>T</cell>
+            <cell><em>T</em></cell>
+          </row>
+        </tabular>
+      </figure>
+</proof>
+
+
+</subsection>

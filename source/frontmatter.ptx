@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This frontmatter division will contain all content before the -->
+<!-- first chapter. Fill in and comment/uncomment to see how this -->
+<!-- works. -->
+
+<frontmatter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="frontmatter">
+
+<titlepage>
+<titlepage-items/>
+</titlepage>
+
+  <bibinfo>
+    <author>
+      <personname>
+        <firstname>Robert</firstname>
+        <lastname>Vandermolen</lastname>
+      </personname>
+      <department>Department of Science and Mathematics</department>
+      <institution>Saint Mary-of-the-Woods College</institution>
+    </author>
+    <author>
+      <personname>
+        <firstname>Faith</firstname>
+        <lastname>Molnar</lastname>
+      </personname>
+    </author>
+
+
+    <date>
+      <today />
+    </date>
+
+    <copyright>
+      <year>2024<ndash />2025</year>
+      <holder>Robert Vandermolen</holder>
+      <shortlicense> This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit <url href="http://creativecommons.org/licenses/by-sa/4.0/" visual="creativecommons.org/licenses/by-sa/4.0"> CreativeCommons.org</url>
+      </shortlicense>
+    </copyright>
+
+  </bibinfo>
+
+
+  <colophon>
+
+
+    <colophon-items/>
+    
+  </colophon>
+ 
+
+  <dedication>
+  <p>
+   To Tillye, without whose patience this book would not exist.
+  </p>
+  <p>
+    and
+  </p>
+  <p>
+    John Davis who's enthusiasm to learn pushed me to actually sit down and write this book!
+  </p>
+  <p>
+    and
+  </p>
+  <p>
+    My Students who's questions have shaped this book!
+  </p>
+  </dedication>
+  
+ 
+  <acknowledgement>
+  <p>
+    This book has had amazing friends and students edit and they have my eternal thanks:
+    <ul>
+      <li>
+        <p>
+          Benjo
+        </p>
+      </li>
+      <li>
+        <p>
+          Caitlin
+        </p>
+      </li>
+      <li>
+        <p>
+          Jim
+        </p>
+      </li>
+    </ul>
+  </p>
+  <p>
+    This book has had inspiration of many many many many professors and instructors, I am sure I will miss someone, and I am sorry, I'm getting old...
+    <ul>
+      <li>
+        <p>
+          Annalisa Calini
+        </p>
+      </li>
+      <li>
+        <p>
+          Oleg Smirnov
+        </p>
+      </li>
+      <li>
+        <p>
+          Alex Kasman
+        </p>
+      </li>
+      <li>
+        <p>
+          Bob Mignone
+        </p>
+      </li>
+      <li>
+        <p>
+          Garrett Mitchener
+        </p>
+      </li>
+      <li>
+        <p>
+          Kate Owens
+        </p>
+      </li>
+      <li>
+        <p>
+          Andrew Przeworski
+        </p>
+      </li>
+      <li>
+        <p>
+          Liz Jurisich
+        </p>
+      </li>
+      <li>
+        <p>
+          Ben Cox
+        </p>
+      </li>
+      <li>
+        <p>
+          Stephane Lafortune
+        </p>
+      </li>
+      <li>
+        <p>
+          George McNulty
+        </p>
+      </li>
+      <li>
+        <p>
+          Matthew Ballard
+        </p>
+      </li>
+      <li>
+        <p>
+          Joshua Cooper
+        </p>
+      </li>
+      <li>
+        <p>
+          Ralph Howard
+        </p>
+      </li>
+      <li>
+        <p>
+          Anton R. Schep
+        </p>
+      </li>
+      <li>
+        <p>
+          Sean Yee
+        </p>
+      </li>
+      <li>
+        <p>
+          Frank Thorne
+        </p>
+      </li>
+      <li>
+        <p>
+          Alexander Duncan
+        </p>
+      </li>
+    </ul>
+  </p>
+ </acknowledgement>
+ 
+ 
+  <xi:include href="./preface.ptx" />
+</frontmatter>
+

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-4-3-contradiction" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Contradiction</title>
+<introduction>
+<p>Our next method for proving is known as proof by contradiction. It is an extremely powerful example of 
+    an indirect proof. It plays off the concept of the excluded middle. In more plain language, a statement is either true or false and nothing between.
+</p>
+<historical>
+    <p>
+        The excluded middle is also known as the law / principle of the excluded third, in Latin, principium tertii exclusi. Another Latin designation for this law is tertium non datur or "no third [possibility] is given".
+    </p>
+</historical>
+</introduction>
+
+<xi:include href="./subsections/subsec-4.3.1-what-is-a-contradiction.ptx" />
+<xi:include href="./subsections/subsec-4.3.2-first-contradiction.ptx" />
+<xi:include href="./subsections/subsec-4.3.3-root-two.ptx" />
+
+</section>

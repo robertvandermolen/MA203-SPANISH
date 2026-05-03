@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="subsec-5-1-1-terms" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>More Definitions</title>
+
+<definition xml:id="def-subset">
+    <title>Subset</title>
+    <statement>
+        <p>
+            <m>A\subset B</m> if and only if for all <m>x</m>, <m>x \in A \implies x \in B</m>
+        </p>
+    </statement>
+</definition>
+
+<definition xml:id="PPower-Set">
+    <title>Power Set</title>
+    <statement>
+        <p>
+            Let A be a set. The power set of A is the set whose elements are the subsets of A and is denoted <m>\mathscr{P}(A)</m>
+        </p>
+        <me>\mathscr{P}(A)={B:B \subset A}</me>
+    </statement>
+</definition>
+
+<definition xml:id="ppairwise-disjoint">
+    <title>Pairwise Disjoint</title>
+    <statement>
+        <p>
+           The indexed family <m>\mathscr{A} = \{A_\alpha | \alpha \in \Delta\}</m> of sets is pairwise disjoint
+            if for all <m>\alpha</m> and <m>\beta</m> in <m>\Delta</m>, either <m>A_\alpha = A_\beta</m>
+            or <m>A_\alpha \cap A_\beta = \emptyset</m>. 
+        </p>
+        <p>
+            In other words, the sets are completely the same, or completely different.
+        </p>
+    </statement>
+</definition>
+
+</section>

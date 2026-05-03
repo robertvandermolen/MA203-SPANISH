@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="subsec-2-5-2-basic-uni" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Common Universes</title>
+
+<p>
+    Throughout the text we will use a lot of common universes in our text, but also to really drive home the wide application 
+    of these theories we will use some less common universes as well. The most common universes we will deal with are the 
+    numbers, of which we will mostly discuss the following:
+</p>
+
+<p>
+    
+
+<sbsgroup widths="45% 45%"  valign="middle">
+<idx><h>natural numbers</h></idx>
+<idx><h>integers</h></idx>
+<idx><h>whole numbers</h></idx>
+<idx><h>rational numbers</h></idx>
+<idx><h>real numbers</h></idx>
+<idx><h>complex numbers</h></idx>
+<sidebyside>
+        <p>
+            <m>\mathbb{W}=\{1,2,3,...\}</m>
+        </p>
+        <p>
+            The Whole Numbers
+        </p>
+    </sidebyside>
+    <sidebyside>
+        <p>
+        <m>\mathbb{N}=\{0,1,2,3,...\}</m>
+        </p>
+        <p>
+            The Natural Numbers
+        </p>
+    </sidebyside>
+    <sidebyside>
+        <p>
+            <m>\mathbb{Z}=\{...,-3,-2,-1,0,1,2,3,...\}</m>
+        </p>
+        <p>
+            The Integers
+        </p>
+    </sidebyside>
+    
+    <sidebyside>
+        <p>
+            <m>\mathbb{Q}=\{\frac{a}{b}:a,b\in\mathbb{Z}, \text{ with }b\neq 0\}</m>
+        </p>
+        <p>
+            The Rational Numbers
+        </p>
+    </sidebyside>
+    <sidebyside>
+        <p>
+            <m>\mathbb{R}</m>
+        </p>
+        <p>
+            The Real Numbers
+        </p>
+    </sidebyside>
+    <sidebyside>
+        <p>
+            <m>\mathbb{C}</m>
+        </p>
+        <p>
+            The Complex Numbers
+        </p>
+    </sidebyside>
+</sbsgroup>
+
+</p>
+<p>
+    Notice that I take the extremely divisive standpoint that <m>\mathbb{N}</m> contains 0. Later in the book, <xref ref="subsec-5-5-2-power-set-counting"/>, we will
+    justify this, but for now, I am your teacher and thus you are in my camp on this issue!
+</p>
+
+</subsection>

@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="subsec-2-3-2-hard-tables" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>More Complicated Tables</title>
+
+<p>
+  Now let's dive into more complicated examples. As our examples get more complicated, I suggest that the 
+  student take time to break-it-down and create extra columns that are themselves components of 
+  compound propositions. A simple example of this is the compound proposition: <me>(\sim P)\implies Q</me> This example has 
+  only two <em>basic</em> components, namely <m>P</m> and <m>Q</m>. Yet, notice that the antecedent is <m>\sim P</m>, this is 
+  what I suggest you create a new column for. Namely, after you make your <m>P</m> column and your <m>Q</m> column, and before you 
+  make your final column, add a <m>\sim P</m> column
+</p>
+
+
+    
+<figure>
+  <tabular halign="center">
+    <row header="yes" bottom="minor" >
+      <cell><m>P</m></cell>
+      <cell><m>Q</m></cell>
+      <cell><m>\sim P</m></cell>
+      <cell><m>(\sim P)\implies Q</m></cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell></cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell></cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell></cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell></cell>
+    </row>
+  </tabular>
+
+</figure>
+<p>
+  Next, you can complete the table by only looking at the <m>\sim P</m> and <m>Q</m> columns as they are
+  the only ones now involved in the compound proposition <m>(\sim P)\implies Q</m>
+</p>
+<figure>
+  <tabular halign="center">
+    <row header="yes" bottom="minor" >
+      <cell><m>P</m></cell>
+      <cell><m>Q</m></cell>
+      <cell><m>\sim P</m></cell>
+      <cell><m>(\sim P)\implies Q</m></cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+    </row>
+  </tabular>
+
+</figure>
+<p>
+ For an even more complicated example consider: <me>(P\vee Q)\wedge(\sim (P\wedge Q))</me> This has two major 
+ pieces, namely <m>P\vee Q</m> as well as <m>P\wedge Q</m>. Again, the atomic pieces are <m>P</m> and <m>Q</m> so 
+ we begin with our standard two columns, then we include a column for each of these major pieces:
+</p>
+<figure>
+  <tabular halign="center">
+    <row header="yes" bottom="minor" >
+      <cell><m>P</m></cell>
+      <cell><m>Q</m></cell>
+      <cell><m>P\vee Q</m></cell>
+      <cell><m>P\wedge Q</m></cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+    </row>
+  </tabular>
+
+</figure>
+<p>
+  Now recall that we are trying to build a table for <me>(P\vee Q)\wedge(\sim (P\wedge Q))</me>. The next major piece 
+  we see is <m>\sim(P\wedge Q)</m>
+</p>
+<figure>
+  <tabular halign="center">
+    <row header="yes" bottom="minor" >
+      <cell><m>P</m></cell>
+      <cell><m>Q</m></cell>
+      <cell><m>P\vee Q</m></cell>
+      <cell><m>P\wedge Q</m></cell>
+      <cell><m>\sim(P\wedge Q)</m></cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    </row>
+  </tabular>
+
+</figure>
+<p>
+  Finally, we can simply look at the cells <m>P\vee Q</m> as well as <m>\sim(P\wedge Q)</m> to finish our table for: 
+<me>(P\vee Q)\wedge[\sim(P\wedge Q)]</me>
+</p>
+<figure>
+    <tabular halign="center">
+      <row header="yes" bottom="minor" >
+        <cell><m>P</m></cell>
+        <cell><m>Q</m></cell>
+        <cell><m>P\vee Q</m></cell>
+        <cell><m>P\wedge Q</m></cell>
+        <cell><m>\sim (P\wedge Q)</m></cell>
+        <cell><m>(P\vee Q)\wedge [\sim (P\wedge Q)]</m></cell>
+      </row>
+      <row>
+        <cell>T</cell>
+        <cell>T</cell>
+        <cell>T</cell>
+        <cell>T</cell>
+        <cell>F</cell>
+        <cell>F</cell>
+      </row>
+      <row>
+        <cell>T</cell>
+        <cell>F</cell>
+        <cell>T</cell>
+        <cell>F</cell>
+        <cell>T</cell>
+        <cell>T</cell>
+      </row>
+      <row>
+        <cell>F</cell>
+        <cell>T</cell>
+        <cell>T</cell>
+        <cell>F</cell>
+        <cell>T</cell>
+        <cell>T</cell>
+      </row>
+      <row>
+        <cell>F</cell>
+        <cell>F</cell>
+        <cell>F</cell>
+        <cell>F</cell>
+        <cell>T</cell>
+        <cell>F</cell>
+      </row>
+    </tabular>
+  
+</figure>
+<p>
+  From now on we will only show the finished tables. 
+</p>
+<p>
+  Another way of making a more complicated table is to have a compound proposition which involves three atomic
+  propositions: <m>P</m>, <m>Q</m>, and <m>R</m>. In this case all of the possible combinations of true and false
+  are the following:
+</p>
+<figure>
+  <tabular halign="center">
+    <row header="yes" bottom="minor" >
+      <cell><m>P</m></cell>
+      <cell><m>Q</m></cell>
+      <cell><m>R</m></cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+      
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+     
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+      
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+    
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+      
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+      
+    </row>
+  </tabular>
+
+</figure>
+<p>
+  Now we can do an example like <me>(P\wedge R)\implies Q</me>
+</p>
+<figure>
+  <tabular halign="center">
+    <row header="yes" bottom="minor" >
+      <cell><m>P</m></cell>
+      <cell><m>Q</m></cell>
+      <cell><m>R</m></cell>
+      <cell><m>P\wedge R</m></cell>
+      <cell><m>(P\wedge R)\implies Q</m></cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+     <cell>F</cell>
+     <cell>T</cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    </row>
+  </tabular>
+
+</figure>
+</subsection>

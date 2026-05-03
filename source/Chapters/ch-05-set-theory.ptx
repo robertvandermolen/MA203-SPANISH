@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-05" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Set Theory</title>
+
+  <introduction>
+    <p>
+      Now in this second half of the course we move our adventure of exploring proofs by diving deeper into the new playground of <em>naive set theory</em>. This adventure will begin by considering sets of numbers, toys, animals and all sort of creations. To gently introduce our students to the proofs involved with such creatures we will provide the (now) familiar sets of numbers. 
+    </p>
+    <p>
+      While indeed we gave the reader the minimum needed from set theory to play with quantifiers in <xref ref="subsec-2-5-1-basic-sets"/> in this chapter we essentially start over re-defining it all.
+    </p>
+  </introduction>
+
+  <!-- include sections -->
+  <xi:include href="../Sections/sec-5.1-what-is-a-set.ptx" />
+  <xi:include href="../Sections/sec-5.2-comparing-sets.ptx" />
+  <xi:include href="../Sections/sec-5.3-venn.ptx" />
+  <xi:include href="../Sections/sec-5.4-first-proofs.ptx" />
+  <xi:include href="../Sections/sec-5.5-power-set.ptx" />
+  <xi:include href="../Sections/sec-5.6-cross.ptx" />
+  <xi:include href="../Sections/sec-5.7-family.ptx" />
+  <xi:include href="../Sections/sec-5.8-ch05-exercises.ptx" />
+</chapter>

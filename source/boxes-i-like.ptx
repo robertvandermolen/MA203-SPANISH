@@ -1,0 +1,11 @@
+
+
+<!--This makes a Pomeroy Blue box (both border and background) title element is
+the title shown kinda like definiton or example.. replace blah.. with what you want in the box!-->
+
+  <assemblage>
+    <title>poop</title>
+    <p>
+      blah...
+    </p>
+  </assemblage>

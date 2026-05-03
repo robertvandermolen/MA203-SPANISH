@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="subsec-2-3-1-easy-tables" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Basic Tables</title>
+  <p>
+    <idx><h>truth table</h></idx>
+    In a <term>truth table</term>, we take arbitrary propositions indicated by letters, such as <m>P</m>, <m>Q</m>, <m>R</m>, <m>S</m>, 
+    and <m>T</m>, and consider all the cases of each being either True (T) or False (F). We then explore how combining them with connectives
+    changes the truth value of the compound propositions. 
+  </p>
+  <p>
+    <idx><h>propositional forms</h></idx>
+    We will call these arbitrary propositions/compound propositions,  <term>propositional forms</term>. 
+      These propositional forms do not have a truth value. Instead, each form
+has a list of truth values that depend on the values assigned to its components. This
+list is displayed by presenting all possible combinations for the truth values of its
+components in a truth table. 
+  </p>
+  <p>
+    To do this we will need to first be able to collect all the combinations of truth values of the basic components 
+    of a compound proposition. So for example, if the compound proposition has two components, lets name them
+    <m>P</m> and <m>Q</m>, then all combinations are:
+  </p>
+  <figure xml:id="table-truths">
+    <tabular halign="center">
+      <row header="yes" bottom="minor" >
+        <cell><m>P</m></cell>
+        <cell><m>Q</m></cell>
+        
+      </row>
+      <row>
+        <cell>T</cell>
+        <cell>T</cell>
+        
+      </row>
+      <row>
+        <cell>T</cell>
+        <cell>F</cell>
+        
+      </row>
+      <row>
+        <cell>F</cell>
+        <cell>T</cell>
+       
+      </row>
+      <row>
+        <cell>F</cell>
+        <cell>F</cell>
+        
+      </row>
+    </tabular>
+  
+</figure>
+  <p>
+    Now to see everything together, we will begin with a couple of simple ones, first the conjunction (<m>P\wedge Q</m>). Since 
+    the conjunction involves two components (<m>P</m> and <m>Q</m>) their truth tables must include all combinations of 
+    their two truth values, just as collected above in figure <xref ref="table-truths"/>.
+  </p>
+
+  
+<figure>
+    <idx><h>conjunction</h> <h>truth table</h></idx>
+    <tabular halign="center">
+      <row header="yes" bottom="minor" >
+        <cell><m>P</m></cell>
+        <cell><m>Q</m></cell>
+        <cell><m>P\wedge Q</m></cell>
+      </row>
+      <row>
+        <cell>T</cell>
+        <cell>T</cell>
+        <cell>T</cell>
+      </row>
+      <row>
+        <cell>T</cell>
+        <cell>F</cell>
+        <cell>F</cell>
+      </row>
+      <row>
+        <cell>F</cell>
+        <cell>T</cell>
+        <cell>F</cell>
+      </row>
+      <row>
+        <cell>F</cell>
+        <cell>F</cell>
+        <cell>F</cell>
+      </row>
+    </tabular>
+</figure>
+
+  <p>
+    Next, the disjunction (<m>P\vee Q</m>). Since 
+    the disjunction also only involves two components (<m>P</m> and <m>Q</m>) their truth tables must again include all combinations of 
+    their two truth values, just as collected above in <xref ref="table-truths"/>.
+  </p>
+
+<figure>
+  <idx><h>disjunction</h><h>truth table</h></idx>
+  <tabular halign="center">
+    <row header="yes" bottom="minor" >
+      <cell><m>P</m></cell>
+      <cell><m>Q</m></cell>
+      <cell><m>P\vee Q</m></cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>F</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>T</cell>
+      <cell>T</cell>
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>F</cell>
+      <cell>F</cell>
+    </row>
+  </tabular>
+
+</figure>
+<p>
+  Next, we will see the truth table for the negation, <m>\sim P</m>. Since the negation only involves one component (<m>P</m>) we 
+  simply need the two truth values that <m>P</m> can obtain.
+</p>
+<figure>
+<idx><h>negation</h><h>truth table</h></idx>
+  <tabular halign="center">
+    <row header="yes" bottom="minor" >
+      <cell><m>P</m></cell>
+      <cell><m>\sim P</m></cell>
+      
+    </row>
+    <row>
+      <cell>T</cell>
+      <cell>F</cell>
+      
+    </row>
+    <row>
+      <cell>F</cell>
+      <cell>T</cell>
+      
+    </row>
+  
+  </tabular>
+
+</figure>
+
+<p>
+  Now, we see the implication, <m>P\implies Q</m> in action. Again, this has two components so we must list them all. 
+</p>
+  
+    <figure>
+    <idx><h>implies</h><h>truth table</h></idx>
+    <idx><h>conditional</h><h>truth table</h></idx>
+        <tabular halign="center">
+          <row header="yes" bottom="minor" >
+            <cell><m>P</m></cell>
+            <cell><m>Q</m></cell>
+            <cell><m>P\implies Q</m></cell>
+          </row>
+          <row>
+            <cell>T</cell>
+            <cell>T</cell>
+            <cell>T</cell>
+          </row>
+          <row>
+            <cell>T</cell>
+            <cell>F</cell>
+            <cell>F</cell>
+          </row>
+          <row>
+            <cell>F</cell>
+            <cell>T</cell>
+            <cell>T</cell>
+          </row>
+          <row>
+            <cell>F</cell>
+            <cell>F</cell>
+            <cell>T</cell>
+          </row>
+        </tabular>
+      
+    </figure>
+    
+    <figure>
+        <tabular halign="center">
+          <row header="yes" bottom="minor" >
+            <cell><m>P</m></cell>
+            <cell><m>Q</m></cell>
+            <cell><m>\sim P</m></cell>
+            <cell><m>(\sim P)\implies Q</m></cell>
+          </row>
+          <row>
+            <cell>T</cell>
+            <cell>T</cell>
+            <cell>F</cell>
+            <cell>T</cell>
+          </row>
+          <row>
+            <cell>T</cell>
+            <cell>F</cell>
+            <cell>F</cell>
+            <cell>T</cell>
+          </row>
+          <row>
+            <cell>F</cell>
+            <cell>T</cell>
+            <cell>T</cell>
+            <cell>T</cell>
+          </row>
+          <row>
+            <cell>F</cell>
+            <cell>F</cell>
+            <cell>T</cell>
+            <cell>F</cell>
+          </row>
+        </tabular>
+      
+    </figure>
+   <p>
+    The biconditional is an important one, which we use as the word equivalent. This table shows us that this is an apt word use.
+   </p>
+   <figure>
+   <idx><h>iff</h><h>truth table</h></idx>
+    <idx><h>if and only if</h><h>truth table</h></idx>
+    <idx><h>biconditional</h><h>truth table</h></idx>
+    <tabular halign="center">
+      <row header="yes" bottom="minor" >
+        <cell><m>P</m></cell>
+        <cell><m>Q</m></cell>
+        <cell><m>P\iff Q</m></cell>
+        
+      </row>
+      <row>
+        <cell>T</cell>
+        <cell>T</cell>
+        <cell>T</cell>
+      </row>
+      <row>
+        <cell>T</cell>
+        <cell>F</cell>
+        <cell>F</cell>
+      </row>
+      <row>
+        <cell>F</cell>
+        <cell>T</cell>
+       <cell>F</cell>
+      </row>
+      <row>
+        <cell>F</cell>
+        <cell>F</cell>
+        <cell>T</cell>
+      </row>
+    </tabular>
+  
+</figure>
+   
+</subsection>

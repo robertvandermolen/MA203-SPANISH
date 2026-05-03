@@ -1,0 +1,89 @@
+<section xml:id="sec-4-1-what-we-assume-ch-04" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Our Assumptions</title>
+    <p>In this chapter you can assume anything you had in <xref ref="sec-4-1-1-what-we-assume"/>. We also include a few more definitions for this chapter.</p>
+    <p></p>
+
+
+    <p>
+        <definition xml:id="defn-divisor">
+            <title>Common Divisor</title>
+            <idx><h>common divisor</h></idx>
+            <statement>
+            <p>
+                <m>\forall a,b,c\in\Z</m>, all non-zero, we call <m>c</m> a <term>common divisor</term>
+                of <m>a</m> and <m>b</m> iff <m>c</m> divides <m>a</m> and <m>c</m> divides <m>b</m>.
+            </p>
+            </statement>
+        </definition>
+    </p>
+    <p>
+        <definition xml:id="defn-gcd">
+            <title>Greatest Common Divisor</title>
+            <idx><h>greatest common divisor</h></idx>
+            <statement>
+            <p>
+                <m>\forall a,b,c\in\Z</m>, all non-zero, we call <m>c</m> the <term>greatest common divisor</term>
+                of <m>a</m> and <m>b</m>, denoted <m>c=\text{GCD}(a,b)</m> iff 
+                <ol>
+                    <li>
+                        <p>
+                            <m>c</m> is a common divisor of <m>a</m> and <m>b</m>
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            every common divisor of <m>d\in\Z</m> of <m>a</m> and <m>b</m> has 
+                            the property <m>d\leq c</m>. (every other divisor is smaller)
+                        </p>
+                    </li>
+                </ol>
+            </p>
+            </statement>
+        </definition>
+    </p>
+    <p>
+        <definition xml:id="defn-rational">
+            <title>Rational</title>
+            <idx><h>rational number</h></idx>
+            <statement>
+            <p>
+                <m>x \in \mathbb{Q} \text{ iff } \exists p,q\in \mathbb{Z}\text{ with }q\neq0 \text{ such that }x=\frac{p}{q}\text{ and GCD}(p, q) =1 </m>
+            </p>
+            </statement>
+        </definition>
+    </p>
+ <!--
+    <p>
+        <definition xml:id="defn-relatively-prime">
+            <title>Relatively Prime</title>
+            <statement>
+               
+        
+            <p>
+                <m>\forall x,y\in \mathbb{Z}</m> <m>x</m> and <m>y</m> are <term>relatively prime</term> iff  <m>\forall t \in \mathbb{Z}</m>
+                  <m>t|x</m> and  <m>t|y</m>  then <m>t=1</m>
+            </p>
+        </statement>
+            </definition>
+    </p>
+-->
+    <p>
+        <definition xml:id="def-integer-cone">
+            <title>1-d Integer Cone</title>
+            <idx><h>1-d integer cone</h></idx>
+            
+            <statement>
+                <p>
+                    For any integers <m>x_1</m>, <m>x_2</m>, ..., <m>x_n</m> for some natural number <m>n</m> we say an integer <m>y</m> is in the <term>1-d integer cone formed by </term> <m>x_1</m>, <m>x_2</m>, ..., <m>x_n</m> if and only if there exists integers <m>a_1</m>, <m>a_2</m>, ..., <m>a_n</m> so that
+                    <me>
+                        y=a_1x_1+a_2x_2+...+a_nx_n
+                    </me>
+                    
+                </p>
+            </statement>
+        </definition>
+    </p>
+
+
+</section>
+    

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-4-2-contrapositive" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Contrapositive</title>
+<introduction>
+    <p>
+        This first example of an indirect proof is quite close to the direct proof. It takes some of
+        our ingenuity from <xref ref="subsec-2-4-2-important-equiv"/> and puts it to work.
+    </p>
+</introduction>
+
+
+<xi:include href="./subsections/subsec-4.2.1-what-is-contrapositive.ptx" />
+<xi:include href="./subsections/subsec-4.2.2-first-contra-example.ptx" />
+
+
+</section>
+

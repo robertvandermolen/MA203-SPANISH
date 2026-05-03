@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- we first include a file which contains the docinfo element: -->
+  <xi:include href="./docinfo.ptx" />
+
+  <book xml:id="my-great-book">
+    <title>A Beginning, a Muddle, and an End</title>
+    <subtitle>Proof Anyone can Prove</subtitle>
+
+    <!-- Include frontmatter -->
+    <xi:include href="./frontmatter.ptx" />
+
+
+
+
+    <!-- Include chapters -->
+    <xi:include href="./Chapters/ch-00-what-is-a-proof.ptx" />
+    <xi:include href="./Chapters/ch-01-intro-to-logic.ptx" />
+    <xi:include href="./Chapters/ch-02-how-to-argue.ptx" />
+    <xi:include href="./Chapters/ch-03-direct-proofs.ptx" />
+    <xi:include href="./Chapters/ch-04-indirect-proofs.ptx" />
+    <xi:include href="./Chapters/ch-05-set-theory.ptx" />
+    <xi:include href="./Chapters/ch-06-pmi.ptx" />
+    <xi:include href="./Chapters/ch-07-relations.ptx" />
+    
+    <!-- Include index of terms -->
+
+    <!-- Include appendix of definitions -->
+
+    <!-- Include backmatter -->
+    <xi:include href="./backmatter.ptx" />
+
+  </book>
+</pretext>

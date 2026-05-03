@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="subsec-5-1-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Working with Subsets</title>
+
+<theorem xml:id="thm-5-1">
+    <statement>
+        <p>
+            If <m>A</m> and <m>B</m> are sets with no elements, then <m>A=B</m>. In other words, the empty set is unique.
+        </p>
+    </statement>
+</theorem>
+
+<theorem xml:id="thm-5-2">
+    <statement>
+        <p>
+            For any sets <m>A</m> and <m>B</m>, if <m>A \subset B</m> and <m>A \neq 0</m> then <m>B \neq 0</m>
+        </p>
+    </statement>
+</theorem>
+
+<theorem xml:id="thm-5-3">
+    <statement>
+        <p>
+            For all sets <m>A</m>, <m>B</m>, and <m>C</m>:
+        </p>
+        <ol marker="(a)">
+            <li><m>A \subset A \cup B</m></li>
+            <li><m>A \cap B \subset A</m></li>
+            <li><m>A \cap \emptyset = \{\}</m></li>
+            <li><m>A \cup \emptyset = A</m></li>
+            <li><m>A \cap A = A</m></li>
+            <li><m>A \cup A = A</m></li>
+            <li><m>A-\emptyset = A</m></li>
+            <li><m>\emptyset - A = \emptyset</m></li>
+            <li><m>A \cup B = B \cup A</m> (commutativity)</li>
+            <li><m>A \cap B = B \cap A</m> (commutativity)</li>
+            <li><m>A \cup (B \cup C)=(A \cup B)\cup C</m> (associativity)</li>
+            <li><m>A \cap (B \cap C)=(A \cap B)\cap C</m> (associativity)</li>
+            <li><m>A \cap (B \cup C)=(A \cap B) \cup (A \cap C)</m> (distributivity)</li>
+            <li><m>A \cup (B \cap C)=(A \cup B) \cap (A \cup C)</m> (distributivity)</li>
+            <li><m>A \subset B</m> if and only if <m>A \cup B = B</m></li>
+            <li><m>A \subset B </m> if and only if <m>A \cap B = A</m></li>
+            <li>If <m>A \subset B</m> then <m>A \cup C \subset B \cup C</m></li>
+            <li>If <m>A \subset B</m> then <m>A \cap C \subset B \cap C</m></li>
+        </ol>
+
+    </statement>
+</theorem>
+
+<theorem xml:id="thm-5-4">
+    <statement>
+        <ol marker="(a)">
+            <li>For every set <m>A</m>, <m>\emptyset \subset A</m></li>
+            <li>For every set <m>A</m>, <m>A \subset A</m></li>
+            <li>For all sets <m>A</m>, <m>B</m>, and <m>C</m>, if <m>A \subset B</m> and <m>B \subset C</m>, then <m>A \subset C</m></li>        
+        </ol>
+    </statement>
+</theorem>
+
+<p>Now we have to consider, how do we show that one set equals another, that is, <m>A=B</m>? This is another two-part proof.</p>
+<ul>
+    <li>Prove that <m>A \subset B</m></li>
+    <li>Prove that <m>B \subset A</m></li>
+    <li>Conclude that <m>A=B</m></li>
+</ul>
+To put it another way, <m>A=B</m> if and only if (<m>A \subset B \wedge B \subset A</m>)
+
+
+
+</section>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-03-how-to-argue" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>How to Argue</title>
+
+  <introduction>
+    <p>
+      One could characterize a proof as arguing to the most skeptical person you have ever met that something is true.
+      Now that we have our logic background, we are ready to start stringing propositions together to make these arguments. 
+     
+    </p>
+  </introduction>
+
+  <!-- include sections -->
+  <xi:include href="../Sections/sec-2.1-arguments.ptx" />
+  <xi:include href="../Sections/sec-2.2-arguments-with-props.ptx" />
+  <xi:include href="../Sections/sec-2.3-fallacy.ptx" />
+  <xi:include href="../Sections/sec-2.4-arguments-with-quant.ptx" />
+  <xi:include href="../Sections/sec-2.5-ch-02-exercises.ptx" />
+
+</chapter>

@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-2-2-conditionals" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Conditionals and Biconditionals</title>
+
+<p>
+    <idx><h>complete</h></idx>
+    In the last section we saw a few connectives. 
+    Using only these connectives is possible and 
+    is all you need for a <term>complete</term>
+    logical system, but it ignores an important 
+    decree used quite often in 
+    logic/debate/mathematics. That is, the 
+    implication. 
+</p>
+<section xml:id="sec-2-2-1-conditional" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Conditionals</title>
+    
+    
+<definition xml:id="def-condition">
+    <title>Conditional</title>
+    
+    <idx><h>conditional</h></idx>
+    <p>Given the propositions <m>P</m> and <m>Q</m>,</p>
+    <statement>
+        <p>
+            the <term>conditional statement</term>
+            <m>P\implies Q</m> is the proposition
+        </p>
+        <p>
+            "If <m>P</m> then <m>Q</m>"
+        </p>
+        <p>
+            Proposition <m>P</m> is called the <term>antecedent</term>
+            and <m>Q</m> is the <term>consequent</term>. 
+        </p>
+        <p>
+            The conditional statement <m>P\implies Q</m>
+            is true exactly when <m>P</m> is false or <m>Q</m>
+            is true. 
+        </p>
+    </statement>
+</definition>
+<p>
+    <idx><h>implies</h></idx>
+    There are many ways of translating the conditional
+    to English statements, which we will in the next table,
+    but perhaps the most popular is <term>implies</term>,
+    that is, "<m>P</m> implies <m>Q</m>." 
+</p>
+<sbsgroup widths="45% 45%"  valign="middle">
+    <sidebyside >
+        <p>
+           <m>P\implies Q</m>:
+        </p>
+        <p>
+            Example:
+        </p>
+    </sidebyside>
+<sidebyside >
+    <p>
+        If <m>P</m> then <m>Q</m>
+    </p>
+    <p>
+        If I am cooking tonight then I will do dishes
+    </p>
+
+</sidebyside>
+<sidebyside>
+    <p>
+        <m>P</m> implies <m>Q</m>
+    </p>
+    <p>
+        The water temperature is <m>100^\circ</m>C implies the water is boiling
+    </p>
+</sidebyside>
+<sidebyside>
+   <p> <m>P</m> is sufficient for <m>Q</m></p>
+    <p>
+        The water temperature is <m>100^\circ</m>C is sufficient for the water is boiling
+    </p>
+</sidebyside>
+<sidebyside>
+   <p> <m>P</m> only if <m>Q</m></p>
+    <p>
+        I am cooking tonight only if I will do the dishes
+    </p>
+</sidebyside>
+<sidebyside>
+    <p>
+        <m>Q</m>, if <m>P</m>
+    </p>
+    <p>
+        The water is boiling if the water temperature is <m>100^\circ</m>C
+    </p>
+</sidebyside>
+<sidebyside>
+            <p>
+                <m>Q</m> whenever <m>P</m>
+            </p>
+            <p>
+                The water is boiling whenever the water temperature is <m>100^\circ</m>C
+            </p>
+</sidebyside>
+  <sidebyside>
+    <p>
+        <m>Q</m> is necessary for <m>P</m>
+    </p>
+    <p>
+        The water is boiling is necessary for the water temperature is <m>100^\circ</m>C
+    </p>
+  </sidebyside>        
+    <sidebyside>
+        <p>
+            <m>Q</m> when <m>P</m>
+        </p>
+        <p>
+            The water is boiling when the water temperature is <m>100^\circ</m>C
+        </p>
+    </sidebyside>
+    <sidebyside>
+        <p>
+            Since <m>P</m> we get <m>Q</m>
+        </p>
+        <p>
+            Since we have seen that 4 is even we get that 2 divides 4.
+        </p>
+    </sidebyside>
+           
+
+</sbsgroup>
+
+<p>
+    I have found the truth values of this connective to be the most challenging for students. To help, I suggest the student always think
+    of the next example.
+</p>
+<p>
+    <example xml:id="ex-lying">
+        <title>The Lying Politician</title>
+        <idx><h>implies</h></idx>
+        <idx><h>conditional</h></idx>
+        <idx><h>lying politician</h></idx>
+        <p>
+            <m>P</m>: I am elected
+        </p>
+        <p>
+            <m>Q</m>: I will lower taxes
+        </p>
+        <p>
+            <m>P\implies Q</m>: If I am elected then I will lower taxes.
+        </p>
+        <p>
+            So when is politician lying?
+        </p>
+        <p>
+            There are a couple of cases: 
+            <ol>
+                <li>
+                    <p>
+                        The politician is indeed elected:
+                    </p>
+                    <ol>
+                        <li>
+                            <p>
+                                The politician lowers taxes!
+                            </p>
+                            <p>
+                                The politician is not lying!
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                The politician does not lower taxes
+                            </p>
+                            <p>
+                                The politician is lying!
+                            </p>
+                        </li>
+                    </ol>
+                </li>
+                <li>
+                    <p>
+                        The politician is not elected:
+                    </p>
+                    <ol>
+                        <li>
+                            <p>
+                                The politician works hard with community leaders and lobbies to get taxes lowered
+                            </p>
+                            <p>
+                                The politician is not lying!
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                The politician sits on their couch all day eating Fruit Loops, and taxes are not lowered
+                            </p>
+                            <p>
+                                The politician is not lying!
+                            </p>
+                        </li>
+                    </ol>
+                </li>
+            </ol>
+        </p>
+    </example>
+</p>
+<p>
+    Students often have the hardest time seeing that when the politician is not elected, there is no obligation to do anything, and hence 
+    the politician is not lying!
+</p>
+<p>
+    Of course no examples can make the concept click for everyone, working with a student, we came up with the following example the reader may find helpful. 
+</p>
+<example>
+<p>
+    Consider the following propositions
+</p>
+    <p>
+            <m>P</m>: Blueberries are on sale
+        </p>
+        <p>
+            <m>Q</m>: I will buy blueberries
+        </p>
+        <p>
+            <m>P\implies Q</m>: If Blueberries are on sale then I will buy blueberries
+        </p>
+        <p>
+            When I tell my wife <m>P\implies Q</m> before I go to the store, when am I lying to her?
+        </p>
+        <p>
+            There are a couple of cases: 
+            <ol>
+                <li>
+                    <p>
+                        Blueberries are on sale:
+                        <ol>
+                            <li>
+                                <p>
+                                    When I buy the blueberries I am telling the truth
+                                </p>
+                                <p>
+                                    When I do not buy the blueberries I am lying!
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Blueberries are not on sale:
+                        <ol>
+                            <li>
+                                <p>
+                                    When I buy blueberries, I'm telling the truth because I never said I wasn't going to buy them, maybe I am really really craving them! 
+                                </p>
+                            </li>
+                            <li>
+                                <p>
+                                    When I don't buy blueberries, I'm still telling the truth because when they are not on sale I am under no obligation to buy them!
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+</example>
+<p>
+    The next section covers what many students naturally interpret as what the lying politician is actually saying.
+</p>
+</section>
+
+<section xml:id="sec-2-2-2-biconditional" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Biconditionals</title>
+    <definition xml:id="def-biconditional">
+        <title>Biconditional</title>
+        <idx><h>biconditional</h></idx>
+        
+        <p>Given the propositions <m>P</m> and <m>Q</m>,</p>
+        <statement>
+            <p>
+                the <term>biconditional statement</term>
+                <m>P\iff Q</m> is the proposition
+            </p>
+            <p>
+                "<m>P</m> if and only if <m>Q</m>"
+            </p>
+           
+            <p>
+                The biconditional statement <m>P\iff Q</m>
+                is true exactly when <m>P</m> and <m>Q</m>
+                have the same truth value.
+            </p>
+        </statement>
+    </definition>
+    <p>
+        <idx><h>iff</h></idx>
+        <idx><h>if and only if</h></idx>
+        <idx><h>biconditional</h></idx>
+        Instead of writing "if and only if" we will often
+        elect to only type <alert>"iff."</alert> Just as with the implication, the biconditional has many English translations:
+    </p>
+    <sbsgroup widths="45% 45%"  valign="middle">
+        <sidebyside >
+            <p>
+               <m>P\iff Q</m>:
+            </p>
+            <p>
+                Example:
+            </p>
+        </sidebyside>
+    <sidebyside >
+        <p>
+             <m>P</m> if and only if <m>Q</m>
+        </p>
+        <p>
+             I will buy dinner if and only if you buy the movie tickets
+        </p>
+    
+    </sidebyside>
+    <sidebyside>
+        <p>
+            <m>P</m> if, but only if <m>Q</m>
+        </p>
+        <p>
+            The water temperature is <m>100^\circ</m>C if, but only if the water is boiling
+        </p>
+    </sidebyside>
+    <sidebyside>
+       <p> <m>P</m> is equivalent to <m>Q</m></p>
+        <p>
+            The water temperature is <m>100^\circ</m>C is equivalent for the water is boiling
+        </p>
+    </sidebyside>
+    <sidebyside>
+       <p> <m>P</m> is necessary and sufficient for <m>Q</m></p>
+        <p>
+            I am cooking tonight is necessary and sufficient for you to do the dishes
+        </p>
+    </sidebyside>
+               
+    
+    </sbsgroup>
+    <p>
+        It is this biconditional that I believe many students hear when they hear the phrase: "If I am elected then I will lower taxes." 
+        When indeed they mean "Taxes will be lowered if, but only if I am elected."
+    </p>
+</section>
+
+</section>

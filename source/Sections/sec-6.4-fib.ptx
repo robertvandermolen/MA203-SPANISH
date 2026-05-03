@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-6-4-fib" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>The Fibonacci Sequence</title>
+  <p>
+    This next topic is one that stuck with me from my undergraduate experience. I was lucky enough to be taught by the Italian mathematician Dr. Annalisa Calini. She told us the story of her fellow Italian mathematician Fibonacci with such enthusiasm that I could never hope to match. Yet, here is my poor attempt. 
+  </p>
+  <assemblage>
+    <title>The Story of Fibonacci</title>
+    <p>
+    Our story begins on <alert>Day 1</alert> with Fibonacci sitting in a park on a beautiful day. He notices <em>1 pair</em> young bunnies, male and female, hopping by.
+  </p>
+  <image source="/images/1-bunnie.png" width="35%"/>
+  <p>
+    The next day, on <alert>Day 2</alert> Fibonacci returned to the same park and noticed the same <em>1 pair</em>, yet this time they have grown to rabbits, now biologically capable of procreating.
+  </p>
+  <image source="/images/1-bunnie.png" width="44%"/>
+  <p>
+    He again returned the following day, on <alert>Day 3</alert>, and on this day he noticed his pair of rabbits, but also another pair of bunnies, again paired as in one male and one female, giving us  a total of <em>2 pair</em> of rabbits. 
+  </p>
+  <image source="/images/2-bunnie.png" width="42%"/>
+  <p>
+    Now on <alert>Day 4</alert> Fibonacci noticed his original pair had given birth again, as well as the first litter was now grown to the age of reproduction, giving us <em>3 pairs</em> of rabbits total. He deduced that it took one day for the rabbits to mature, and then another day for the rabbits to give birth to a new pair of bunnies.
+  </p>
+  <image source="/images/3-bunnie.png" width="65%"/>
+  <p>
+    On <alert>Day 5</alert> returning once again to this same park he noticed that his original pair was there, and their first litter but now the original pair and the first litter have both produced pairs of bunnies, leaving a total of <em>5 pairs</em> of rabbits at the park.
+  </p>
+  <image source="/images/5-bunnie.png" width="100%"/>
+  <p>
+    Later on Day 5, Fibonacci returns to his home and comes up with perhaps the greatest mathematical assumption in all of history, 
+    <me>
+        \mathbf{\text{ Assume that rabbits never die! }}
+    </me>
+    Then asked himself how many rabbits would be there on day 6, or 7, or 8, or even 1000...
+  </p>
+  
+  </assemblage>
+
+  <p>
+   To create a formal definition of the fibonacci we use the concept of inductive definitions. An inductive definition is one which takes the form of PMI, specifically where we first define a base case and then we define the inductive step
+  </p>
+  
+  <definition xml:id="def-fibonacci">
+  <title>The Fibonacci Numbers</title>
+  <idx><h>fibonacci sequence</h></idx>
+    <statement>
+        <p>
+            <alert>(i) (Bases Cases)</alert>
+        </p>
+        <p>
+           <me>f_1=1 \text{ and } f_2=1</me>
+        </p>
+        <p>
+            <alert>(ii) (Inductive Case)</alert>
+        </p>
+         <p>
+            To calculate any Fibonacci number, <m>f_n</m>, we add the two numbers that preceded it: 
+        <me>
+            f_n = f_{n-1} + f_{n-2}
+        </me>
+        </p>
+        
+    </statement>
+  </definition>
+  <p>
+    For fun let's count some more rabbits.  
+  </p>
+<example xml:id="ex-count-fib">
+    <p>
+        By definition 
+        <md>
+            <mrow>f_1 \amp =1 </mrow>
+            <mrow>f_2 \amp=1 </mrow>
+        </md>
+        then
+        <md>
+            <mrow>f_3 \amp=f_2+f_1=1+1=2 </mrow>
+            <mrow>f_4 \amp=f_3+f_2=2+1=3 </mrow>
+            <mrow>f_5 \amp=f_4+f_3=3+2=5 </mrow>
+            <mrow>f_6 \amp=f_5+f_4=5+3=8 </mrow>
+            <mrow>f_7 \amp=f_6+f_5=8+5=13 </mrow>
+            <mrow>f_8 \amp=f_7+f_6=13+8=21 </mrow>
+        </md>
+        so many bunnies...
+    </p>
+</example>
+    <p>
+      The awake student, usually sitting somewhere right off the front row, will notice that when we defined the Fibonacci numbers we didn't just have a singular base case, and we didn't define the <m>n+1</m> case, which is slightly different from the procedure of induction. To this student I applaud you, that is correct; we instead used a slightly different version of induction, known commonly as complete induction.
+    </p>
+    <definition xml:id="def-pci">
+    <title>Principle of Complete Induction</title>
+    <idx><h>principle of complete induction</h></idx>
+    <idx><h>induction</h><h>complete</h></idx>
+    <idx><h>complete induction</h></idx>
+        <statement>
+           <p>
+        Let <m>k\in\N</m> and suppose <m>S</m> is a subset of <m>\mathbb{N}</m> with the following property:
+    </p>
+    <p>
+        <m>\forall n\in \mathbb{N}</m> with <m>k\lt n</m> 
+    </p>
+    <p>
+        if <m>\{k,k+1,k+2,k+3,...,n-1\} \subset S</m> then <m>n \in S</m>
+    </p>
+    <p>
+        Then <m>S=\{n\in\N\text{ }|\text{ }n\geq k\}</m> 
+    </p>
+        </statement>
+    </definition>
+  
+  <p>
+    Proving using complete induction amounts to a procedure almost identical to that of our traditional induction
+  </p>
+  <assemblage>
+    <title>Proof of <m>\forall m\in\N</m> <m>m\geq k</m> <m>P(m)</m> with Complete Induction</title>
+    <idx><h>principle of complete induction</h><h>proof</h></idx>
+    <idx><h>complete induction</h><h>proof</h></idx>
+    <p>
+      Proof:
+      <ol marker="(i)">
+        <li>
+          <p>
+            <alert>(Base Steps)</alert> Show that <m>P(k)</m> and <m>P(k+1)</m> are true
+          </p>
+        </li>
+        <li>
+          <p>
+            <alert>(Induction Assumption)</alert> Assume we can find an <m>n\in\N</m> such that <m>P(t)</m> is true for any <m>t\in\N</m> such that <m>k\leq t\lt n</m>
+          </p>
+        </li>
+        <li>
+          <p>
+            <alert><m>\mathbf{\left(\text{Prove: }P(n)\right)}</m></alert> ... thus <m>P(n)</m> is true
+          </p>
+        </li>
+      </ol>
+      Therefore <m>\forall m\in\N</m> such that <m>m\geq k</m> then <m>P(m)</m> is true.
+    </p>
+  </assemblage>
+  <p>
+    The astute student will note we are really doing nothing different here... as in PMI we said <em>for any</em> <m>n</m> so why not up to any <m>n-1</m>. But, this really allows us to do exactly what we have been doing its just that in step (iii) it becomes quite cumbersome to balance <m>n+1</m> everywhere, so this way just lets us use <m>n</m> as well sometimes we can just get some number less than <m>n</m> and it is there we would like to invoke the induction assumption not hitting exactly one number. This range version is much more versatile and it is the method that I personally just always default to.
+  </p>
+    <example>
+      <p>
+            <alert>Prove:</alert> For any <m>m\in\N</m> such that <m>m\geq 1</m> we have <m>f_{3m}</m> is even (every third Fibonacci number is even)
+        </p>
+      <proof>
+        
+        <p>
+            <alert>(i) (Base Cases):</alert> 
+        </p>
+        <p>
+            As we are to show this result for any <m>m\geq 1</m>, our first base case will be 1!
+            <me>
+                f_{3\cdot 1}=f_2+f_1=1+1=2
+            </me>
+            and since 1 is an integer and thus <m>2=2\cdot 1</m> is even. 
+        </p>
+        <p>
+            As we are using PCI we need to show our next base case of 2.
+            <me>
+                f_{3\cdot (2)}=f_6=f_5+f_4=8
+            </me>
+            (see <xref ref="ex-count-fib"/> for the complete calculation of <m>f_6</m>) and since 4 is an integer and thus <m>8=2\cdot 4</m> is even. 
+        </p>
+        <p>
+            Hence we have established the base cases:
+            <me>
+                P(1): f_{3\cdot(1)}\text{ is even}
+            </me>
+            and
+            <me>
+                P(2):f_{3\cdot(2)} \text{ is even}
+            </me>
+            
+        </p>
+        <p>
+            <alert>(ii) (Induction Assumption):</alert>
+        </p>
+        <p>
+            Assume we can find an <m>n\in\N</m> such that 
+            <me>
+                f_{3t} \text{ is even}
+            </me>
+            for any <m>t\in\N</m> such that <m>1\leq t\lt n</m>
+        </p>
+        <p>
+            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n)\right)}</m></alert>
+        </p>
+        <p>
+            Calculate:
+        </p>
+        <md>
+            <mrow>f_{3n}\amp=f_{3n-1}+f_{3n-2}</mrow>
+            <mrow> \amp=f_{3n-2}+f_{3n-3}+f_{3n-2}</mrow>
+            <mrow> \amp=2(f_{3n-2})+f_{3(n-1)}</mrow>
+        </md>
+        <p>
+            Hence, by induction assumption, <m>f_{3(n-1)}</m> is even. Thus by definition of even, we can find an integer <m>m</m> such that <m>f_{3(n-1)}=2m</m>
+        </p>
+        <p>
+            Calculate:
+        </p>
+        <md>
+            <mrow>f_{3n}\amp=2f_{3n-2}+2m</mrow>
+            <mrow> \amp=2(f_{3n-2+m})</mrow>
+        </md>
+        <p>
+            Thus by definition of even, <m>f_{3n}</m> is even. Thus by proof by PCI, <m>f_{3n}</m> is even for all <m>n\in \mathbb{N}</m>
+        </p>
+    </proof>
+
+    </example>
+  
+    <example>
+      <p>
+        
+            <alert>Prove:</alert> For any <m>m\in\N</m> such that <m>m\geq 1</m> we have <m>f_{3m+1}</m> is odd 
+        
+      </p>
+      <proof>
+        
+        <p>
+            <alert>(i) (Base Case):</alert> 
+        </p> 
+        <p>
+            Since, again, we are to show this for any <m>m\geq 1</m>, our first base case is 1!
+            <me>
+                f_{3(1)+1}=f_4=f_3+f_2=(f_2+f_1)+f_2=(1+1)+1=3
+            </me>
+            Since 1 is an integer and <m>3=1\cdot(1)+1</m> we have that 3 is odd. 
+        </p>
+        <p>
+            As we are using PCI we need to show our next base case of 2.
+            <me>
+                f_{3\cdot (2)+1}=f_7=f_6+f_5=13
+            </me>
+            (see <xref ref="ex-count-fib"/> for the complete calculation of <m>f_7</m>) and since 6 is an integer and thus <m>13=2\cdot 6+1</m> is odd. 
+        </p>
+        <p>
+            Hence, we have estableshed the base cases 
+            <me>
+                P(1):f_{3\cdot(1)+1}\text{ is odd}
+            </me>
+            and
+            <me>
+                P(2):f_{3\cdot(2)+1}\text{ is odd}
+            </me>
+            
+        </p>
+        <p>
+            <alert>(ii) (Induction Assumption):</alert>
+        </p>
+        <p>
+            Assume we can find an <m>n\in\N</m> such that 
+            <me>
+                f_{3t+1} \text{ is odd}
+            </me>
+            for any <m>t\in\N</m> such that <m>1\leq t\lt n</m>
+        </p>
+        <p>
+            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n)\right)}</m></alert>
+        </p>
+        <p>
+            Calculate:
+        </p>
+        <md>
+            <mrow>f_{3n+1}\amp=f_{3n}+f_{3n-1}</mrow>
+            <mrow> \amp=f_{3n}+f_{3n-2}+f_{3n-3}</mrow>
+            <mrow> \amp=2(f_{3n})+f_{3n-2}+f_{3(n-1)}</mrow>
+            <mrow> \amp=2(f_{3n})+f_{3(n-1)+1}+f_{3(n-1)}</mrow>
+        </md>
+        <p>
+            Note: we know <m>f_{3n}</m> and <m>f_{3(n-1)}</m> are even, because we just proved it. By our induction assumption, <m>f_{3(n-1)+1}</m>
+            is odd. Hence by definition of odd, we can find <m>l,m,a\in \mathbb{Z}</m> such that <m>f_{3n}=2l</m>, <m>f_{3(n-1)}=2m</m>, and
+            <m>f_{3(n-1)+1}=2a+1</m>.
+        </p>
+        <p>
+            Calculate:
+        </p>
+        <md>
+            <mrow>f_{3n}+f_{3(n-1)+1}+f_{3(n-1)}\amp=2l+2a+1+2m</mrow>
+            <mrow> \amp=2(l+a+m)+1</mrow>
+        </md>
+        <p>
+            Thus by definition of odd, <m>f_{3n+1}</m> is odd. Thus by proof by PCI, <m>f_{3n+1}</m> is odd for all <m>n\in \mathbb{N}</m>
+        </p>
+    </proof>
+    </example>
+</section>
