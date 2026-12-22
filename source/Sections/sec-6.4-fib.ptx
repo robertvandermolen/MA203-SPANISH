@@ -1,61 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-6-4-fib" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>The Fibonacci Sequence</title>
+  <title>La sucesión de Fibonacci</title>
   <p>
-    This next topic is one that stuck with me from my undergraduate experience. I was lucky enough to be taught by the Italian mathematician Dr. Annalisa Calini. She told us the story of her fellow Italian mathematician Fibonacci with such enthusiasm that I could never hope to match. Yet, here is my poor attempt. 
+    El próximo tema es uno que se me quedó grabado de mis años de universidad. Tuve la suerte de tomar clases con la Dra. Annalisa Calini, matemática italiana. Ella nos contó la historia de su compatriota, el también matemático Fibonacci, con un entusiasmo que yo jamás podría igualar. Aun así, aquí va mi humilde intento. 
   </p>
   <assemblage>
-    <title>The Story of Fibonacci</title>
+    <title>La historia de Fibonacci</title>
     <p>
-    Our story begins on <alert>Day 1</alert> with Fibonacci sitting in a park on a beautiful day. He notices <em>1 pair</em> young bunnies, male and female, hopping by.
+    Nuestra historia comienza el <alert>Día 1</alert>, con Fibonacci sentado en un parque en un hermoso día. Ve pasar, dando saltitos, <em>1 pareja</em> de conejitos jóvenes, macho y hembra.
   </p>
   <image source="/images/1-bunnie.png" width="35%"/>
   <p>
-    The next day, on <alert>Day 2</alert> Fibonacci returned to the same park and noticed the same <em>1 pair</em>, yet this time they have grown to rabbits, now biologically capable of procreating.
+    Al día siguiente, el <alert>Día 2</alert>, Fibonacci regresó al mismo parque y volvió a ver <em>1 pareja</em>, la misma, pero esta vez ya eran conejos hechos y derechos, biológicamente capaces de procrear.
   </p>
   <image source="/images/1-bunnie.png" width="44%"/>
   <p>
-    He again returned the following day, on <alert>Day 3</alert>, and on this day he noticed his pair of rabbits, but also another pair of bunnies, again paired as in one male and one female, giving us  a total of <em>2 pair</em> of rabbits. 
+    Regresó de nuevo al día siguiente, el <alert>Día 3</alert>, y ese día vio a su pareja de conejos, pero también a otra pareja de conejitos, de nuevo un macho y una hembra, lo que nos da un total de <em>2 parejas</em> de conejos. 
   </p>
   <image source="/images/2-bunnie.png" width="42%"/>
   <p>
-    Now on <alert>Day 4</alert> Fibonacci noticed his original pair had given birth again, as well as the first litter was now grown to the age of reproduction, giving us <em>3 pairs</em> of rabbits total. He deduced that it took one day for the rabbits to mature, and then another day for the rabbits to give birth to a new pair of bunnies.
+    El <alert>Día 4</alert>, Fibonacci notó que su pareja original había tenido crías otra vez y que, además, la primera camada ya había crecido hasta la edad de reproducirse, lo que nos da un total de <em>3 parejas</em> de conejos. Dedujo que los conejos tardaban un día en madurar y luego otro día en tener una nueva pareja de conejitos.
   </p>
   <image source="/images/3-bunnie.png" width="65%"/>
   <p>
-    On <alert>Day 5</alert> returning once again to this same park he noticed that his original pair was there, and their first litter but now the original pair and the first litter have both produced pairs of bunnies, leaving a total of <em>5 pairs</em> of rabbits at the park.
+    El <alert>Día 5</alert>, al regresar una vez más a ese mismo parque, vio que allí estaban su pareja original y la primera camada, pero que ahora tanto la pareja original como la primera camada habían producido parejas de conejitos, lo que dejaba un total de <em>5 parejas</em> de conejos en el parque.
   </p>
   <image source="/images/5-bunnie.png" width="100%"/>
   <p>
-    Later on Day 5, Fibonacci returns to his home and comes up with perhaps the greatest mathematical assumption in all of history, 
+    Más tarde, ese mismo Día 5, Fibonacci regresó a su casa y se le ocurrió la que quizás sea la suposición matemática más grandiosa de toda la historia: 
     <me>
-        \mathbf{\text{ Assume that rabbits never die! }}
+        \mathbf{\text{ ¡Supongamos que los conejos nunca mueren! }}
     </me>
-    Then asked himself how many rabbits would be there on day 6, or 7, or 8, or even 1000...
+    Luego se preguntó cuántos conejos habría allí el día 6, o el 7, o el 8, o incluso el 1000...
   </p>
   
   </assemblage>
 
   <p>
-   To create a formal definition of the fibonacci we use the concept of inductive definitions. An inductive definition is one which takes the form of PMI, specifically where we first define a base case and then we define the inductive step
+   Para dar una definición formal de la sucesión de Fibonacci, usamos el concepto de definición inductiva. Una definición inductiva es una que toma la forma del PIM; específicamente, primero definimos un caso base y luego definimos el paso inductivo.
   </p>
   
   <definition xml:id="def-fibonacci">
-  <title>The Fibonacci Numbers</title>
-  <idx><h>fibonacci sequence</h></idx>
+  <title>Los números de Fibonacci</title>
+  <idx><h>sucesión de Fibonacci</h></idx>
     <statement>
         <p>
-            <alert>(i) (Bases Cases)</alert>
+            <alert>(i) (Casos base)</alert>
         </p>
         <p>
-           <me>f_1=1 \text{ and } f_2=1</me>
+           <me>f_1=1 \text{ y } f_2=1</me>
         </p>
         <p>
-            <alert>(ii) (Inductive Case)</alert>
+            <alert>(ii) (Caso inductivo)</alert>
         </p>
          <p>
-            To calculate any Fibonacci number, <m>f_n</m>, we add the two numbers that preceded it: 
+            Para calcular cualquier número de Fibonacci <m>f_n</m>, con <m>n\geq 3</m>, sumamos los dos números que lo preceden: 
         <me>
             f_n = f_{n-1} + f_{n-2}
         </me>
@@ -64,16 +64,16 @@
     </statement>
   </definition>
   <p>
-    For fun let's count some more rabbits.  
+    Por diversión, contemos algunos conejos más.  
   </p>
 <example xml:id="ex-count-fib">
     <p>
-        By definition 
+        Por definición, 
         <md>
             <mrow>f_1 \amp =1 </mrow>
             <mrow>f_2 \amp=1 </mrow>
-        </md>
-        then
+        </md>;
+        entonces,
         <md>
             <mrow>f_3 \amp=f_2+f_1=1+1=2 </mrow>
             <mrow>f_4 \amp=f_3+f_2=2+1=3 </mrow>
@@ -82,114 +82,114 @@
             <mrow>f_7 \amp=f_6+f_5=8+5=13 </mrow>
             <mrow>f_8 \amp=f_7+f_6=13+8=21 </mrow>
         </md>
-        so many bunnies...
+        tantos conejitos...
     </p>
 </example>
     <p>
-      The awake student, usually sitting somewhere right off the front row, will notice that when we defined the Fibonacci numbers we didn't just have a singular base case, and we didn't define the <m>n+1</m> case, which is slightly different from the procedure of induction. To this student I applaud you, that is correct; we instead used a slightly different version of induction, known commonly as complete induction.
+      El estudiante que está despierto, que por lo general se sienta cerca de la primera fila, notará que, cuando definimos los números de Fibonacci, no teníamos un solo caso base ni definimos el caso <m>n+1</m>, lo cual es un poco distinto del procedimiento de la inducción. A ese estudiante le digo: te aplaudo, tienes razón; usamos, en cambio, una versión un poco distinta de la inducción, conocida comúnmente como inducción completa.
     </p>
     <definition xml:id="def-pci">
-    <title>Principle of Complete Induction</title>
-    <idx><h>principle of complete induction</h></idx>
-    <idx><h>induction</h><h>complete</h></idx>
-    <idx><h>complete induction</h></idx>
+    <title>Principio de inducción completa</title>
+    <idx><h>principio de inducción completa</h></idx>
+    <idx><h>inducción</h><h>completa</h></idx>
+    <idx><h>inducción completa</h></idx>
         <statement>
            <p>
-        Let <m>k\in\N</m> and suppose <m>S</m> is a subset of <m>\mathbb{N}</m> with the following property:
+        Sea <m>k\in\N</m> y supongamos que <m>S</m> es un subconjunto de <m>\mathbb{N}</m> con <m>k\in S</m> y con la siguiente propiedad:
     </p>
     <p>
-        <m>\forall n\in \mathbb{N}</m> with <m>k\lt n</m> 
+        <m>\forall n\in \mathbb{N}</m> con <m>k\lt n</m>, 
     </p>
     <p>
-        if <m>\{k,k+1,k+2,k+3,...,n-1\} \subset S</m> then <m>n \in S</m>
+        si <m>\{k,k+1,k+2,k+3,...,n-1\} \subseteq S</m>, entonces <m>n \in S</m>.
     </p>
     <p>
-        Then <m>S=\{n\in\N\text{ }|\text{ }n\geq k\}</m> 
+        Entonces, <m>S</m> contiene a todos los números naturales mayores o iguales que <m>k</m>, es decir, <m>\{n\in\N\text{ }|\text{ }n\geq k\}\subseteq S</m>. 
     </p>
         </statement>
     </definition>
   
   <p>
-    Proving using complete induction amounts to a procedure almost identical to that of our traditional induction
+    Demostrar con inducción completa equivale a seguir un procedimiento casi idéntico al de nuestra inducción tradicional.
   </p>
   <assemblage>
-    <title>Proof of <m>\forall m\in\N</m> <m>m\geq k</m> <m>P(m)</m> with Complete Induction</title>
-    <idx><h>principle of complete induction</h><h>proof</h></idx>
-    <idx><h>complete induction</h><h>proof</h></idx>
+    <title>Demostración de <m>\forall m\in\N</m> <m>m\geq k</m> <m>P(m)</m> con inducción completa</title>
+    <idx><h>principio de inducción completa</h><h>demostración</h></idx>
+    <idx><h>inducción completa</h><h>demostración</h></idx>
     <p>
-      Proof:
+      Demostración:
       <ol marker="(i)">
         <li>
           <p>
-            <alert>(Base Steps)</alert> Show that <m>P(k)</m> and <m>P(k+1)</m> are true
+            <alert>(Pasos base)</alert> Mostramos que <m>P(k)</m> y <m>P(k+1)</m> son verdaderas
           </p>
         </li>
         <li>
           <p>
-            <alert>(Induction Assumption)</alert> Assume we can find an <m>n\in\N</m> such that <m>P(t)</m> is true for any <m>t\in\N</m> such that <m>k\leq t\lt n</m>
+            <alert>(Hipótesis de inducción)</alert> Sea <m>n\in\N</m> arbitrario, con <m>n\gt k+1</m>, y supongamos que <m>P(t)</m> es verdadera para cualquier <m>t\in\N</m> tal que <m>k\leq t\lt n</m>
           </p>
         </li>
         <li>
           <p>
-            <alert><m>\mathbf{\left(\text{Prove: }P(n)\right)}</m></alert> ... thus <m>P(n)</m> is true
+            <alert><m>\mathbf{\left(\text{Demostrar: }P(n)\right)}</m></alert> ... así, <m>P(n)</m> es verdadera
           </p>
         </li>
       </ol>
-      Therefore <m>\forall m\in\N</m> such that <m>m\geq k</m> then <m>P(m)</m> is true.
+      Por lo tanto, <m>\forall m\in\N</m> tal que <m>m\geq k</m>, <m>P(m)</m> es verdadera.
     </p>
   </assemblage>
   <p>
-    The astute student will note we are really doing nothing different here... as in PMI we said <em>for any</em> <m>n</m> so why not up to any <m>n-1</m>. But, this really allows us to do exactly what we have been doing its just that in step (iii) it becomes quite cumbersome to balance <m>n+1</m> everywhere, so this way just lets us use <m>n</m> as well sometimes we can just get some number less than <m>n</m> and it is there we would like to invoke the induction assumption not hitting exactly one number. This range version is much more versatile and it is the method that I personally just always default to.
+    El estudiante astuto notará que en realidad no estamos haciendo nada distinto... pues en el PIM dijimos <em>para cualquier</em> <m>n</m>, así que ¿por qué no hasta cualquier <m>n-1</m>? Pero esto en realidad nos permite hacer exactamente lo que hemos venido haciendo; lo que pasa es que en el paso (iii) se vuelve bastante engorroso hacer malabares con <m>n+1</m> por todas partes, y de esta manera simplemente podemos usar <m>n</m>. Además, a veces solo logramos llegar a algún número menor que <m>n</m>, y es ahí donde nos gustaría invocar la hipótesis de inducción sin tener que acertar un número exacto. Esta versión, que abarca todo un intervalo, es mucho más versátil, y es el método al que yo, personalmente, siempre recurro.
   </p>
     <example>
       <p>
-            <alert>Prove:</alert> For any <m>m\in\N</m> such that <m>m\geq 1</m> we have <m>f_{3m}</m> is even (every third Fibonacci number is even)
+            <alert>Demuestra:</alert> Para cualquier <m>m\in\N</m> tal que <m>m\geq 1</m>, tenemos que <m>f_{3m}</m> es par (uno de cada tres números de Fibonacci es par).
         </p>
       <proof>
         
         <p>
-            <alert>(i) (Base Cases):</alert> 
+            <alert>(i) (Casos base):</alert> 
         </p>
         <p>
-            As we are to show this result for any <m>m\geq 1</m>, our first base case will be 1!
+            Como debemos mostrar este resultado para cualquier <m>m\geq 1</m>, ¡nuestro primer caso base será 1!
             <me>
                 f_{3\cdot 1}=f_2+f_1=1+1=2
             </me>
-            and since 1 is an integer and thus <m>2=2\cdot 1</m> is even. 
+            y, como 1 es un entero, <m>2=2\cdot 1</m> es par. 
         </p>
         <p>
-            As we are using PCI we need to show our next base case of 2.
+            Como estamos usando el PIC, necesitamos mostrar nuestro próximo caso base, 2.
             <me>
                 f_{3\cdot (2)}=f_6=f_5+f_4=8
             </me>
-            (see <xref ref="ex-count-fib"/> for the complete calculation of <m>f_6</m>) and since 4 is an integer and thus <m>8=2\cdot 4</m> is even. 
+            (ver el <xref ref="ex-count-fib"/> para el cálculo completo de <m>f_6</m>) y, como 4 es un entero, <m>8=2\cdot 4</m> es par. 
         </p>
         <p>
-            Hence we have established the base cases:
+            Así, hemos establecido los casos base:
             <me>
-                P(1): f_{3\cdot(1)}\text{ is even}
+                P(1): f_{3\cdot(1)}\text{ es par}
             </me>
-            and
+            y
             <me>
-                P(2):f_{3\cdot(2)} \text{ is even}
+                P(2):f_{3\cdot(2)} \text{ es par}
             </me>
             
         </p>
         <p>
-            <alert>(ii) (Induction Assumption):</alert>
+            <alert>(ii) (Hipótesis de inducción):</alert>
         </p>
         <p>
-            Assume we can find an <m>n\in\N</m> such that 
+            Sea <m>n\in\N</m> arbitrario, con <m>n\gt 2</m>, y supongamos que 
             <me>
-                f_{3t} \text{ is even}
+                f_{3t} \text{ es par}
             </me>
-            for any <m>t\in\N</m> such that <m>1\leq t\lt n</m>
+            para cualquier <m>t\in\N</m> tal que <m>1\leq t\lt n</m>.
         </p>
         <p>
-            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n)\right)}</m></alert>
+            <alert>(iii) <m>\mathbf{\left(\text{Demostrar: }P(n)\right)}</m></alert>
         </p>
         <p>
-            Calculate:
+            Calculamos:
         </p>
         <md>
             <mrow>f_{3n}\amp=f_{3n-1}+f_{3n-2}</mrow>
@@ -197,17 +197,17 @@
             <mrow> \amp=2(f_{3n-2})+f_{3(n-1)}</mrow>
         </md>
         <p>
-            Hence, by induction assumption, <m>f_{3(n-1)}</m> is even. Thus by definition of even, we can find an integer <m>m</m> such that <m>f_{3(n-1)}=2m</m>
+            Así, por la hipótesis de inducción, <m>f_{3(n-1)}</m> es par. Por lo tanto, por la definición de par, podemos encontrar un entero <m>m</m> tal que <m>f_{3(n-1)}=2m</m>.
         </p>
         <p>
-            Calculate:
+            Calculamos:
         </p>
         <md>
             <mrow>f_{3n}\amp=2f_{3n-2}+2m</mrow>
-            <mrow> \amp=2(f_{3n-2+m})</mrow>
+            <mrow> \amp=2(f_{3n-2}+m)</mrow>
         </md>
         <p>
-            Thus by definition of even, <m>f_{3n}</m> is even. Thus by proof by PCI, <m>f_{3n}</m> is even for all <m>n\in \mathbb{N}</m>
+            Por lo tanto, por la definición de par, <m>f_{3n}</m> es par. Así, mediante una demostración por el PIC, <m>f_{3n}</m> es par para todo <m>n\geq 1</m>.
         </p>
     </proof>
 
@@ -216,75 +216,75 @@
     <example>
       <p>
         
-            <alert>Prove:</alert> For any <m>m\in\N</m> such that <m>m\geq 1</m> we have <m>f_{3m+1}</m> is odd 
+            <alert>Demuestra:</alert> Para cualquier <m>m\in\N</m> tal que <m>m\geq 1</m>, tenemos que <m>f_{3m+1}</m> es impar. 
         
       </p>
       <proof>
         
         <p>
-            <alert>(i) (Base Case):</alert> 
+            <alert>(i) (Casos base):</alert> 
         </p> 
         <p>
-            Since, again, we are to show this for any <m>m\geq 1</m>, our first base case is 1!
+            Como, de nuevo, debemos mostrar esto para cualquier <m>m\geq 1</m>, ¡nuestro primer caso base es 1!
             <me>
                 f_{3(1)+1}=f_4=f_3+f_2=(f_2+f_1)+f_2=(1+1)+1=3
             </me>
-            Since 1 is an integer and <m>3=1\cdot(1)+1</m> we have that 3 is odd. 
+            Como 1 es un entero y <m>3=2\cdot(1)+1</m>, tenemos que 3 es impar. 
         </p>
         <p>
-            As we are using PCI we need to show our next base case of 2.
+            Como estamos usando el PIC, necesitamos mostrar nuestro próximo caso base, 2.
             <me>
                 f_{3\cdot (2)+1}=f_7=f_6+f_5=13
             </me>
-            (see <xref ref="ex-count-fib"/> for the complete calculation of <m>f_7</m>) and since 6 is an integer and thus <m>13=2\cdot 6+1</m> is odd. 
+            (ver el <xref ref="ex-count-fib"/> para el cálculo completo de <m>f_7</m>) y, como 6 es un entero, <m>13=2\cdot 6+1</m> es impar. 
         </p>
         <p>
-            Hence, we have estableshed the base cases 
+            Así, hemos establecido los casos base: 
             <me>
-                P(1):f_{3\cdot(1)+1}\text{ is odd}
+                P(1):f_{3\cdot(1)+1}\text{ es impar}
             </me>
-            and
+            y
             <me>
-                P(2):f_{3\cdot(2)+1}\text{ is odd}
+                P(2):f_{3\cdot(2)+1}\text{ es impar}
             </me>
             
         </p>
         <p>
-            <alert>(ii) (Induction Assumption):</alert>
+            <alert>(ii) (Hipótesis de inducción):</alert>
         </p>
         <p>
-            Assume we can find an <m>n\in\N</m> such that 
+            Sea <m>n\in\N</m> arbitrario, con <m>n\gt 2</m>, y supongamos que 
             <me>
-                f_{3t+1} \text{ is odd}
+                f_{3t+1} \text{ es impar}
             </me>
-            for any <m>t\in\N</m> such that <m>1\leq t\lt n</m>
+            para cualquier <m>t\in\N</m> tal que <m>1\leq t\lt n</m>.
         </p>
         <p>
-            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n)\right)}</m></alert>
+            <alert>(iii) <m>\mathbf{\left(\text{Demostrar: }P(n)\right)}</m></alert>
         </p>
         <p>
-            Calculate:
+            Calculamos:
         </p>
         <md>
             <mrow>f_{3n+1}\amp=f_{3n}+f_{3n-1}</mrow>
             <mrow> \amp=f_{3n}+f_{3n-2}+f_{3n-3}</mrow>
-            <mrow> \amp=2(f_{3n})+f_{3n-2}+f_{3(n-1)}</mrow>
-            <mrow> \amp=2(f_{3n})+f_{3(n-1)+1}+f_{3(n-1)}</mrow>
+            <mrow> \amp=f_{3n}+f_{3n-2}+f_{3(n-1)}</mrow>
+            <mrow> \amp=f_{3n}+f_{3(n-1)+1}+f_{3(n-1)}</mrow>
         </md>
         <p>
-            Note: we know <m>f_{3n}</m> and <m>f_{3(n-1)}</m> are even, because we just proved it. By our induction assumption, <m>f_{3(n-1)+1}</m>
-            is odd. Hence by definition of odd, we can find <m>l,m,a\in \mathbb{Z}</m> such that <m>f_{3n}=2l</m>, <m>f_{3(n-1)}=2m</m>, and
+            Nota: sabemos que <m>f_{3n}</m> y <m>f_{3(n-1)}</m> son pares, porque acabamos de demostrarlo. Por nuestra hipótesis de inducción, <m>f_{3(n-1)+1}</m>
+            es impar. Así, por las definiciones de par e impar, podemos encontrar <m>l,m,a\in \mathbb{Z}</m> tales que <m>f_{3n}=2l</m>, <m>f_{3(n-1)}=2m</m> y
             <m>f_{3(n-1)+1}=2a+1</m>.
         </p>
         <p>
-            Calculate:
+            Calculamos:
         </p>
         <md>
             <mrow>f_{3n}+f_{3(n-1)+1}+f_{3(n-1)}\amp=2l+2a+1+2m</mrow>
             <mrow> \amp=2(l+a+m)+1</mrow>
         </md>
         <p>
-            Thus by definition of odd, <m>f_{3n+1}</m> is odd. Thus by proof by PCI, <m>f_{3n+1}</m> is odd for all <m>n\in \mathbb{N}</m>
+            Por lo tanto, por la definición de impar, <m>f_{3n+1}</m> es impar. Así, mediante una demostración por el PIC, <m>f_{3n+1}</m> es impar para todo <m>n\geq 1</m>.
         </p>
     </proof>
     </example>

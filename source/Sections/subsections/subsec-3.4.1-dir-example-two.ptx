@@ -1,106 +1,106 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="sec-4-4-1-dir-example-two" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Direct Proof Example 2</title>
+<title>Demostración directa: ejemplo 2</title>
 <introduction>
-<p><alert>Prove:</alert> For all integers <m>x</m> and <m>y</m>, if <m>x</m> and <m>y</m> are both
-odd then <m>x+y</m> is even.</p>
+<p><alert>Demuestra:</alert> Para todos los enteros <m>x</m> e <m>y</m>, si <m>x</m> e <m>y</m> son ambos
+impares, entonces <m>x+y</m> es par.</p>
 
 <p></p>
-<p>Before we begin any proof we sing our song (play-along):</p>
-    <p>"What's the <m>{\color{red}{P}}</m>?"</p> 
+<p>Antes de comenzar cualquier demostración, cantamos nuestra canción (¡canta conmigo!):</p>
+    <p>“¿Cuál es la <m>{\color{red}{P}}</m>?”</p> 
     <answer>
-    <p><m>x</m> and <m>y</m> are both
-        odd</p>
+    <p><m>x</m> e <m>y</m> son ambos
+        impares</p>
     </answer>
-    <p>"What's the <m>{\color{blue}{Q}}</m>?"</p> 
+    <p>“¿Cuál es la <m>{\color{blue}{Q}}</m>?”</p> 
     <answer>
-    <p><m>x+y</m> is even</p>
+    <p><m>x+y</m> es par</p>
     </answer>
-    <p>"What're the definitions?" </p>
+    <p>“¿Cuáles son las definiciones?” </p>
     <answer>
-    <p>Odd (<xref ref="defn-odd"/>) and even (<xref ref="defn-even"/>)!</p>
+    <p>¡Impar (<xref ref="defn-odd"/>) y par (<xref ref="defn-even"/>)!</p>
     </answer>
-    <p>"Now, what to do?"</p> 
+    <p>“Y ahora, ¿qué haces tú?”</p> 
     <answer>
-    <p>A direct proof! (it is the only method we know so far)</p>
+    <p>¡Una demostración directa! (es el único método que conocemos hasta ahora)</p>
     </answer>
     
     
     <p></p>
-    <p><alert>The Breakdown:</alert></p>
+    <p><alert>El desglose:</alert></p>
     <p>
         <me>
-            {\color{orange}{\forall x,y\in\Z}}\text{ if }{\color{red}{x \text{ and }y\text{ are both odd}}}\text{ then }
-            {\color{blue}{x+y\text{ is even}}}
+            {\color{orange}{\forall x,y\in\Z}}\text{, si }{\color{red}{x \text{ e }y\text{ son ambos impares}}}\text{, entonces }
+            {\color{blue}{x+y\text{ es par}}}
         </me>
         
     </p>
     <p></p>
 </introduction>
 <subsection xml:id="sec-4-4-1-dir-example-two-begin" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title><m>{\color{red}{\text{The Beginning}}}</m></title>
+    <title><m>{\color{red}{\text{El comienzo}}}</m></title>
     <p>
-        Just as before we begin by "shoveling off" our <m>{\color{orange}{\text{beginning quantifier}}}</m>
-        (<xref ref="sec-3-4-arguments-with-quant"/>) by saying something along the lines of:
+        Igual que antes, comenzamos “quitándonos de encima” nuestro <m>{\color{orange}{\text{cuantificador inicial}}}</m>
+        (<xref ref="sec-3-4-arguments-with-quant"/>) diciendo algo como:
     </p>
     <p>
-        "Choose arbitrary integers <m>x</m> and <m>y</m>."
+        “Escogemos enteros arbitrarios <m>x</m> e <m>y</m>”.
     </p>
     <p></p>
     <p>
-        Now, we take care of the <m>{\color{red}{\text{beginning}}}</m> of our direct proof...
+        Ahora nos ocupamos del <m>{\color{red}{\text{comienzo}}}</m> de nuestra demostración directa...
     </p>
     <p>
-    <em>Assume the</em> <m>{\color{red}{P}}</m>
+    <em>Suponemos la</em> <m>{\color{red}{P}}</m>
     </p>
     <p>
-        So in our example we would write:
+        Así que, en nuestro ejemplo, escribiríamos:
     </p>
     <p>
-        "Assume both <m>x</m> and <m>y</m> are odd."
+        “Supongamos que <m>x</m> e <m>y</m> son ambos impares”.
     </p>
 </subsection>
 
 <subsection xml:id="sec-4-4-1-dir-example-two-muddle" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title><m>{\color{green}{\text{The Muddle}}}</m></title>
+    <title><m>{\color{green}{\text{El enredo}}}</m></title>
     <p>
-        Again, as will be quite often even after this class, we do not have much but the 
-        definitions (<xref ref="subsec-4-1-2-terms"/>), so we will apply these definitions 
-        (making note they involve quantifiers <xref ref="how-to-quantifiers" />).
+        De nuevo, como ocurrirá muy a menudo incluso después de esta clase, no tenemos mucho más que las 
+        definiciones (<xref ref="subsec-4-1-2-terms"/>), así que las aplicaremos 
+        (teniendo en cuenta que contienen cuantificadores; ver la <xref ref="how-to-quantifiers" />).
     </p>
     <p>
-        To apply the definition of odd (<xref ref="defn-odd"/>) to our integer <m>x</m> we <em>use</em> the 
-        <em>exists</em> from the proof to produce a new integer which will need a name,
-        lets name it <m>t</m>. This <m>t</m> can be found so that <m>x=2t+1</m>.
+        Para aplicar la definición de impar (<xref ref="defn-odd"/>) a nuestro entero <m>x</m>, <em>usamos</em> el 
+        <em>existe</em> de la definición para producir un entero nuevo, que necesitará un nombre;
+        llamémoslo <m>t</m>. Podemos encontrar este <m>t</m> de manera que <m>x=2t+1</m>.
     </p>
     <p>
-        Some questions that often arise here are: "but the proof says <m>k</m>?" Yet, 
-        in fear of sounding like a broken record we are <em>using/applying</em> the definition
-        of odd, and when using the <m>\exists</m> (by <xref ref="how-to-quantifiers" />) we can 
-        <em>find</em> some integer (in this example) to do the job. The <m>k</m> in the definition is 
-        just a stand-in for <em>some integer</em>.
+        Una pregunta que surge a menudo aquí es: “Pero ¿la definición no dice <m>k</m>?”. Pues, 
+        a riesgo de sonar como un disco rayado, estamos <em>usando/aplicando</em> la definición
+        de impar, y al usar el <m>\exists</m> (por la <xref ref="how-to-quantifiers" />) podemos 
+        <em>encontrar</em> algún entero (en este ejemplo) que haga el trabajo. La <m>k</m> de la definición 
+        no es más que un sustituto de <em>algún entero</em>.
     </p>
     <p>
-        So for our proof we could write:
+        Así que, en nuestra demostración, podríamos escribir:
     </p>
     <p>
-        "By the definition of odd we can find an integer <m>t</m> so that <m>x=2t+1</m>."
+        “Por la definición de impar, podemos encontrar un entero <m>t</m> tal que <m>x=2t+1</m>”.
     </p>
     <p>
-        Next, we do the exact same procedure with the <m>y</m>, but because <m>y</m> is a new number
-        and it is a brand new <em>application</em> of the definition of odd we can produce a 
-        a new integer (<xref ref="how-to-quantifiers" />), so this time lets name it <m>s</m>.
+        Luego hacemos exactamente lo mismo con <m>y</m>, pero, como <m>y</m> es un número nuevo
+        y esta es una <em>aplicación</em> totalmente nueva de la definición de impar, podemos producir 
+        un entero nuevo (<xref ref="how-to-quantifiers" />); esta vez llamémoslo <m>s</m>.
     </p>
     <p>
-        That is, in our proof we could write:
+        Es decir, en nuestra demostración podríamos escribir:
     </p>
     <p>
-        "Again, by the definition of odd, we can find an integer <m>s</m> such that <m>y=2s+1</m>."
+        “De nuevo, por la definición de impar, podemos encontrar un entero <m>s</m> tal que <m>y=2s+1</m>”.
     </p>
     <p>
-        Having successfully applied our definitions we now have <em>something</em> we can calculate 
-        with, so lets try to add what is in our <m>{\color{blue}{Q}}</m>, namely <m>{\color{blue}{x+y}}</m>
+        Como ya aplicamos nuestras definiciones con éxito, ahora tenemos <em>algo</em> con lo que podemos calcular, 
+        así que intentemos sumar lo que hay en nuestra <m>{\color{blue}{Q}}</m>, es decir, <m>{\color{blue}{x+y}}</m>:
     </p>
     <md>
         <mrow>{\color{blue}{x+y}}\amp=(2t+1)+(2s+1)</mrow>
@@ -109,60 +109,60 @@ odd then <m>x+y</m> is even.</p>
         <mrow>\amp=2(s+t+1)</mrow>
     </md>
     <p>
-        Now, we can (hopefully) <em>see</em> our definition of even at the last equality, signalling 
-        that we are ready for our <m>{\color{blue}{\text{end}}}</m>.
+        Ahora podemos (ojalá) <em>ver</em> nuestra definición de par en la última igualdad, lo que nos indica 
+        que ya podemos pasar a nuestro <m>{\color{blue}{\text{final}}}</m>.
     </p>
 </subsection>
 
 <subsection xml:id="sec-4-4-1-dir-example-two-end" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title><m>{\color{blue}{\text{The End}}}</m></title>
+    <title><m>{\color{blue}{\text{El final}}}</m></title>
     <p>
-        From the <m>{\color{green}{\text{muddle}}}</m>, we have:
+        Del <m>{\color{green}{\text{enredo}}}</m> tenemos:
         <me>
             x+y=2{\color{purple}{(s+t+1)}}
         </me>
     </p>
-    <p> To be able to make our conclusion <me>{\color{blue}{Q}}:\text{ } x+y \text{ is even}</me> 
-        we must, again, use the definition of even (<xref ref="defn-even"/>), which uses an existential 
-    quantifier. So we must (<xref ref="sec-3-4-arguments-with-quant"/>) be able to produce/point at an
-    integer, so that <m>x+y</m> is this integer times 2.</p>
-<p>We have exactly that, because (<xref ref="sec-4-1-1-what-we-assume" />) <m>{\color{purple}{s+t+1}}</m> is an 
-integer!</p>
+    <p> Para poder llegar a nuestra conclusión, <me>{\color{blue}{Q}}:\text{ } x+y \text{ es par}</me>,
+        tenemos que usar, de nuevo, la definición de par (<xref ref="defn-even"/>), que usa un cuantificador 
+    existencial. Así que tenemos que (<xref ref="sec-3-4-arguments-with-quant"/>) poder producir o señalar un
+    entero tal que <m>x+y</m> sea ese entero multiplicado por 2.</p>
+<p>¡Tenemos exactamente eso, porque (<xref ref="sec-4-1-1-what-we-assume" />) <m>{\color{purple}{s+t+1}}</m> es un 
+entero!</p>
 
 <p>
-    To write this in our proof we can say: 
+    Para escribir esto en nuestra demostración, podemos decir: 
 </p>
 
 <p>
-    "Since <m>{\color{purple}{s+t+1}}</m> is an integer, by definition of even, <m>x+y</m> is even."</p>
+    “Como <m>{\color{purple}{s+t+1}}</m> es un entero, por la definición de par, <m>x+y</m> es par”.</p>
 
 
 
-<p>Finally, we should end every proof with a wrap-up sentence. This sentence is to summarize the proof, most 
-    importantly laying out your proving method, in this example a direct proof. 
+<p>Por último, debemos terminar cada demostración con una oración de cierre. Esta oración resume la demostración y, lo más 
+    importante, indica tu método de demostración; en este ejemplo, una demostración directa. 
 </p>
 <p>
-    For this proof our wrap-up could look like:
+    Para esta demostración, nuestra oración de cierre podría ser:
 </p>
-<p> "Since we assumed that an arbitrary two integers <m>x</m> and <m>y</m> were odd and showed that <m>x+y</m> is even, we can conclude 
-    that for all integers <m>x</m> and <m>y</m>, whenever <m>x</m> and <m>y</m> are odd then <m>x+1</m> is even, by direct proof." 
+<p> “Como supusimos que dos enteros arbitrarios <m>x</m> e <m>y</m> eran impares y mostramos que <m>x+y</m> es par, podemos concluir 
+    que, para todos los enteros <m>x</m> e <m>y</m>, siempre que <m>x</m> e <m>y</m> sean impares, <m>x+y</m> es par, por demostración directa”. 
 </p> 
 <p>
-    Now let's see everything written together in a single spot.
+    Ahora veamos todo escrito en un solo lugar.
 </p>
 <example>
     
     
     
-    <p><alert>Prove:</alert> For all integers <m>x</m> and <m>y</m>, if <m>x</m> and <m>y</m> are both
-        odd then <m>x+y</m> is even</p>
+    <p><alert>Demuestra:</alert> Para todos los enteros <m>x</m> e <m>y</m>, si <m>x</m> e <m>y</m> son ambos
+        impares, entonces <m>x+y</m> es par.</p>
     <p>
-        Choose arbitrary integers <m>x</m> and <m>y</m>. Assume both <m>x</m> and <m>y</m> are odd.
-        By the definition of odd we can find an integer <m>t</m> so that <m>x=2t+1</m>. 
-        Again, by the definition of odd, we can find an integer <m>s</m> such that <m>y=2s+1</m>.
+        Escogemos enteros arbitrarios <m>x</m> e <m>y</m>. Supongamos que <m>x</m> e <m>y</m> son ambos impares.
+        Por la definición de impar, podemos encontrar un entero <m>t</m> tal que <m>x=2t+1</m>. 
+        De nuevo, por la definición de impar, podemos encontrar un entero <m>s</m> tal que <m>y=2s+1</m>.
     </p>
     <p>
-        Now calculate:
+        Ahora calculamos:
     </p>
     <md>
         <mrow>{\color{blue}{x+y}}\amp=(2t+1)+(2s+1)</mrow>
@@ -171,11 +171,11 @@ integer!</p>
         <mrow>\amp=2(s+t+1)</mrow>
     </md>
     <p>
-        Since <m>{\color{purple}{s+t+1}}</m> is an integer, by definition of even, <m>x+y</m> is even.
+        Como <m>{\color{purple}{s+t+1}}</m> es un entero, por la definición de par, <m>x+y</m> es par.
     </p>
     <p>
-    Since we assumed that an arbitrary two integers <m>x</m> and <m>y</m> were odd and showed that <m>x+y</m> is even, we can conclude 
-that for all integers <m>x</m> and <m>y</m>, whenever <m>x</m> and <m>y</m> are odd then <m>x+1</m> is even, by direct proof.
+    Como supusimos que dos enteros arbitrarios <m>x</m> e <m>y</m> eran impares y mostramos que <m>x+y</m> es par, podemos concluir 
+que, para todos los enteros <m>x</m> e <m>y</m>, siempre que <m>x</m> e <m>y</m> sean impares, <m>x+y</m> es par, por demostración directa.
     </p>
 </example>
 

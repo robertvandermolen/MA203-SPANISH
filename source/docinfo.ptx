@@ -1,34 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- The docinfo block is the analogue to the latex preamble -->
-<!-- This is where you can define macros and other book-wide -->
-<!-- settings. -->
+<!-- El bloque docinfo es el análogo del preámbulo de LaTeX -->
+<!-- Aquí puedes definir macros y otras configuraciones que -->
+<!-- se aplican a todo el libro. -->
 <docinfo xmlns:xi="http://www.w3.org/2001/XInclude">
-  <!-- A unique name for the book in a catalog; for example, see https://pretextbook.org/catalog.html and https://runestone.academy/ns/books/index. It contains a simple lowercase string with no dashes or other special characters. See https://pretextbook.org/doc/guide/html/sec-publishing-to-runestone-academy.html for more information. -->
-  <document-id>A Beginning, A Muddle, and An End: Proof Anyone can Prove</document-id>
-  <!-- A brief description for the book in a catalog; see the links above. The @shelf is used only when publishing to Runestone; see https://runestone.academy/ns/books/index for a list of valid values. You must copy these @shelf names exactly, including capitalization. -->
-  <blurb shelf="Introductioun to Proofs"> This book is taken from notes of a course on introduction to proofs. </blurb>
+  <!-- Un nombre único para el libro en un catálogo; por ejemplo, consulta https://pretextbook.org/catalog.html y https://runestone.academy/ns/books/index. Contiene una cadena sencilla en minúsculas, sin guiones ni otros caracteres especiales. Para más información, consulta https://pretextbook.org/doc/guide/html/sec-publishing-to-runestone-academy.html. -->
+  <document-id>Un comienzo, un enredo y un final: La prueba de que cualquiera puede demostrar</document-id>
+  <!-- Una breve descripción del libro para un catálogo; consulta los enlaces de arriba. El atributo @shelf se usa solo al publicar en Runestone; en https://runestone.academy/ns/books/index hay una lista de valores válidos. Debes copiar esos nombres de @shelf exactamente, incluidas las mayúsculas. -->
+  <blurb shelf="Introducción a las demostraciones"> Este libro proviene de los apuntes de un curso de introducción a las demostraciones. </blurb>
 
 
-  <!-- The next three lines are likely for mature projects only: -->
+  <!-- Las próximas tres líneas probablemente sean solo para proyectos avanzados: -->
 
   <brandlogo url="" source="images/Book-cover.png"/> 
   <!-- <covers front="images/front.pdf" back="images/back.pdf"/> -->
-  <!-- <document-id>unique-book-id</document-id> -->
+  <!-- <document-id>identificador-unico-del-libro</document-id> -->
 
-  <!-- macros for defining latex math shortcuts. It is good practice -->
-  <!-- to define these semantically, so that the macro relates to what-->
-  <!-- it defines. -->
+  <!-- macros para definir abreviaturas matemáticas de LaTeX. Es buena -->
+  <!-- práctica definirlas semánticamente, de modo que la macro se -->
+  <!-- relacione con lo que define. -->
   <macros> \newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R} </macros>
 
-  <!-- If you put any latex-image elements you can include preambles -->
-  <!-- for those in the next element. -->
+  <!-- Si usas elementos latex-image, puedes incluir sus preámbulos -->
+  <!-- en el próximo elemento. -->
   <latex-image-preamble> \usepackage{tikz, pgfplots} \usetikzlibrary{positioning,matrix,arrows} \usetikzlibrary{shapes,decorations,shadows,fadings,patterns} \usetikzlibrary{decorations.markings} \usepackage{mathrsfs}</latex-image-preamble>
 
-  <!-- It is possible to rename elements: -->
-  <!-- <rename element="assemblage" xml:lang="en-US">Summary</rename> -->
+  <!-- Es posible cambiar el nombre de los elementos: -->
+  <!-- <rename element="assemblage" xml:lang="es-ES">Resumen</rename> -->
 
-  <!-- Specify the default type of cross reference: -->
+  <!-- Correcciones y textos que faltan en la traducción al español -->
+  <!-- que trae PreTeXt (sin estas líneas saldrían en inglés): -->
+  <rename element="acknowledgement" xml:lang="es-ES">Agradecimientos</rename>
+  <rename element="assemblage" xml:lang="es-ES">Recuadro</rename>
+  <rename element="search-book" xml:lang="es-ES">Buscar en el libro</rename>
+  <rename element="copy" xml:lang="es-ES">Copiar</rename>
+  <rename element="embed" xml:lang="es-ES">Incrustar</rename>
+  <rename element="embed-this-page" xml:lang="es-ES">Incrustar esta página</rename>
+  <rename element="standalone" xml:lang="es-ES">Página independiente</rename>
+  <rename element="profile" xml:lang="es-ES">Perfil</rename>
+  <rename element="calculator" xml:lang="es-ES">Calculadora</rename>
+  <rename element="top" xml:lang="es-ES">Inicio</rename>
+  <rename element="open-new-tab" xml:lang="es-ES">Abrir en una pestaña nueva</rename>
+  <rename element="readability-settings" xml:lang="es-ES">Opciones de lectura</rename>
+  <rename element="readability-line-height" xml:lang="es-ES">Interlineado</rename>
+  <rename element="readability-content-font-size" xml:lang="es-ES">Tamaño de la letra</rename>
+  <rename element="readability-theme" xml:lang="es-ES">Tema</rename>
+  <rename element="readability-theme-system" xml:lang="es-ES">Sistema</rename>
+  <rename element="readability-theme-light" xml:lang="es-ES">Claro</rename>
+  <rename element="readability-theme-dark" xml:lang="es-ES">Oscuro</rename>
+  <rename element="readability-assistive-technologies" xml:lang="es-ES">Tecnologías de asistencia</rename>
+  <rename element="readability-expose-permalinks" xml:lang="es-ES">Mostrar enlaces permanentes</rename>
+  <rename element="reset-all" xml:lang="es-ES">Restablecer todo</rename>
+  <rename element="scratch-activecode" xml:lang="es-ES">Borrador de ActiveCode</rename>
+
+  <!-- Especificar el tipo predeterminado de referencia cruzada: -->
   <!-- <cross-references text="type-global" /> -->
 
 

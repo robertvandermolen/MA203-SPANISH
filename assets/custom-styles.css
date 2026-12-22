@@ -48,7 +48,7 @@
     background-image: linear-gradient(to right, #e9eff5, #e9eff5), linear-gradient(to right, #e9eff5, #e9eff5), linear-gradient(to right, rgba(0,0,0,.25), rgba(242,242,254,0)), linear-gradient(to left, rgba(0,0,0,.25), rgba(242,242,254,0));
 }
 
-/* Remove Greg-L on assemblage and everything else */
+/* Quitar la “L de Greg” (el borde en forma de L) de assemblage y de todo lo demás */
 .pretext-content article.theorem-like::after, .pretext-content article.definition-like::after, .pretext-content article.example-like::after, .pretext-content article.project-like::after, .pretext-content article.objectives::after, .pretext-content article.outcomes::after, .pretext-content article.remark-like::after {
   border-bottom: none !important;
 }
@@ -95,7 +95,7 @@ article[id*='example'] {
   border-left: solid 1pt gray;
 }
 
-/*separate proof environment in example solutions:*/
+/*separar el entorno de demostración en las soluciones de los ejemplos:*/
 /* article .remark-like .proof {
   margin-top: 1em;
   padding-left: 1ex;
@@ -108,7 +108,7 @@ article.proof {
   border-right: none !important;
 }
 
-/*change qed symbol:*/
+/*cambiar el símbolo de fin de demostración (qed):*/
 .pretext-content .proof:after{
   content: "qed";
   font-variant: small-caps;
@@ -132,7 +132,7 @@ article.theorem-like:after {
   /* border-bottom: none !important; */
 }
 
-/*style toc */
+/*estilo del índice */
 /*#toc ul li a, #toc ul li a:link, #toc ul li a:visited {
     color: #20477b;
     background: #e2e6e8;
@@ -188,7 +188,7 @@ pretext-content .summary-links a, .pretext-content .summary-links a:link, .prete
   border-color: #223843;
 } */
 
-/* style case headings
+/* estilo de los encabezados de los casos
 .pretext-content .case > .heading{
   display: inline;
   text-decoration: underline;

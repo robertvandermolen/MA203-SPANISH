@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-4-1-where-we-start" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Where We Start</title>
+<title>Dónde comenzamos</title>
 <introduction>
     <p>
-    The biggest pain and question of all beginning proofs student is: 
-    <me>\text{"What can I assume?"}</me> To help answer that, we will begin every 
-    chapter with either a quick note or a detailed list. 
+    El mayor dolor de cabeza, y la mayor pregunta, de todo estudiante que comienza a hacer demostraciones es: 
+    <me>\text{“¿Qué puedo suponer?”}</me> Para ayudarte a responderla, comenzaremos cada 
+    capítulo con una nota breve o con una lista detallada. 
     </p>
 </introduction>
 
 
-<!-- Subsection -->
+<!-- Subsección -->
 <xi:include href="./subsections/subsec-3.1.1-what-we-assume.ptx" />
 <xi:include href="./subsections/subsec-3.1.2-terms.ptx" />
 

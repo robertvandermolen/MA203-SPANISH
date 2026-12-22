@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-2-1" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Quantifiers</title>
+  <title>Cuantificadores</title>
   <introduction>
     <p>
-      <idx><h>predicate</h></idx>
-      It is now time to take care of those statements that were not propositions from <xref ref="not-prop-example"/>, but have 
-      probably been bugging you this whole time like: <m>x+2=4</m>, which are known as an <term>open statement</term> or 
-      <term>predicate</term>. But how on earth are we to do mathematics and these sentences 
-      not be in our lexicon? To handle these we need to quantify the <m>x</m>, by saying we can find a number so that 
-      <m>x+2=4</m>. Before quantifying the statement you didn't even need to assume <m>x</m> was a number! 
+      <idx><h>predicado</h></idx>
+      Llegó la hora de ocuparnos de esos enunciados del <xref ref="not-prop-example"/> que no eran proposiciones, pero que 
+      probablemente te han estado molestando todo este tiempo, como <m>x+2=4</m>. A un enunciado así se le conoce como <term>enunciado abierto</term> o 
+      <term>predicado</term>. Pero ¿cómo rayos vamos a hacer matemáticas si estas oraciones 
+      no están en nuestro léxico? Para manejarlas tenemos que cuantificar la <m>x</m>, diciendo que podemos encontrar un número tal que 
+      <m>x+2=4</m>. ¡Antes de cuantificar el enunciado, ni siquiera tenías que suponer que <m>x</m> era un número! 
     </p>
     <p>
-      "But Dr. Rob, I could tell <m>x</m> was a number by context!" 
+      “Pero, Dr. Rob, ¡por el contexto se notaba que <m>x</m> era un número!”. 
     </p>
     <p>
-      But what context was that? Was it that this is a math class and I'm a math professor? Even so, what kind of number? A 
-      rational number (fractions)? A positive number? An imaginary number?
+      Pero ¿qué contexto era ese? ¿Que esta es una clase de matemáticas y yo enseño matemáticas? Aun así, ¿qué clase de número? ¿Un 
+      número racional (fracciones)? ¿Un número positivo? ¿Un número imaginario?
     </p>
   </introduction>
 
-<!-- Subsections -->
+<!-- Subsecciones -->
   <xi:include href="./subsections/subsec-1.5.1-basic-sets.ptx" />
   <xi:include href="./subsections/subsec-1.5.2-basic-uni.ptx" />
   <xi:include href="./subsections/subsec-1.5.3-truth-set.ptx" />

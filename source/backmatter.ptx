@@ -1,23 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- This file contains all of the "backmatter" material -->
-<!-- In comments, we show examples of how to have hints to divisional -->
-<!-- excercies appear in a section, and then their -->
-<!-- solutions in the next. Then there is an appendix -->
-<!-- with all notation generated, and finally the index. -->
+<!-- Este archivo contiene todo el material de las páginas finales. -->
+<!-- En los comentarios mostramos ejemplos de cómo hacer que las -->
+<!-- pistas de los ejercicios de cada división aparezcan en una -->
+<!-- sección y sus soluciones en la siguiente. Luego hay un apéndice -->
+<!-- con toda la notación generada y, por último, el índice. -->
 <backmatter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="backmatter">
-  <title>Backmatter</title>
+  <title>Páginas finales</title>
 
-  <!-- <solutions divisional="hint"> <title>Selected Hints</title> </solutions> -->
+  <!-- <solutions divisional="hint"> <title>Pistas seleccionadas</title> </solutions> -->
 
-  <!-- <solutions divisional="solution"> <title>Selected Solutions</title> </solutions> -->
+  <!-- <solutions divisional="solution"> <title>Soluciones seleccionadas</title> </solutions> -->
 
-  <!-- <appendix> <title>List of Symbols</title> <notation-list/> </appendix> -->
+  <!-- <appendix> <title>Lista de símbolos</title> <notation-list/> </appendix> -->
 
-  <index> <title>Index</title> <index-list/> </index>
+  <index> <title>Índice alfabético</title> <index-list/> </index>
 
   <colophon>
-    <p> This book was authored in <pretext />. </p>
+    <p> Este libro se escribió con <pretext />. </p>
   </colophon>
 </backmatter>
-

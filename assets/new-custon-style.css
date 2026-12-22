@@ -1,6 +1,6 @@
 
-/* Since the detault style is loaded before the oscarlevin style, */
-/* some of the default style has to be undone */
+/* Como el estilo predeterminado se carga antes que el estilo oscarlevin, */
+/* hay que deshacer parte del estilo predeterminado */
 
 .ptx-content article.theorem-like::after, .ptx-content article.definition-like::after, .ptx-content article.example-like::after, .ptx-content article.project-like::after, .ptx-content article.remark-like::after, .ptx-content article.openproblem-like::after, .ptx-content article.openproblems-like::after, .ptx-content article.computation-like::after {
     content: unset;
@@ -68,31 +68,31 @@
    --remarklikehead: var(--yellow, hsl(330, 55%, 50%));
    --computationborder: var(--orangedull, hsl(180, 40%, 75%));
  
-   /* temporary workaround for setcolors.css use of assemblage */
+   /* solución temporal por la manera en que setcolors.css usa assemblage */
    --asemblagebackground: var(--assembbody) !important;
    --assemblageborder: var(--assembborder) !important;
  }
  
- /* We can style all the *-like environments:
+ /* Podemos darles estilo a todos los entornos *-like:
      definition-like,
      theorem-like,
      example-like,
      project-like,
      remark-like,
      computation-like,
-     goal-like, and
+     goal-like y
      assemblage-like.
-   We also could do something for proofs, and commentary.
+   También podríamos hacer algo para las demostraciones y los comentarios.
  
-   (should we style aside-like?  Or just copy from style_default?)
+   (¿deberíamos darle estilo a aside-like?  ¿O simplemente copiarlo de style_default?)
  
-   We define the style of environments in three steps: first the shape, then the color, and finally the shape and color of the heading/title.  The only reason to group these as such is that we can then have a common shape for differet *-like elements, but still allow for different colors to distinguish them.
+   Definimos el estilo de los entornos en tres pasos: primero la forma, luego el color y, por último, la forma y el color del encabezado/título.  La única razón para agruparlos así es que podemos tener una forma común para distintos elementos *-like y, aun así, permitir colores diferentes para distinguirlos.
  
-   Start with the important custom environments (theorem might be different from the other theorem-like, etc.), then clean up any standard *-like.
+   Comenzamos con los entornos personalizados importantes (theorem podría ser distinto de los demás theorem-like, etc.) y luego arreglamos los *-like estándar.
  
  */
  
- /* definitions, theorems, assemblages, with theorem-like.theorem distinguished */
+ /* definiciones, teoremas y assemblages; theorem-like.theorem se distingue de los demás */
  .ptx-content article.assemblage-like,
  .ptx-content article.definition-like,
  .ptx-content article.theorem-like.theorem {
@@ -160,7 +160,7 @@
    margin-top: 0.25em;
  }
  
- /* Examples and example-like; computation-like styled same as example-like with different colors */
+ /* Ejemplos y example-like; computation-like tiene el mismo estilo que example-like, pero con otros colores */
  .ptx-content article.example-like,
  .ptx-content article.computation-like {
    padding-left: 0.8em;
@@ -191,7 +191,7 @@
  
  
  .ptx-content .example-like.example > .heading {
-   border: 0.1em solid var(--examplehead);   /* maybe no border-left? */
+   border: 0.1em solid var(--examplehead);   /* ¿quizás sin border-left? */
    background: var(--examplehead);
    color: rgb(255, 255, 255);
  }
@@ -206,7 +206,7 @@
    color: black;
  }
  
- /* Project-like */
+ /* Entornos project-like */
  .ptx-content article.project-like {
    background-color: white;
    border: solid 3px var(--projectborder);
@@ -230,7 +230,7 @@
  }
  
  
- /* Goal-like */
+ /* Entornos goal-like */
  
  .ptx-content .goal-like {
    background-color: white;
@@ -261,7 +261,7 @@
    font-size: 120%;
  }
  
- /* remark-like */
+ /* entornos remark-like */
  
  .ptx-content article.remark-like {
    margin-top: 1.25em;
@@ -274,14 +274,14 @@
  }
  
  
- /* proofs */
+ /* demostraciones */
  
  .ptx-content section > .proof {
    margin-bottom: 1em;
  }
  
  
- /* Common fixes? */
+ /* ¿Arreglos comunes? */
  .ptx-content article.assemblage-like .heading::after,
  .ptx-content article.theorem-like.theorem .heading::after,
  .ptx-content article.theorem-like .heading::after,
@@ -290,8 +290,8 @@
    content: "";
  }
  
- /* Fixes for mathjax: */
- /* These gradients need to be adjusted to match background colors */
+ /* Arreglos para MathJax: */
+ /* Hay que ajustar estos degradados para que coincidan con los colores de fondo */
  .ptx-content .assemblage-like .MJXc-display,
  .ptx-content .definition-like .MJXc-display,
  .ptx-content .theorem-like.theorem .MJXc-display {
@@ -302,199 +302,40 @@
  }
  
  /*
- END OF STYLE_OSCARLEVIN
- (below is only stuff copied from style_default)
+ FIN DE STYLE_OSCARLEVIN
+ (lo que sigue es solo lo que se copió de style_default)
  */
  
  
  
- /* Assides, copied directly from style_default.css */
- /* next selector first part of the following is due to the mistake of
-    putting paragraph spacing in the margin-bottom
-    Redo when we fix that error */
- .ptx-content .aside-like {
-  /*   margin-top: -1.25em;
- */
+ /* ASIDES (las notas históricas), para PreTeXt 2.59 y versiones posteriores.
+    PreTeXt ahora convierte cada aside en una caja que se abre al hacer clic en su título y la coloca
+    por sí solo en el margen derecho.  Las reglas que antes estaban copiadas aquí se escribieron para
+    la versión anterior y empujaban el texto fuera de la pantalla, así que se quitaron.
+    En una pantalla ancha, además, hay que sacar la caja del flujo del texto.  De lo contrario, al
+    abrirla empuja hacia abajo las fórmulas que están a su lado. */
+ @media screen and (min-width: 1280px) {
+   .ptx-content details.aside-like {
      position: absolute;
-     margin-left: 45%;
-     overflow-x: hidden;
-     max-width: 495px;
-     max-height: 7em;
-     overflow-y: hidden;
-     border: none;
-     padding: 4px 10px 0 10px;
-     color: #888;
- }
- .ptx-content .example-like .aside-like {
-     margin-top: 0;
-     position: absolute;
- }
- .ptx-content .aside-like {
-     font-size: 90%;
- }
- .ptx-content .aside-like {
-   margin-bottom: 5px;
-   background-color: #f5faff;
-   box-shadow: 0 0 1.0em 0.2em #fff inset;
- }
- .ptx-content .aside-like:first-child {
-     margin-top: -2.25em;
- }
- .ptx-content .aside-like:after {
-   content  : "";
-   position : absolute;
-   z-index  : 1;
-   top   : 0em;
-   bottom   : 0;
-   left     : 0;
-   pointer-events   : none;
-   background-image : linear-gradient(to bottom,
-                     rgba(255,255,255, 0.4),
-                     rgba(255,255,255, 1) 90%);
-   width    : 550px;
-   height   : 8em;
- }
- /* example of where the following is needed? */
- /*
- .ptx-content .aside-like * {
-     background-color: #f5faff !important;
- }
- */
- .ptx-content .aside-like.front, .ptx-content .example-like .aside-like.front {
-   position: relative;
-   z-index: 0;
-   padding: 8px 15px 10px 15px;
-   padding: 2px 10px;
-   margin: 5px 0px 5px 10px;
-   border: 2px solid #dcebfa;
-   max-height: none;
-   max-width: 550px;
-   color: inherit;
-   font-size: 100%;
-   box-shadow: none;
- }
- .ptx-content .aside-like.front:after, .ptx-content .example-like .aside-like.front:after {
-     background-image: none;
- }
- .ptx-content .example-like .aside-like.front {
-     margin-top: 1.25em;
- }
- 
- .ptx-content .aside-like.front + .para{
-     margin-top: 1.25em !important;
-     padding-top: 0;
- }
- 
- 
- 
- .ptx-content .aside-like .aside-like {
-   background-color: #fafff5;
-   border: 1px dotted #aaa;
- }
- 
- .ptx-content article.aside-like > .para:first-child {
-     margin-top: 0;
- }
- 
- .ptx-content .aside-like > .heading {
-     font-size: 95%;
- }
- 
- .ptx-content .aside-like + *{
-     margin-top: 3em !important;
-     margin-right: 3em;
- }
- 
- /* on sufficiently large screens, there is enough of a margin to see part of the aside */
- 
- @media screen and (min-width: 943px) {
-   .ptx-content .aside-like + * {
-       margin-right: 0;
+     float: none;
+     left: calc(100% + 48px);
+     right: auto;
+     margin-left: 0;
+     width: 200px;
+     z-index: 10;
    }
  }
- 
- /* on a wide screen, asides should appear in the right margin */
- @media screen and (min-width: 1100px) {
-   .ptx-content .aside-like, .ptx-content .aside-like.front, .ptx-content .example-like .aside-like, .ptx-content .example-like .aside-like.front {
-       position: absolute;
-       margin-top: -2em;
-       margin-left: 660px;
-       max-width: 200px;  /* for some reason the width was too small, so I had to put width (next line) */
-       width: 200px;
-       color: inherit;
-   }
-   .ptx-content .aside-like.front, .ptx-content .example-like .aside-like.front {
-       max-height: none;
-       max-width: 223px;
-       border: 2px solid #dcebfa;
+
+ /* TÍTULOS DE LAS CAJAS (definiciones y ejemplos), para PreTeXt 2.59 y versiones posteriores.
+    El tema propio de PreTeXt ahora anula dos de las reglas de títulos de más arriba: los títulos de las
+    definiciones salían en negro sobre azul oscuro, y algunos títulos de los ejemplos quedaban encima del
+    texto.  Estas reglas los devuelven a como estaban. */
+ .ptx-content article.definition-like:not(.knowl__content, .born-hidden-knowl) > .heading:first-child {
+   color: #ffffff;
  }
-   .ptx-content .example-like .aside-like, .ptx-content .example-like .aside-like.front {
-       margin-left: 654px;  /* because .example-like has 6px of padding */
-   }
- 
-   .ptx-content .aside-like + * {
-       margin-top: 1.25em !important;
-   /*    background: none;  */
-       margin-right: 0;
-   }
- 
-   .ptx-content .aside-like.front:after, .ptx-content .example-like .aside-like.front:after {
-     background-image: none;
-   }
- 
-   .ptx-content .aside-like:nth-of-type(3n+1) {
-     margin-left: 660px;
- }
-   .ptx-content .aside-like:nth-of-type(3n) {
-     margin-left: 680px;
- }
-   .ptx-content .aside-like:nth-of-type(3n+2) {
-     margin-left: 640px;
- }
- }
- 
- .ptx-content .aside-like:hover:after, .ptx-content .aside-like:focus:after {
-     top: 3em;
-     height: auto;
-     background-image : none;
- }
- 
- .ptx-content .aside-like:hover, .ptx-content .aside-like:focus {
-     color: inherit;
-     padding: 2px 8px 0 8px;
-     border: 2px solid #dcebfa;
-     height: auto;
-     max-height: none;
- }
- .ptx-content .aside-like.front:hover, .ptx-content .aside-like.front:focus {
-     padding: 4px 10px;
- }
- 
- /* find a better way to handle asides in content that has a wide left margin */
- /* see http://pretext.jahrme.com/aside-in-knowl/section-1.html */
- .ptx-content section dl dd .aside-like {
-     margin-top: 0 !important;
-     margin-left: 100px !important;
- }
- .ptx-content section dl dd .aside-like.front {
-     margin-left: -300px !important;
- }
- 
- @media screen and (max-width: 1099px) {
-   .ptx-content .aside-like {
-     position: relative;
-     float: right;
-     z-index: 0;
-     overflow-x: hidden;
-     margin-left: 1em;
-     margin-top: 1em;
-     max-width: 195px;
-     max-height: 4em;
-     margin-right: -8em;
- }
-   .ptx-content li > .aside-like:last-child {
-     position: absolute;
- }
+ .ptx-content article.example-like:not(.knowl__content, .born-hidden-knowl) > .heading:first-child {
+   display: table;
+   margin-bottom: 0.25em;
  }
 
  article[id*='history'], .project-like {
@@ -523,35 +364,41 @@
     display:none !important;
   }
  
-  /* Custom box that resembles "investigate" but with a different title */
+  /* Caja personalizada que se parece a "investigate", pero con otro título */
 .custom-box {
-    border: 2px solid #007acc;  /* Border color similar to investigate */
-    border-radius: 8px;  /* Rounded corners */
+    border: 2px solid #007acc;  /* Color de borde parecido al de investigate */
+    border-radius: 8px;  /* Esquinas redondeadas */
     padding: 15px;
     margin: 20px 0;
-    background-color: #f9f9f9;  /* Light background */
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);  /* Subtle shadow */
+    background-color: #f9f9f9;  /* Fondo claro */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);  /* Sombra sutil */
 }
 
-/* Title styling */
+/* Estilo del título */
 .custom-box-title {
     font-size: 1.2em;
     font-weight: bold;
-    color: #007acc;  /* Same color as border */
+    color: #007acc;  /* El mismo color que el borde */
     margin-bottom: 10px;
     text-transform: uppercase;
 }
  
-.solution [class*="title"], /* Target any class with 'title' in its name */
-.solution [class*="number"], /* Target any class with 'number' in its name */
+.solution [class*="title"], /* Apunta a cualquier clase que tenga 'title' en su nombre */
+.solution [class*="number"], /* Apunta a cualquier clase que tenga 'number' en su nombre */
 .solution .header {
-    display: none; /* Experiment with these to see which works */
+    display: none; /* Prueba con estas para ver cuál funciona */
 }
  
-.answer [class*="title"], /* Target any class with 'title' in its name */
-.answer [class*="number"], /* Target any class with 'number' in its name */
+.answer [class*="title"], /* Apunta a cualquier clase que tenga 'title' en su nombre */
+.answer [class*="number"], /* Apunta a cualquier clase que tenga 'number' en su nombre */
 .answer .header {
-    display: none; /* Experiment with these to see which works */
+    display: none; /* Prueba con estas para ver cuál funciona */
+}
+
+/* Las dos reglas anteriores también ocultaban el nombre de una definición abierta desde dentro de una
+   respuesta o solución y dejaban una pestaña en blanco, así que ahí volvemos a mostrar el nombre. */
+.ptx-content .knowl__content article.definition-like > .heading > .title {
+    display: inline;
 }
 
 

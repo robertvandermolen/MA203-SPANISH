@@ -1,123 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-5-4-first-set-proofs" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>First Proofs with Sets</title>
+<title>Primeras demostraciones con conjuntos</title>
 <introduction>
 <p>
-    In the previous section we looked at many basic properties of sets. Now we will venture into some proofs that are more indicative of your future classes, and return (momentarily) back to the safety of numbers.
+    En la sección anterior vimos muchas propiedades básicas de los conjuntos. Ahora nos aventuraremos en algunas demostraciones más representativas de tus futuras clases y regresaremos (por un momento) a la seguridad de los números.
 </p>
 <p>
-    We first examine how one would prove a subset to be true.
+    Primero examinamos cómo se demuestra que un conjunto es un subconjunto de otro.
 </p>
 <assemblage>
-    <title>Proving <m>A\subseteq B</m></title>
+    <title>Cómo demostrar <m>A\subseteq B</m></title>
     <p>
-      Let <m>x\in A</m>
+      Sea <m>x\in A</m>
     </p>
     <p>
         ...
     </p>
     <p>
-        Therefore <m>x\in B</m>
+        Por lo tanto, <m>x\in B</m>
     </p>
   </assemblage>
   <p>
-    The keen-eyed student will notice that this is simply the direct proof applied to the definition of subset, specifically:
+    El estudiante de mirada aguda notará que esto es simplemente la demostración directa aplicada a la definición de subconjunto, específicamente:
     <me>
         \forall x\in\mathcal{U} \text{ }x\in A\implies x\in B
     </me>
-    We will see many examples of this proving method throughout the class, yet before we jump in, I'd like to note something for either the instructor or the diligent student who has been paying very close attention to the journey. I used to try and teach this by taking away the numbers, and instead using the <m>{\color{red}\text{beginning}}</m>, <m>{\color{green}\text{muddle}}</m> and the <m>{\color{blue}\text{end}}</m> in <xref ref="subsec-5-3-2-algebra-of-sets"/> instead of the now off-handed way you see presented here, but I believe the students felt like it was too jarring and then leaned away from subsets and set proofs, which was detrimental to their learning once we got to abstract algebra. So now I introduce these proofs with numbers in hopes that you leave the set theory section with the same love that you left the even and odd proofs. 
+    Veremos muchos ejemplos de este método de demostración a lo largo de la clase, pero, antes de lanzarnos, me gustaría señalar algo, ya sea para el instructor o para el estudiante diligente que ha estado siguiendo muy de cerca esta travesía. Antes trataba de enseñar esto quitando los números y usando, en su lugar, el <m>{\color{red}\text{comienzo}}</m>, el <m>{\color{green}\text{enredo}}</m> y el <m>{\color{blue}\text{final}}</m> en la <xref ref="subsec-5-3-2-algebra-of-sets"/>, y no de la manera más informal en que ahora lo ves presentado aquí; pero creo que a los estudiantes les resultaba demasiado desconcertante y luego se alejaban de los subconjuntos y de las demostraciones con conjuntos, lo cual perjudicaba su aprendizaje cuando llegábamos al álgebra abstracta. Así que ahora presento estas demostraciones con números, con la esperanza de que te despidas de la sección de teoría de conjuntos con el mismo amor con que te despediste de las demostraciones de pares e impares. 
    </p>
    </introduction>
   <subsection xml:id="sec-5-4-1-first-set-proofs-first-proof" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>The First Proof</title>
+    <title>La primera demostración</title>
     <introduction>
   <p>
-    Define the sets 
+    Definamos los conjuntos 
     <me>
-        A=\{x\in\Z\text{ }|\text{ }x=6a\text{ for some } a\in\Z\}
+        A=\{x\in\Z\text{ }|\text{ }x=6a\text{ para algún } a\in\Z\}
     </me>
     <me>
-        B=\{x\in\Z\text{ }|\text{ }x=2a\text{ for some } a\in\Z\}
+        B=\{x\in\Z\text{ }|\text{ }x=2a\text{ para algún } a\in\Z\}
     </me>
-    <alert>Prove:</alert> <m>A\subseteq B</m>
+    <alert>Demuestra:</alert> <m>A\subseteq B</m>
 </p>
-<p>Before we begin any proof we sing our song (play-along):</p>
-    <p>"What's the <m>{\color{red}{P}}</m>?"</p> 
+<p>Antes de comenzar cualquier demostración, cantamos nuestra canción (¡canta conmigo!):</p>
+    <p>“¿Cuál es la <m>{\color{red}{P}}</m>?”</p> 
     <answer>
     <p><m>x\in A</m></p>
     </answer>
-    <p>"What's the <m>{\color{blue}{Q}}</m>?"</p> 
+    <p>“¿Cuál es la <m>{\color{blue}{Q}}</m>?”</p> 
     <answer>
     <p><m>x\in B</m></p>
     </answer>
-    <p>"What're the definitions?" </p>
+    <p>“¿Cuáles son las definiciones?” </p>
     <answer>
-    <p>The definition of the sets written directly above silly goose!</p>
+    <p>¡Las definiciones de los conjuntos, escritas justo aquí arriba, cabeza de chorlito!</p>
     </answer>
-    <p>"Now, what to do?"</p> 
+    <p>“Y ahora, ¿qué haces tú?”</p> 
     <answer>
-    <p>A direct proof! (proof of a subset!)</p>
+    <p>¡Una demostración directa! (¡una demostración de subconjunto!)</p>
     </answer>
     
     
     <p></p>
         </introduction>
     <subsection xml:id="sec-5-4-2-begin" xmlns:xi="http://www.w3.org/2001/XInclude">
-        <title><m>{\color{red}{\text{The Beginning}}}</m></title>
+        <title><m>{\color{red}{\text{El comienzo}}}</m></title>
         <p>
-            To begin this proof we follow our procedure above, by choosing an arbitrary element of the set <m>A</m>, using words in the manner of:
+            Para comenzar esta demostración, seguimos nuestro procedimiento de arriba y escogemos un elemento arbitrario del conjunto <m>A</m>, con palabras como estas:
         </p>
         <p>
-            <me>\color{red}{\text{Let }s\in A}</me> 
+            <me>\color{red}{\text{Sea }s\in A}</me> 
         </p>
         <p>
-            That's all there is to it, we abscond with a random element of <m>A</m>, then drudge forward with our journey to show it is a member of <m>B</m>.
+            Eso es todo: nos fugamos con un elemento cualquiera de <m>A</m> y luego avanzamos, a duras penas, en nuestra travesía para mostrar que es miembro de <m>B</m>.
         </p>
     </subsection>
     <subsection xml:id="sec-5-4-3-muddle" xmlns:xi="http://www.w3.org/2001/XInclude">
-        <title><m>{\color{green}{\text{The Muddle}}}</m></title>
+        <title><m>{\color{green}{\text{El enredo}}}</m></title>
         <p>
-            I chose to begin with this example as <m>\color{green}{\text{the muddle}}</m> is almost identical to most of our other examples. That is, we simply state what it takes for <m>s</m> to belong to <m>A</m>. From the definition above of the set <m>A</m>, we see in the <em>condition</em> part of the set-builder notation it tells us that there must be an integer so that <m>s</m> is 6 times this integer (sound familiar?). To invoke this we could write something like:
+            Elegí comenzar con este ejemplo porque <m>\color{green}{\text{el enredo}}</m> es casi idéntico al de la mayoría de nuestros otros ejemplos. Es decir, simplemente enunciamos lo que se necesita para que <m>s</m> pertenezca a <m>A</m>. En la definición de arriba del conjunto <m>A</m>, vemos que la parte de la <em>condición</em> en la notación por comprensión nos dice que debe haber un entero tal que <m>s</m> sea 6 veces ese entero (¿te suena conocido?). Para invocar esto, podríamos escribir algo como:
         </p>
         <p>
-            By the definition of membership of <m>A</m>, we can produce some integer <m>t</m> so that <m>s=6t</m>.
+            Por la definición de pertenencia a <m>A</m>, podemos producir algún entero <m>t</m> tal que <m>s=6t</m>.
         </p>
     </subsection>
     <subsection xml:id="sec-5-4-4-end" xmlns:xi="http://www.w3.org/2001/XInclude">
-        <title><m>{\color{blue}{\text{The End}}}</m></title>
+        <title><m>{\color{blue}{\text{El final}}}</m></title>
         <p>
-            Now, for the end we need to finally get to the finish line, that is, finally conclude that our element <m>s</m> is indeed a member of <m>B</m>. For this, notice that 
+            Ahora, para el final, necesitamos cruzar la meta, es decir, concluir por fin que nuestro elemento <m>s</m> es, en efecto, miembro de <m>B</m>. Para esto, observa que 
             <me>
               s=6t=2\cdot(3t)  
             </me>
-            and since 3 is an integer and <m>t</m> is an integer we have that <m>3t</m> is an integer and hence <m>s</m> satisfies the condition to be in <m>B</m>.
+            y, como 3 es un entero y <m>t</m> es un entero, tenemos que <m>3t</m> es un entero y, por lo tanto, <m>s</m> satisface la condición para estar en <m>B</m>.
         </p>
         <p>
-            Next, we present it all in one place.
+            A continuación, lo presentamos todo en un solo lugar.
         </p>
         <example>
             <p>
-                Define the sets 
+                Definamos los conjuntos 
                 <me>
-                    A=\{x\in\Z\text{ }|\text{ }x=6a\text{ for some } a\in\Z\}
+                    A=\{x\in\Z\text{ }|\text{ }x=6a\text{ para algún } a\in\Z\}
                 </me>
                 <me>
-                    B=\{x\in\Z\text{ }|\text{ }x=2a\text{ for some } a\in\Z\}
+                    B=\{x\in\Z\text{ }|\text{ }x=2a\text{ para algún } a\in\Z\}
                 </me>
-                <alert>Prove:</alert> <m>A\subseteq B</m>
+                <alert>Demuestra:</alert> <m>A\subseteq B</m>
             </p>
             <p>
-                Proof:
+                Demostración:
             </p>
             <p>
-                Let <m>s\in A</m>, by definition of the set <m>A</m> we can find an integer <m>t</m> so that <m>s=6t</m>, yet note since <m>6=2\cdot 3</m> we have <m>s=6t=2\cdot(3t)</m>. Now, since <m>3</m> and <m>t</m> are integers we can conclude <m>3t</m> is an integer. Therefore by the definition of the set <m>B</m> we have that <m>s\in B</m> <m>\square</m>
+                Sea <m>s\in A</m>. Por la definición del conjunto <m>A</m>, podemos encontrar un entero <m>t</m> tal que <m>s=6t</m>; pero observa que, como <m>6=2\cdot 3</m>, tenemos <m>s=6t=2\cdot(3t)</m>. Ahora bien, como <m>3</m> y <m>t</m> son enteros, podemos concluir que <m>3t</m> es un entero. Por lo tanto, por la definición del conjunto <m>B</m>, tenemos que <m>s\in B</m>. <m>\square</m>
             </p>
         </example>
     </subsection>
 </subsection>
 
-<!-- include sections -->
+<!-- incluir las secciones -->
 <xi:include href="../Sections/subsections/subsec-5.4.3-more-examples.ptx" />
 
 </section>

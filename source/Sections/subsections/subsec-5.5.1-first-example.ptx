@@ -1,179 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="subsec-5-5-1-power-set-first-example" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>First Proof</title>
+<title>Primera demostración</title>
 <introduction>
 <p>
-    For our very first proof using the power set, we will now shed the numbers and prove for arbitrary sets <m>A</m> and <m>B</m>.
+    En nuestra primerísima demostración con el conjunto potencia, dejaremos atrás los números y demostraremos algo para conjuntos arbitrarios <m>A</m> y <m>B</m>.
 </p>
     <p>
-        <alert>Prove:</alert> <m>A \subseteq B</m> if and only if <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m>
+        <alert>Demuestra:</alert> <m>A \subseteq B</m> si y solo si <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m>.
     </p>
     <p>
-        This is a biconditional proof. Since it is like working with two proofs, we will use it as such and prove each statement separately. 
+        Esta es una demostración bicondicional. Como equivale a trabajar con dos demostraciones, así la trataremos, y demostraremos cada enunciado por separado. 
     </p>
     </introduction>
     <subsection xml:id="subsec-5-5-1-power-set-first-example-first-direction" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Proof of: <m>A \subseteq B</m> <m>\implies</m> <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m></title>
+<title>Demostración de: <m>A \subseteq B</m> <m>\implies</m> <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m></title>
 <introduction>
-    <p>Before we begin any proof we sing our song (play-along):</p>
-    <p>"What's the <m>{\color{red}{P}}</m>?"</p> 
+    <p>Antes de comenzar cualquier demostración, cantamos nuestra canción (¡canta conmigo!):</p>
+    <p>“¿Cuál es la <m>{\color{red}{P}}</m>?”</p> 
     <answer>
     <p><m>A\subseteq B</m></p>
     </answer>
-    <p>"What's the <m>{\color{blue}{Q}}</m>?"</p> 
+    <p>“¿Cuál es la <m>{\color{blue}{Q}}</m>?”</p> 
     <answer>
     <p><m>\mathscr{P}(A)\subseteq\mathscr{P}(B)</m></p>
     </answer>
-    <p>"What're the definitions?" </p>
+    <p>“¿Cuáles son las definiciones?” </p>
     <answer>
-    <p>The definition of power set (<xref ref="def-Power-Set"/>) and the definition of subset (<xref ref="defn-subset"/>)</p>
+    <p>La definición de conjunto potencia (<xref ref="def-Power-Set"/>) y la definición de subconjunto (<xref ref="defn-subset"/>)</p>
     </answer>
-    <p>"Now, what to do?"</p> 
+    <p>“Y ahora, ¿qué haces tú?”</p> 
     <answer>
-    <p>A direct proof</p>
+    <p>Una demostración directa</p>
     </answer>
     
     
     <p></p>
         </introduction>
     <subsection xml:id="sec-5-5-2-begin" xmlns:xi="http://www.w3.org/2001/XInclude">
-        <title><m>{\color{red}{\text{The Beginning}}}</m></title>
+        <title><m>{\color{red}{\text{El comienzo}}}</m></title>
         <p>
-            To begin, there is nothing fancy - we simply assume the "<m>P</m>." That is, we would write something simple like: 
+            Para comenzar, nada del otro mundo: simplemente suponemos la “<m>P</m>”. Es decir, escribiríamos algo sencillo como: 
         </p>
         <p>
-            Assume <m>A\subseteq B</m>
+            Supongamos que <m>A\subseteq B</m>.
         </p>
         <p>
-            Our goal is to prove that <m>\mathscr{P}(A)\subseteq\mathscr{P}(B)</m>, thus we need to prove a subset. To do this, we must choose an arbitrary element of <m>\mathscr{P}(A)</m> with language like:
+            Nuestra meta es demostrar que <m>\mathscr{P}(A)\subseteq\mathscr{P}(B)</m>, así que necesitamos demostrar que es un subconjunto. Para hacerlo, debemos escoger un elemento arbitrario de <m>\mathscr{P}(A)</m> con un lenguaje como:
         </p>
         <p>
-            Let <m>x\in\mathscr{P}(A)</m>
+            Sea <m>x\in\mathscr{P}(A)</m>.
         </p>
         <p>
-            It will be our objective to show that this element <m>x</m> also belongs to <m>\mathscr{P}(B)</m>.
+            Nuestro objetivo será mostrar que este elemento <m>x</m> también pertenece a <m>\mathscr{P}(B)</m>.
         </p>
     </subsection>
 
     <subsection xml:id="sec-5-5-2-muddle" xmlns:xi="http://www.w3.org/2001/XInclude">
-        <title><m>{\color{green}{\text{The Muddle}}}</m></title>
+        <title><m>{\color{green}{\text{El enredo}}}</m></title>
         <p>
-            I know, we have no numbers! What are we to do?
+            Ya sé, ¡no tenemos números! ¿Qué vamos a hacer?
         </p>
         <p>
-            Stay calm - we have not completely disregarded the mold. Usually in the muddle we invoke some definitions, so let's do that now, namely the definition of membership to the power set. We do this with language like:
+            Tranquilidad: no nos hemos salido del molde por completo. Por lo general, en el enredo invocamos algunas definiciones, así que hagámoslo ahora, en concreto con la definición de pertenencia al conjunto potencia. Lo hacemos con un lenguaje como:
         </p>
         <p>
-            By definition of the power set of <m>A</m>, we have that <m>x\subseteq A</m>. 
+            Por la definición del conjunto potencia de <m>A</m>, tenemos que <m>x\subseteq A</m>. 
         </p>
         <p>
-            As it is our objective to show that this element <m>x</m> also belongs to <m>\mathscr{P}(B)</m>, this means we need to show that <m>x</m> is a subset of <m>B</m>. To do this, we do so like any other proof of subset (kinda like the one we are in the middle of...) and choose a random element of <m>x</m>. We can do this with language like:
+            Como nuestro objetivo es mostrar que este elemento <m>x</m> también pertenece a <m>\mathscr{P}(B)</m>, necesitamos mostrar que <m>x</m> es un subconjunto de <m>B</m>. Para ello, procedemos como en cualquier otra demostración de subconjunto (más o menos como esta en la que estamos metidos...) y escogemos un elemento cualquiera de <m>x</m>. Podemos hacerlo con un lenguaje como:
         </p>
         <p>
-            Choose an arbitrary <m>a\in x</m>.
+            Escogemos un <m>a\in x</m> arbitrario.
         </p>
         <p>
-            Where to go from here?? Well, right before this we unraveled the fact that <m>x\subseteq A</m>. Hence by definition of subset we have <m>a\in A</m>. We could express this in our proof with the following language:
+            ¿¿Y ahora qué camino tomamos?? Bueno, justo antes de esto desenredamos el hecho de que <m>x\subseteq A</m>. Así, por la definición de subconjunto, tenemos que <m>a\in A</m>. Podríamos expresar esto en nuestra demostración con el siguiente lenguaje:
         </p>
         <p>
-            Since <m>x\subseteq A</m> and that we have assumed <m>a\in x</m>, by the definition of subset we can make the conclusion that <m>a\in A</m>.
+            Como <m>x\subseteq A</m> y hemos supuesto que <m>a\in x</m>, por la definición de subconjunto podemos sacar la conclusión de que <m>a\in A</m>.
         </p>
         <p>
-            Hark! Our very first assumption was 'bout how the fair set <m>A</m> compares to the set <m>B</m>, more specifically that <m>A\subseteq B</m>. Hence in a similar fashion we could write the following conclusion:
+            ¡Oíd! Nuestra primerísima suposición versaba sobre cómo se compara el gentil conjunto <m>A</m> con el conjunto <m>B</m>; más específicamente, que <m>A\subseteq B</m>. Así, de manera similar, podríamos escribir la siguiente conclusión:
         </p>
         <p>
-            Since we assumed <m>A\subseteq B</m> and since we have discovered that <m>a\in A</m>, by definition of subset we can conclude that <m>a\in B</m>. Hence, since we chose an arbitrary element <m>a\in x</m> and have shown that <m>a\in B</m> as well, by definition of subset we can conclude <m>x\subseteq B</m>.
+            Como supusimos que <m>A\subseteq B</m> y hemos descubierto que <m>a\in A</m>, por la definición de subconjunto podemos concluir que <m>a\in B</m>. Así, como escogimos un elemento arbitrario <m>a\in x</m> y hemos mostrado que también <m>a\in B</m>, por la definición de subconjunto podemos concluir que <m>x\subseteq B</m>.
         </p>
     </subsection>
 
     <subsection xml:id="sec-5-5-2-end" xmlns:xi="http://www.w3.org/2001/XInclude">
-        <title><m>{\color{blue}{\text{The End}}}</m></title>
+        <title><m>{\color{blue}{\text{El final}}}</m></title>
         <p>
-            Finally, we have just concluded that <m>x\subseteq B</m>, which is the defining condition for membership to the power set of <m>B</m>, thus we can conclude:
+            Por último, acabamos de concluir que <m>x\subseteq B</m>, que es la condición que define la pertenencia al conjunto potencia de <m>B</m>; por lo tanto, podemos concluir:
         </p>
         <p>
-            By definition of power set, since <m>x\subseteq B</m>, we have that <m>x\in\mathscr{P}(B)</m>. Therefore, as we chose <m>x\in\mathscr{P}(A)</m> arbitrarily, by definition of subset we have our desired result that <m>\mathscr{P}(A)\subseteq\mathscr{P}(B)</m>.
+            Por la definición de conjunto potencia, como <m>x\subseteq B</m>, tenemos que <m>x\in\mathscr{P}(B)</m>. Por lo tanto, como escogimos <m>x\in\mathscr{P}(A)</m> arbitrariamente, por la definición de subconjunto tenemos el resultado deseado: <m>\mathscr{P}(A)\subseteq\mathscr{P}(B)</m>.
         </p>
     </subsection>
     </subsection>
 
 <subsection xml:id="subsec-5-5-1-power-set-first-example-second-direction" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Proof of: <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m> <m>\implies</m>  <m>A \subseteq B</m> </title>
+<title>Demostración de: <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m> <m>\implies</m>  <m>A \subseteq B</m> </title>
 <introduction>
-    <p>Before we begin any proof we sing our song (play-along):</p>
-    <p>"What's the <m>{\color{red}{P}}</m>?"</p> 
+    <p>Antes de comenzar cualquier demostración, cantamos nuestra canción (¡canta conmigo!):</p>
+    <p>“¿Cuál es la <m>{\color{red}{P}}</m>?”</p> 
     <answer>
     <p><m>\mathscr{P}(A)\subseteq \mathscr{P}(B)</m></p>
     </answer>
-    <p>"What's the <m>{\color{blue}{Q}}</m>?"</p> 
+    <p>“¿Cuál es la <m>{\color{blue}{Q}}</m>?”</p> 
     <answer>
     <p><m>A\subseteq B</m></p>
     </answer>
-    <p>"What're the definitions?" </p>
+    <p>“¿Cuáles son las definiciones?” </p>
     <answer>
-    <p>The definition of power set (<xref ref="def-Power-Set"/>) and the definition of subset (<xref ref="defn-subset"/>)</p>
+    <p>La definición de conjunto potencia (<xref ref="def-Power-Set"/>) y la definición de subconjunto (<xref ref="defn-subset"/>)</p>
     </answer>
-    <p>"Now, what to do?"</p> 
+    <p>“Y ahora, ¿qué haces tú?”</p> 
     <answer>
-    <p>direct proof</p>
+    <p>Una demostración directa</p>
     </answer>
     
     
     <p></p>
         </introduction>
     <subsection xml:id="sec-5-5-2-begin-2" xmlns:xi="http://www.w3.org/2001/XInclude">
-        <title><m>{\color{red}{\text{The Beginning}}}</m></title>
+        <title><m>{\color{red}{\text{El comienzo}}}</m></title>
         <p>
-            This time to begin, we must assume this <em>new</em> "<m>P</m>." That is, we would write something simple like: 
+            Esta vez, para comenzar, debemos suponer esta <em>nueva</em> “<m>P</m>”. Es decir, escribiríamos algo sencillo como: 
         </p>
         <p>
-            Assume <m>\mathscr{P}(A)\subseteq \mathscr{P}(B)</m>
+            Supongamos que <m>\mathscr{P}(A)\subseteq \mathscr{P}(B)</m>.
         </p>
         <p>
-            Our goal is to prove that <m>A\subseteq B</m>, thus we need to <em>prove a subset</em>, to do this we must choose an arbitrary element of <m>A</m> with language like:
+            Nuestra meta es demostrar que <m>A\subseteq B</m>, así que necesitamos <em>demostrar que es un subconjunto</em>; para hacerlo, debemos escoger un elemento arbitrario de <m>A</m> con un lenguaje como:
         </p>
         <p>
-            Let <m>y\in A</m>
+            Sea <m>y\in A</m>.
         </p>
         
     </subsection>
 
     <subsection xml:id="sec-5-5-2-muddle-2" xmlns:xi="http://www.w3.org/2001/XInclude">
-        <title><m>{\color{green}{\text{The Muddle}}}</m></title>
+        <title><m>{\color{green}{\text{El enredo}}}</m></title>
         <p>
-            Now, what do we do?!
+            Y ahora, ¡¿qué hacemos?!
         </p>
         <p>
-            This time we don't even have any useful definitions to lean on... all we know is that <m>A</m> is a set, literally one of the most general objects ever, it can be anything...
+            Esta vez ni siquiera tenemos definiciones útiles en las cuales apoyarnos... lo único que sabemos es que <m>A</m> es un conjunto, literalmente uno de los objetos más generales que existen; puede ser cualquier cosa...
         </p>
         <p>
-            As we take a breath or two, we see that all we really have at this time is our assumption about power sets. Luckily we have just completed working our way through our examples of power set and recall that the singletons were one of the first sets we looked at. Hence we have that:
+            Después de respirar hondo una o dos veces, vemos que lo único que realmente tenemos en este momento es nuestra suposición sobre los conjuntos potencia. Por suerte, acabamos de recorrer nuestros ejemplos de conjuntos potencia y recordamos que los conjuntos unitarios fueron de los primeros conjuntos que examinamos. Así, tenemos que:
         </p>
         <p>
-            Since <m>y\in A</m>, by the definition of subset <m>\{y\}\subseteq A</m>, thus by the definition of power set we have that <m>\{y\}\in\mathscr{P}(A)</m>. Now, since we have assumed that <m>\mathscr{P}(A)\subseteq\mathscr{P}(B)</m>  by the definition of subset we have that <m>\{y\}\in\mathscr{P}(B)</m>. 
+            Como <m>y\in A</m>, por la definición de subconjunto, <m>\{y\}\subseteq A</m>; por lo tanto, por la definición de conjunto potencia, tenemos que <m>\{y\}\in\mathscr{P}(A)</m>. Ahora bien, como hemos supuesto que <m>\mathscr{P}(A)\subseteq\mathscr{P}(B)</m>, por la definición de subconjunto tenemos que <m>\{y\}\in\mathscr{P}(B)</m>. 
         </p>
     </subsection>
 
     <subsection xml:id="sec-5-5-2-end-2" xmlns:xi="http://www.w3.org/2001/XInclude">
-        <title><m>{\color{blue}{\text{The End}}}</m></title>
+        <title><m>{\color{blue}{\text{El final}}}</m></title>
         <p>
-            Given that <m>\{y\}\in\mathscr{P}(B)</m> by the definition of power set we can conclude that <m>\{y\}\subseteq B</m>, and by the definition of subset, since <m>y\in\{y\}</m> we have that <m>y\in B</m>. 
+            Dado que <m>\{y\}\in\mathscr{P}(B)</m>, por la definición de conjunto potencia podemos concluir que <m>\{y\}\subseteq B</m> y, por la definición de subconjunto, como <m>y\in\{y\}</m>, tenemos que <m>y\in B</m>. 
         </p>
         <p>
-            Yet, since we have chosen <m>y\in A</m> arbitrarily and have shown that <m>y\in B</m> by the definition of subset we can conclude that <m>A\subseteq B</m>, as desired.
+            Y, como hemos escogido <m>y\in A</m> arbitrariamente y hemos mostrado que <m>y\in B</m>, por la definición de subconjunto podemos concluir que <m>A\subseteq B</m>, como queríamos.
         </p>
     </subsection>
 <p>
-    Now that we have shown that both
+    Ahora que hemos mostrado tanto que
     <me>
         A\subseteq B \implies \mathscr{P}(A)\subseteq\mathscr{P}(B)
     </me>
-    and that 
+    como que 
     <me>
         \mathscr{P}(A)\subseteq\mathscr{P}(B) \implies A\subseteq B
-    </me>
-    we can conclude that 
+    </me>,
+    podemos concluir que 
     <me>
         A\subseteq B \iff \mathscr{P}(A)\subseteq\mathscr{P}(B)
     </me>
@@ -181,19 +181,18 @@
 </p>
     </subsection>
 <p>
-    We now give an abbreviated proof in a single location for the ease of the reader.
+    Ahora damos una demostración abreviada en un solo lugar, para comodidad del lector.
 </p>
   <example>
-    <p><alert>Prove:</alert> <m>A \subseteq B</m> if and only if <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m></p>
+    <p><alert>Demuestra:</alert> <m>A \subseteq B</m> si y solo si <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m>.</p>
     <p>[<m>\implies</m>]</p>
-    <p>Assume <m>A \subseteq B</m> Let <m>x \in \mathscr{P}(A)</m>. Hence by definition of power set, <m>x \subseteq A</m></p>
-    <p>By <xref ref="prop-a-subset-a"/> (b), since <m>x \subseteq A</m> and <m>A \subseteq B</m>
-        we can conclude <m>x \subseteq B</m>. Thus by definition of power set, <m>x \in \mathscr{P}(B)</m></p>
-    <p>Thus by direct proof, if <m>A \subseteq B</m> then <m>\mathscr{P}(A) \subseteq P(B)</m></p>
+    <p>Supongamos que <m>A \subseteq B</m>. Sea <m>x \in \mathscr{P}(A)</m>. Así, por la definición de conjunto potencia, <m>x \subseteq A</m>.</p>
+    <p>Por la <xref ref="prop-a-subset-a"/> (b), como <m>x \subseteq A</m> y <m>A \subseteq B</m>, 
+        podemos concluir que <m>x \subseteq B</m>. Por lo tanto, por la definición de conjunto potencia, <m>x \in \mathscr{P}(B)</m>.</p>
+    <p>Así, por demostración directa, si <m>A \subseteq B</m>, entonces <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m>.</p>
     <p>[<m>\impliedby</m>]</p>
-    <p>Assume that <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m>. Let <m>y \in A</m>. By definition of power set, <m>\{y\} \in P(A)</m>. Hence by
-        our assumption, <m>\{y\} \in \mathscr{P}(B)</m>. Hence by our assumption and the definition of power set, <m>\{y\} \in \mathscr{P}(A)</m>. Hence
-    <m>\{y\} \in \mathscr{P}(B)</m>. By definition of subset, since <m>y \in \{y\}</m> then <m>y \in B</m>.</p>
-    <p>Thus by direct and bi-directional proof, <m>A \subseteq B</m> if and only if <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m></p>
+    <p>Supongamos que <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m>. Sea <m>y \in A</m>. Por la definición de conjunto potencia, <m>\{y\} \in \mathscr{P}(A)</m>. Así, por
+        nuestra suposición, <m>\{y\} \in \mathscr{P}(B)</m>. Entonces, por la definición de conjunto potencia, <m>\{y\}\subseteq B</m> y, por la definición de subconjunto, como <m>y \in \{y\}</m>, tenemos que <m>y \in B</m>.</p>
+    <p>Por lo tanto, por demostración directa y de ida y vuelta, <m>A \subseteq B</m> si y solo si <m>\mathscr{P}(A) \subseteq \mathscr{P}(B)</m>.</p>
   </example>
 </subsection>

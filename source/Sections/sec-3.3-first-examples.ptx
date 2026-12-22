@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-4-3-first-examples" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Our First Proof</title>
+<title>Nuestra primera demostración</title>
 <introduction>
 <p>
-    Now that we have our first weapon in hand (the direct proof) let's start to slay our first dragon. 
+    Ahora que tenemos nuestra primera arma en la mano (la demostración directa), salgamos a matar a nuestro primer dragón. 
 </p>
 <p></p>
 <p>
-    <alert>Prove: </alert> For all integers <m>x</m>, whenever <m>x</m> is odd then <m>x+1</m> is even.
+    <alert>Demuestra: </alert> Para todo entero <m>x</m>, siempre que <m>x</m> sea impar, <m>x+1</m> es par.
 </p>
-<p>Before we begin any proof we sing our song (play-along):</p>
-    <p>"What's the <m>{\color{red}{P}}</m>?"</p> 
+<p>Antes de comenzar cualquier demostración, cantamos nuestra canción (¡canta conmigo!):</p>
+    <p>“¿Cuál es la <m>{\color{red}{P}}</m>?”</p> 
     <answer>
-    <p><m>x</m> is odd</p>
+    <p><m>x</m> es impar</p>
     </answer>
-    <p>"What's the <m>{\color{blue}{Q}}</m>?"</p> 
+    <p>“¿Cuál es la <m>{\color{blue}{Q}}</m>?”</p> 
     <answer>
-    <p><m>x+1</m> is even</p>
+    <p><m>x+1</m> es par</p>
     </answer>
-    <p>"What're the definitions?" </p>
+    <p>“¿Cuáles son las definiciones?” </p>
     <answer>
-    <p>Odd (<xref ref="defn-odd"/>) and even (<xref ref="defn-even"/>)!</p>
+    <p>¡Impar (<xref ref="defn-odd"/>) y par (<xref ref="defn-even"/>)!</p>
     </answer>
-    <p>"Now, what to do?"</p> 
+    <p>“Y ahora, ¿qué haces tú?”</p> 
     <answer>
-    <p>A direct proof! (it is the only method we know so far)</p>
+    <p>¡Una demostración directa! (es el único método que conocemos hasta ahora)</p>
     </answer>
     </introduction>
     

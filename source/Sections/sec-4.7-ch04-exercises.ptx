@@ -1,129 +1,124 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-4-7-ch04-exercises" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Exercises</title>
+<title>Ejercicios</title>
 <ol>
     <li>
         <p>
-            Using contraposition for the following prove for every integer <m>a</m> that
+            Usando contraposición, demuestra lo siguiente para todo entero <m>a</m>.
         </p>
         <ol>
             <li>
                 <p>
-                    if <m>a</m> is even then <m>a+1</m> is odd
+                    Si <m>a</m> es par, entonces <m>a+1</m> es impar.
                 </p>
             </li>
             <li>
                 <p>
-                    if <m>a</m> is odd then <m>a+2</m> is odd
+                    Si <m>a</m> es impar, entonces <m>a+2</m> es impar.
                 </p>
             </li>
             <li>
                 <p>
-                    if <m>a^2</m> is not divisible by 4 then <m>a</m> is odd
+                    Si <m>a^2</m> no es divisible por 4, entonces <m>a</m> es impar.
                 </p>
             </li>
         </ol>
     </li>
     <li>
         <p>
-            Using contradiction for the following prove for any integers <m>a</m> and <m>b</m> that
+            Usando contradicción, demuestra lo siguiente para cualesquiera enteros <m>a</m> y <m>b</m>.
         </p>
         <ol>
             <li>
                 <p>
-                    if <m>ab</m> is odd then both <m>a</m> and <m>b</m> are odd
+                    Si <m>ab</m> es impar, entonces tanto <m>a</m> como <m>b</m> son impares.
                 </p>
             </li>
             <li>
                 <p>
-                    if <m>a</m> is odd then <m>a+1</m> is even.
+                    Si <m>a</m> es impar, entonces <m>a+1</m> es par.
                 </p>
             </li>
         </ol>
     </li>
     <li>
         <p>
-            Using proof by cases for the following prove for any integer <m>a</m> that
+            Usando demostración por casos, demuestra lo siguiente para cualquier entero <m>a</m>.
         </p>
         <ol>
             <li>
                 <p>
-                    If 5 does not divide <m>a</m> then 5 does not divide <m>a^2</m>
+                    Si 5 no divide a <m>a</m>, entonces 5 no divide a <m>a^2</m>.
                 </p>
             </li>
             <li>
                 <p>
-                    <m>a(a-1)</m> is even
+                    <m>a(a-1)</m> es par.
                 </p>
             </li>
             <li>
                 <p>
-                    <m>2a-1</m> is odd
+                    <m>2a-1</m> es impar.
                 </p>
             </li>
             <li>
                 <p>
-                    <m>a^2+a+3</m> is odd
+                    <m>a^2+a+3</m> es impar.
                 </p>
             </li>
         </ol>
     </li>
     <li>
         <p>
-            Prove the following biconditional statments for any integers <m>a</m>, <m>b</m>, <m>c</m>, and <m>d</m> (you are allowed to divide for this exercise)
+            Demuestra los siguientes enunciados bicondicionales para cualesquiera enteros <m>a</m>, <m>b</m>, <m>c</m> y <m>d</m> (en este ejercicio se te permite dividir).
         </p>
         <ol>
             <li>
                 <p>
-                    <m>a</m> is odd if and only if <m>a+1</m> is even
+                    Si <m>c\neq 0</m>, entonces <m>ac|bc</m> si y solo si <m>a|b</m>. 
                 </p>
             </li>
             <li>
                 <p>
-                    <m>ac|bc</m> if and only if <m>a|b</m> 
-                </p>
-            </li>
-            <li>
-                <p>
-                    <m>a+c=b</m> and <m>2b-a=d</m> if and only if <m>a=b-c</m> and <m>b+c=d</m>
+                    <m>a+c=b</m> y <m>2b-a=d</m> si y solo si <m>a=b-c</m> y <m>b+c=d</m>.
                 </p>
             </li>
         </ol>
     </li>
     <li>
         <p>
-            Prove the following statements involving existential
+            Demuestra los siguientes enunciados que incluyen un existencial.
         </p>
         <ol>
             <li>
                 <p>
-                    For any integer <m>a</m> there exists an unique integer <m>b</m> so that <m>a+b=0</m>
+                    Para cualquier entero <m>a</m>, existe un único entero <m>b</m> tal que <m>a+b=0</m>.
                 </p>
             </li>
             <li>
                 <p>
-                    There exists a rational number <m>x</m> such that <m>x+\frac{3}{2}=4</m>
+                    Existe un número racional <m>x</m> tal que <m>x+\frac{3}{2}=4</m>.
                 </p>
             </li>
         </ol>
     </li>
     <li>
         <p>
-            Prove that <m>\sqrt{3}</m> is not a rational number.
+            Demuestra que <m>\sqrt{3}</m> no es un número racional.
         </p>
     </li>
 </ol>
 <!--
- <p>Contradiction, Contraposition, Bi-conditional</p>
+ <p>Contradicción, contraposición, bicondicional</p>
     <ol>
-        <li>If <m>4\nmid x^2</m> then <m>x</m> is odd. (Contraposition)</li>
-        <li>If <m>xy</m> is odd then <m>x</m>x and <m>y</m> are odd. (Proof by cases)</li>
-        <li>If <m>5|x^2</m> then <m>5|x</m> (Contraposition)</li>
-        <li>If <m>ab</m> is odd then <m>a</m> and <m>b</m> are odd. (Contradiction)</li>
-        <li>If <m>a-b</m> is odd, then <m>a+b</m> is odd. (Contradiction)</li>
-        <li><m>\sqrt{5}</m> is irrational. (Contradiction)</li>
-        <li><m>ac|bd</m> if and only if <m>a|b</m>. (bi-conditional)</li>
+        <li>Si <m>4\nmid x^2</m>, entonces <m>x</m> es impar. (Contraposición)</li>
+        <li>Si <m>xy</m> es impar, entonces <m>x</m> e <m>y</m> son impares. (Demostración por casos)</li>
+        <li>Si <m>5|x^2</m>, entonces <m>5|x</m>. (Contraposición)</li>
+        <li>Si <m>ab</m> es impar, entonces <m>a</m> y <m>b</m> son impares. (Contradicción)</li>
+        <li>Si <m>a-b</m> es impar, entonces <m>a+b</m> es impar. (Contradicción)</li>
+        <li><m>\sqrt{5}</m> es irracional. (Contradicción)</li>
+        <li><m>ac|bd</m> si y solo si <m>a|b</m>. (Bicondicional)</li>
     </ol>
     -->
 </section>

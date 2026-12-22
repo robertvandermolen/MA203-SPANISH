@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="subsec-2-4-1-what-equiv" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>What is an equivalence?</title>
+  <title>¿Qué es una equivalencia?</title>
   
   <definition xml:id="def-equiv">
-    <title>Logically Equivalent</title>
+    <title>Lógicamente equivalentes</title>
     
-    <idx><h>equivalent</h><h>logically equivalent</h></idx>
+    <idx><h>equivalente</h><h>lógicamente equivalente</h></idx>
     <statement>
       <p>
-        Two propositional forms are <term>logically equivalent</term> (or just <term>equivalent</term>) if and
-        only if they have the same truth values.
+        Dos formas proposicionales son <term>lógicamente equivalentes</term> (o simplemente <term>equivalentes</term>) si y
+        solo si tienen los mismos valores de verdad.
       </p>
     </statement>
   </definition>
   <p> 
-    The notation we will use for two propositional forms being equivalent is: <m>P\equiv Q</m>
+    La notación que usaremos para indicar que dos formas proposicionales son equivalentes es <m>P\equiv Q</m>.
   </p>
 
 <p>
-  To show that two propositional forms are indeed equivalent at the beginning, we only have the tool of 
-  truth tables at our disposal. What we will see in this first example is that no matter our choice of truth value
-  for <m>P</m>, <m>\sim(\sim P)</m> has the same truth value, that is <me>P\equiv \sim(\sim P)</me>
+  Al principio, para mostrar que dos formas proposicionales son, en efecto, equivalentes, la única herramienta que tenemos a nuestra 
+  disposición son las tablas de verdad. Lo que veremos en este primer ejemplo es que, sin importar qué valor de verdad escojamos
+  para <m>P</m>, <m>\sim(\sim P)</m> tiene el mismo valor de verdad; es decir, <me>P\equiv \sim(\sim P)</me>
 </p>
 
   <example xml:id='ex-double-negation'>
-  <idx><h>double negation</h></idx>
+  <idx><h>doble negación</h></idx>
     <figure>
       <tabular halign="center">
         <row header="yes" bottom="minor" >
@@ -35,14 +35,14 @@
       
         </row>
         <row>
-          <cell><em>T</em></cell>
+          <cell><em>V</em></cell>
           <cell>F</cell>
-          <cell><em>T</em></cell>
+          <cell><em>V</em></cell>
        
         </row>
         <row>
           <cell><em>F</em></cell>
-          <cell>T</cell>
+          <cell>V</cell>
           <cell><em>F</em></cell>
           
         </row>
@@ -53,7 +53,7 @@
   </example>
 
 
-<p>For another example lets see if <me>[P\implies Q]\equiv [(\sim P)\vee Q]</me></p>
+<p>Como otro ejemplo, veamos si <me>[P\implies Q]\equiv [(\sim P)\vee Q]</me></p>
 
  
     <example>
@@ -68,14 +68,14 @@
             <cell><m>[(\sim P)\vee Q]</m></cell>
           </row>
           <row>
-            <cell>T</cell>
-            <cell>T</cell>
-            <cell><em>T</em></cell>
+            <cell>V</cell>
+            <cell>V</cell>
+            <cell><em>V</em></cell>
             <cell>F</cell>
-            <cell><em>T</em></cell>
+            <cell><em>V</em></cell>
           </row>
           <row>
-            <cell>T</cell>
+            <cell>V</cell>
             <cell>F</cell>
             <cell><em>F</em></cell>
             <cell>F</cell>
@@ -83,22 +83,22 @@
           </row>
           <row>
             <cell>F</cell>
-            <cell>T</cell>
-            <cell><em>T</em></cell>
-            <cell>T</cell>
-            <cell><em>T</em></cell>
+            <cell>V</cell>
+            <cell><em>V</em></cell>
+            <cell>V</cell>
+            <cell><em>V</em></cell>
           </row>
           <row>
             <cell>F</cell>
             <cell>F</cell>
-            <cell><em>T</em></cell>
-            <cell>T</cell>
-            <cell><em>T</em></cell>
+            <cell><em>V</em></cell>
+            <cell>V</cell>
+            <cell><em>V</em></cell>
           </row>
         </tabular>
       
     </figure>
-    <p> Thus we see that the truth values are the same for <m>[P\implies Q]</m> and <m>[(\sim P)\vee Q]</m>!</p>
+    <p> ¡Así vemos que los valores de verdad de <m>[P\implies Q]</m> y <m>[(\sim P)\vee Q]</m> son los mismos!</p>
   </example>
 
    

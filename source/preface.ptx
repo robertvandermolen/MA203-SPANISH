@@ -1,78 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="teacher_preface">
-<p>The purpose for this course/book is to help the student that is about to transition 
-    from the traditional calculative courses, such as the calculus sequence, and begin their journey into 
-    the more abstract mathematics where proofs become prevalent.</p>
+<p>El propósito de este curso/libro es ayudar a quienes están por dejar atrás los cursos tradicionales
+    de hacer cuentas, como la secuencia de cálculo, para comenzar su viaje hacia
+    las matemáticas más abstractas, donde abundan las demostraciones.</p>
     <p>
-        Most students that would venture this far into the 
-        mathematics major have been enjoying these calculative classes, enjoying the comfort of an algorithm. Perhaps they were the 
-        student that loved Calculus III, where they pictured three dimensional shapes and loved the visualization. Whatever
-        it was, I have seen far too many students then reach the more "rigorous" classes and lose interest, change 
-        majors, or just stop enjoying mathematics. In my opinion this is just a shame! And this text tries to give students
-        an algorithm to hold on to as they move deeper and deeper into the muddle. 
+        La mayoría de los estudiantes que se aventuran hasta este punto de la carrera de
+        matemáticas han venido disfrutando de esas clases de hacer cuentas, de la comodidad de un algoritmo. Quizás eran
+        de los que adoraban Cálculo III, donde se imaginaban figuras tridimensionales y les encantaba visualizarlas. Sea
+        como sea, he visto a demasiados estudiantes llegar después a las clases más “rigurosas” y perder el interés, cambiarse
+        de carrera o simplemente dejar de disfrutar las matemáticas. ¡En mi opinión, es una verdadera lástima! Y este texto intenta darles
+        un algoritmo al cual aferrarse a medida que se adentran más y más en el enredo.
     </p>
     <p>
-        This transition from calculative to proving is why I choose instead of a combinatorial based course, such as discrete mathematics, to take our trip in the calculus student's favorite past time of numbers. So the student can rest assured that numbers are at the forefront of this course, even though we are exploring new and exciting paths where numbers may not take a leading role.
+        Esta transición de hacer cuentas a demostrar es la razón por la que, en lugar de un curso de base combinatoria, como el de matemáticas discretas, elegí que nuestro viaje transcurriera por el pasatiempo favorito de los estudiantes de cálculo: los números. Así, pueden tener la tranquilidad de que los números están en primer plano en este curso, aunque estemos explorando caminos nuevos y emocionantes en los que los números quizás no tengan el papel protagónico.
     </p>
-<p><alert>To the Teacher:</alert></p>
-<p>I don't know how you stumbled upon this book, but if you are reading this
-    you are most likely deciding if you should adopt this textbook in your class.
-    I'll save you the work: DO IT! 
+<p><alert>Al docente:</alert></p>
+<p>No sé cómo te topaste con este libro, pero si estás leyendo esto,
+    lo más probable es que estés decidiendo si adoptarlo como libro de texto en tu clase.
+    Te ahorro el trabajo: ¡HAZLO!
 </p>
 <p>
-    What? Are you still reading? Ohhh... you want more of an explanation. Well, first
-    this book is free - stop making your students pay for expensive books! 
+    ¿Qué? ¿Todavía sigues leyendo? Ahhh... quieres más explicaciones. Pues, para empezar,
+    este libro es gratis: ¡deja de hacer que tus estudiantes paguen por libros caros!
 </p>
 <p>
-    Still here I see... You are more discerning. Well, if you want to know if my exercises are of your taste, 
-    I assure you I broke no molds in the exercises. In this textbook, students will prove the traditional even, odd, divides, etc. 
+    Veo que sigues aquí... Tienes un gusto más exigente. Pues bien, si quieres saber si mis ejercicios son de tu agrado,
+    te aseguro que en los ejercicios no rompí ningún molde. En este libro de texto, los estudiantes demostrarán lo tradicional: pares, impares, divisibilidad, etc.
 </p>
 <p>
-    Wait... you are still reading... ok people might ask what you are doing... quick giggle and say:  
+    Espera... todavía sigues leyendo... bueno, puede que la gente te pregunte qué estás haciendo... rápido, suelta una risita y di:
 </p>
 <p>
-    "That's a funny tiktok." 
+    “¡Qué TikTok tan gracioso!”.
 </p>
 <p>
-    That was close... didn't want your colleagues walking by to think you actually cared about student learning... so you want to know if this is different than those other introduction
-    to proofs books... Well let me tell you a story...
+    Por poco... no querías que los colegas que pasaban por ahí pensaran que de verdad te importa el aprendizaje de tus estudiantes... Así que quieres saber si este libro es diferente de esos otros libros
+    de introducción a las demostraciones... Pues déjame contarte una historia...
 </p>
-<p>I've had nights out at conferences with fellow mathematicians and have listened to 
-    these brilliant mathematicians lament on not understanding the purpose of a course
-    on proof writing. And when these pillars of our mathematics community ever taught such a class it was with
-    the outlook that someone learned to write proofs by seeing a lot of proofs. So the instructor would show off some proofs,
-    never really motivating why or how one would move from one line to the next, then grab some questions from the exercise
-    section, and just hope their students would figure it out. 
-</p>
-<p>
-    By my flippant description of this interaction you probably put together that I don't feel this way. I feel like students
-    can be led on the proving journey the same as they are led on their calculative journey, just that more care should
-    be taken. I have attempted to create a text that allows the instructor to just "follow the chapters" in their present
-    order and hopefully give the students this journey!
+<p>En varios congresos he salido de noche con colegas matemáticos y he escuchado a
+    esos matemáticos brillantes lamentarse de que no entienden el propósito de un curso
+    sobre cómo escribir demostraciones. Y cuando a estos pilares de nuestra comunidad matemática les tocaba dar una clase así, lo hacían con
+    la idea de que uno aprende a escribir demostraciones viendo muchas demostraciones. Entonces el instructor exhibía unas cuantas demostraciones,
+    sin explicar realmente por qué ni cómo se pasa de una línea a la siguiente; luego tomaba algunas preguntas de la sección
+    de ejercicios y simplemente esperaba que sus estudiantes se las arreglaran.
 </p>
 <p>
-    Ok... but you are still reading... Yes, you may be asking why are my examples so "basic" I never once mention derivative 
-    like the popular texts in this subject by the big publishers... well this is because I save that for analysis... in
-    this course I am just trying to introduce proving, not introduce topics that cannot be picked up (almost) immediately. While these pithy examples can mislead the students that are still trying to "just get the answer" it is my hope that the treatment of these examples is what sets it apart.
+    Por mi descripción un tanto burlona de la situación, probablemente ya dedujiste que yo no lo veo así. Creo que a los estudiantes
+    se les puede guiar en el viaje de las demostraciones igual que se les guía en el viaje de las cuentas; solo hay que hacerlo con
+    más cuidado. He intentado crear un texto que le permita al instructor simplemente “seguir los capítulos” en el orden en que
+    aparecen y, ojalá, ¡regalarles ese viaje a sus estudiantes!
 </p>
 <p>
-    Now, if you are curious of my ethos/outlook on proofs or that of advanced/abstract mathematics to see if it
-    aligns with yours and you have yet been scared away by this preface, then I can only assume that you either know me personally and are wondering if this rampant rambling will ever end, or did he just blindly type on a keyboard and expect no one to ever read this. But perhaps brave traveler, you are like me and are actually wondering...
+    Bueno... pero sigues leyendo... Sí, quizás te preguntes por qué mis ejemplos son tan “básicos”; ni una sola vez menciono la derivada,
+    como lo hacen los textos populares de las grandes editoriales sobre este tema... Pues es porque eso lo dejo para análisis... En
+    este curso solo intento introducir las demostraciones, no temas que no se puedan captar (casi) de inmediato. Aunque estos ejemplos tan concisos pueden despistar a quienes todavía intentan “simplemente llegar a la respuesta”, mi esperanza es que la manera de tratarlos sea lo que distinga a este libro.
+</p>
+<p>
+    Ahora bien, si sientes curiosidad por mi filosofía o mi visión de las demostraciones, o de las matemáticas avanzadas o abstractas, para ver si
+    coincide con la tuya, y este prefacio todavía no te ha espantado, entonces solo puedo suponer que me conoces personalmente y te preguntas si esta divagación desenfrenada terminará algún día, o si simplemente me puse a teclear a ciegas sin esperar que nadie leyera esto jamás. Pero quizás, valiente caminante, eres como yo y de verdad te preguntas...
     <me>
-        \text{How do you teach someone how to prove?}
+        \text{¿Cómo se le enseña a alguien a demostrar?}
     </me>
-    If you continue to read you will see that I wax poetic about undefined terms and tracing back conclusions to our assumptions, axioms and definitions... if this is all true then why not just teach a student to prove with a course in geometry? Or if this approach is too archaic, start with a discrete math course where you can introduce them to fun brand new concepts like graphs and latin squares where they can start from first principles? 
+    Si sigues leyendo, verás que me pongo poético con los términos no definidos y con rastrear las conclusiones hasta nuestras suposiciones, axiomas y definiciones... Si todo esto es cierto, entonces ¿por qué no enseñar a demostrar con un curso de geometría? O, si ese enfoque resulta demasiado arcaico, ¿por qué no empezar con un curso de matemáticas discretas, donde puedes presentarles conceptos divertidos y totalmente nuevos, como los grafos y los cuadrados latinos, en los que pueden partir de los primeros principios?
 </p>
 <p>
-    These are both amazing thoughts and in my personal opinion amazing classes, yet to go a little deeper than I had earlier in this preface, to me a discrete math course can take a lot of time playing with and learning these new concepts, and the proofs are a side-kick to the combinatorics, which is awesome to the combinatorics lover, and this indeed can often soften the blow between the calculus and the notorious math major courses. The problem is that the student will still feel lost in their algebra and analysis and what happens a lot is the student shy's away from these subjects and clings to combinatorics where they first got those <em>good grades</em> or where they first felt <em>smart</em>. Yet, in this weird class which <em>feels like</em> it teaches them nothing new, its real goal is to make them look at the things they already knew differently, by giving them their college algebra to play with not only for a <em>safety blanket</em> ()as I will quite often refer to it) but in hopes to give them the space and time needed to see the deepness of the pond of proofs they are now peering into.
+    Ambas son ideas estupendas y, en mi opinión personal, clases estupendas. Sin embargo, para profundizar un poco más que antes en este prefacio, me parece que en un curso de matemáticas discretas se puede ir mucho tiempo en jugar con esos conceptos nuevos y aprenderlos, y las demostraciones quedan como el fiel ayudante de la combinatoria. Eso es fabuloso para quien ama la combinatoria, y es cierto que muchas veces puede suavizar el golpe entre el cálculo y los temidos cursos avanzados de la carrera de matemáticas. El problema es que el estudiante todavía se sentirá perdido en álgebra y en análisis, y lo que ocurre con frecuencia es que rehúye esas materias y se aferra a la combinatoria, donde sacó por primera vez esas <em>buenas notas</em> o donde por primera vez se sintió <em>inteligente</em>. En cambio, el verdadero objetivo de esta clase tan rara, que <em>da la impresión</em> de no enseñar nada nuevo, es hacer que los estudiantes miren de otra manera las cosas que ya sabían, dándoles su álgebra universitaria para jugar, no solo como <em>mantita de seguridad</em> (como la llamaré muy a menudo), sino también con la esperanza de darles el espacio y el tiempo que necesitan para ver lo profundo que es el estanque de demostraciones al que ahora se asoman.
 </p>
 <p>
-    But... of course the critical reader, as I am sure you are, combined with years of mathematical knowledge, as I also assume you have, might just say, "Wait - isn't this just a baby's first number theory course?"
+    Pero... claro, una mente crítica, como seguramente es la tuya, con años de conocimiento matemático, que supongo que también tienes, podría decir: “Un momento, ¿esto no es simplemente un primer curso de teoría de números para bebés?”.
 </p>
 <p>
-    To which I scoff, a scoff more deeply than I have ever scoffed...
+    A lo cual respondo con un bufido, el bufido más profundo que jamás haya soltado...
 </p>
 <p>
-    If you have read this far, I'm sure you have already looked me up... but I'm definitely not a number theorist... sorry in advance!
+    Si has leído hasta aquí, seguro que ya me buscaste en internet... pero definitivamente no soy especialista en teoría de números... ¡te pido disculpas por adelantado!
 </p>
 </preface>

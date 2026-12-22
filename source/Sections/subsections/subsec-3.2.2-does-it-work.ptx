@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="subsec-4-2-2-does-it-work" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Does it Work?</title>
+    <title>¿Funciona?</title>
 
     <p>
-       We have an entire chapter about arguments, so does this <em>direct proof</em> work?</p>
+       Tenemos un capítulo entero sobre argumentos, así que ¿funciona esta <em>demostración directa</em>?</p>
        <p>
-         Is the 
-        <em>direct proof</em> a valid argument?
+         ¿Es la 
+        <em>demostración directa</em> un argumento válido?
     </p>
     <p>
-        <idx><h>direct proof</h><h>valid</h></idx>
+        <idx><h>demostración directa</h><h>válida</h></idx>
         <tabular halign="center">
             <row>
               <cell><m>P</m></cell>
@@ -24,7 +24,7 @@
           </tabular>
     </p>
     <p>
-        To see this the "long way," lets build a truth table:
+        Para verlo “por el camino largo”, construyamos una tabla de verdad:
     </p>
     <p>
         <tabular halign="center">
@@ -36,41 +36,41 @@
                 <cell><m>[P\wedge Q]\implies[P\implies Q]</m></cell>
             </row>
             <row>
-                <cell>T</cell>
-                <cell>T</cell>
-                <cell>T</cell>
-                <cell>T</cell>
-                <cell>T</cell>
+                <cell>V</cell>
+                <cell>V</cell>
+                <cell>V</cell>
+                <cell>V</cell>
+                <cell>V</cell>
             </row>
             <row>
-                <cell>T</cell>
+                <cell>V</cell>
                 <cell>F</cell>
                 <cell>F</cell>
                 <cell>F</cell>
-                <cell>T</cell>
-            </row>
-            <row>
-                <cell>F</cell>
-                <cell>T</cell>
-                <cell>F</cell>
-                <cell>T</cell>
-                <cell>T</cell>
+                <cell>V</cell>
             </row>
             <row>
                 <cell>F</cell>
+                <cell>V</cell>
+                <cell>F</cell>
+                <cell>V</cell>
+                <cell>V</cell>
+            </row>
+            <row>
                 <cell>F</cell>
                 <cell>F</cell>
-                <cell>T</cell>
-                <cell>T</cell>
+                <cell>F</cell>
+                <cell>V</cell>
+                <cell>V</cell>
             </row>
         </tabular>
     </p>
     <p>
-        And we see that <me>[P\wedge Q]\implies[P\implies Q]</me> is a tautology! I.e. the direct proof is a 
-        valid argument!
+        Y vemos que <me>[P\wedge Q]\implies[P\implies Q]</me> ¡es una tautología! Es decir, ¡la demostración directa es un 
+        argumento válido!
     </p>
     <note>
-        <p>Yes, your eyes do not deceive you, I did just <em>prove</em> that the <em>direct proof</em> is a proof.</p>
+        <p>Sí, tus ojos no te engañan: acabo de <em>demostrar</em> que la <em>demostración directa</em> es una demostración.</p>
     </note>
 
 </subsection>

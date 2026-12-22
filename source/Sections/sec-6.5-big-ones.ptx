@@ -1,108 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-6-5-big-ones" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Well-Ordering Principle</title>
+  <title>Principio del buen orden</title>
   <p>
-    One of the most important properties of the natural numbers, that will be used constantly in your studies even if it is rarely mentioned and that is:
+    Una de las propiedades más importantes de los números naturales, que se usará constantemente en tus estudios, aunque rara vez se mencione, es la siguiente:
   </p>
   <assemblage>
-    <title>Well-Ordering Principle (WOP)</title>
-    <idx><h>Well-Ordering Principle</h></idx>
+    <title>Principio del buen orden (PBO)</title>
+    <idx><h>principio del buen orden</h></idx>
     <p>
-      Every nonempty subset of <m>\N</m> has a smallest element.
+      Todo subconjunto no vacío de <m>\N</m> tiene un elemento mínimo.
     </p>
   </assemblage>
   <p>
-    In class when I have introduced this topic in the past it has been greeted with the dreaded <em>wE</em><m>\ell</m><em>L oBv</em><m>I</m><em>oUsLy</em>.
+    En clase, las veces que he presentado este tema, me han recibido con el temido <em>¡c</em><m>\ell</m><em>aRo, oBv</em><m>I</m><em>aMeNtE!</em>
   </p>
   <p>
-    This property is quite unique to the natural numbers, it's not true in the integers, the rationals, the positive rational numbers, the real numbers, nor are the non-negative real numbers.
+    Esta propiedad es bastante exclusiva de los números naturales: no es cierta para los enteros, ni para los racionales, ni para los números racionales positivos, ni para los números reales, ni tampoco para los números reales no negativos.
   </p>
   <p>
-    WOP seems to come up most often with contradiction, specifically assuming some property you to want to be true for the natural numbers is not. This is the negation of a universal statement, and thus you are assuming an existential, one way of interpreting this existential is to say that thus the set of all natural numbers that do not have this property is nonempty. Then WOP gives us a smallest member of this set, and we can quite often contradict by constructing a smaller element, for example. 
+    El PBO parece surgir sobre todo junto con la contradicción; específicamente, cuando se supone que alguna propiedad que queremos que sea verdadera para los números naturales no lo es. Esto es la negación de un enunciado universal y, por lo tanto, estamos suponiendo un existencial; una manera de interpretar este existencial es decir que, entonces, el conjunto de todos los números naturales que no tienen esta propiedad no está vacío. Luego, el PBO nos da un elemento mínimo de este conjunto y, muy a menudo, podemos llegar a una contradicción construyendo un elemento más pequeño, por ejemplo. 
   </p>
   <p>
-    For our first example and for the rest of this section we will need a couple of assumptions, firstly the following definitions
+    Para nuestro primer ejemplo y para el resto de esta sección, necesitaremos un par de suposiciones; en primer lugar, las siguientes definiciones.
   </p>
   <definition xml:id="def-prime">
-  <title>Prime Number</title>
-  <idx><h>prime</h></idx>
+  <title>Número primo</title>
+  <idx><h>primo</h></idx>
   
     <statement>
       <p>
-        We say an integer, <m>n</m>, is <term>prime</term> when the only divisors are 1 and <m>n</m> 
+        Decimos que un entero <m>n</m>, con <m>n\gt 1</m>, es <term>primo</term> cuando sus únicos divisores positivos son 1 y <m>n</m>. 
       </p>
     </statement>
   </definition>
   <p>
-    and of course for the non-primes.
+    Y, por supuesto, para los que no son primos:
   </p>
   <definition xml:id="def-not-prime">
-  <title>Composite Integer</title>
-  <idx><h>composite</h></idx>
+  <title>Entero compuesto</title>
+  <idx><h>compuesto</h></idx>
     <statement>
       <p>
-        We say an integer, <m>n</m>, is <term>composite</term> when it is not prime, that is when it has a divisor other than <m>1</m> and <m>n</m>. 
+        Decimos que un entero <m>n</m>, con <m>n\gt 1</m>, es <term>compuesto</term> cuando no es primo, es decir, cuando tiene un divisor positivo distinto de <m>1</m> y de <m>n</m>. 
       </p>
     </statement>
   </definition>
   <note>
     <p>
-      Besides our usual assumptions we will also assume the properties of inequalities you know and love from your college algebra course as well (I usually skip these proofs in class but include them for reference to WOP in my later classes)
+      Además de nuestras suposiciones habituales, también supondremos las propiedades de las desigualdades que conoces y amas de tu curso de álgebra universitaria. (Por lo general, omito estas demostraciones en clase, pero las incluyo como referencia para cuando uso el PBO en mis clases posteriores).
     </p>
   </note>
   <p>
-    We will also find the next lemma useful for the following proofs.
+    El próximo lema también nos será útil para las siguientes demostraciones.
   </p>
   <lemma xml:id="lem-divisor-less-than">
     <statement>
       <p>
-        For all integers <m>a</m> and <m>b</m> with <m>b\gt 0</m>, if <m>a|b</m> then <m>a\leq b</m>
+        Para todos los enteros <m>a</m> y <m>b</m>, con <m>b\gt 0</m>, si <m>a|b</m>, entonces <m>a\leq b</m>.
       </p>
     </statement>
   </lemma>
   <p></p>
     <proof>
       <p>
-        Let <m>a</m> and <m>b</m> be arbitrary integers with <m>b\gt 0</m> and assume that <m>a|b</m>. By definition of divides we can find an integer <m>q</m> such that <m>b=aq</m>. Since we assumed that <m>b\gt0</m> we have that both <m>a\gt0</m> and <m>q\gt 0</m>. For sake of contradiction assume that <m>a\gt b</m>, hence <m>0\lt a-b</m> hence <m>0\lt a-aq=a(1-q)</m>.
+        Sean <m>a</m> y <m>b</m> enteros arbitrarios con <m>b\gt 0</m>, y supongamos que <m>a|b</m>. Por la definición de divisibilidad, podemos encontrar un entero <m>q</m> tal que <m>b=aq</m>. Como supusimos que <m>b\gt0</m>, tenemos que <m>0\gt a</m> y <m>0\gt q</m>, o bien <m>a\gt0</m> y <m>q\gt 0</m>. Si <m>0\gt a</m>, entonces, como <m>b\gt 0</m>, se deduce que <m>b\gt a</m>, como queríamos; así que supondremos que <m>a\gt0</m> y <m>q\gt 0</m>. Para llegar a una contradicción, supongamos que <m>a\gt b</m>; por lo tanto, <m>0\lt a-b</m> y, así, <m>0\lt a-aq=a(1-q)</m>.
       </p>
       
       <p>
-        Since <m>a\gt0</m> then <m>0\lt (1-q)</m> hence <m>0\lt q\lt 1</m> thus <m>q=0</m> and hence <m>b=a\cdot q=a\cdot0=0</m> a contradiction to our assumption that <m>b\gt 0</m>, as specifically <m>b\neq0</m>.
+        Como <m>a\gt0</m>, tenemos que <m>0\lt (1-q)</m>; por lo tanto, <m>0\lt q\lt 1</m>, y no existe tal entero, lo cual es una contradicción.
       </p>
       
     </proof>
   <p></p>
   <example xml:id="ex-prime-factor">
     <p>
-      <alert>Prove:</alert> Every natural number <m>n\gt1</m> has a prime factor.
+      <alert>Demuestra:</alert> Todo número natural <m>n\gt1</m> tiene un factor primo.
     </p>
     <proof>
       <p>
-        Choose an arbitrary <m>n\in\N</m>, if <m>n</m> is prime then indeed <m>n</m> has a prime factor, namely itself. If <m>n</m> is composite then something other than <m>n</m> and <m>1</m> must divide <m>n</m>. Therefore the following set is non-empty:
+        Escogemos un <m>n\in\N</m> arbitrario con <m>n\gt 1</m>. Si <m>n</m> es primo, entonces, en efecto, <m>n</m> tiene un factor primo, a saber, él mismo. Si <m>n</m> es compuesto, entonces algo distinto de <m>n</m> y de <m>1</m> debe dividir a <m>n</m>. Por lo tanto, el siguiente conjunto no está vacío:
         <me>
-          R=\{m\in\N\text{ }|\text{ }m|n,\text{ }m\neq n, \text{ and }m\neq 1\}
+          R=\{m\in\N\text{ }|\text{ }m|n,\text{ }m\neq n \text{ y }m\neq 1\}
         </me>
-        By WOP, <m>R</m> has a smallest element, denote this element as <m>p\in T</m>. 
+        Por el PBO, <m>R</m> tiene un elemento mínimo; denotemos este elemento como <m>p\in R</m>. 
       </p>
       <p>
-        For the sake of contradiction assume that <m>p</m> is not prime, that is we assume that <m>p</m> is composite. By definition of composite we can find a divisor <m>d</m> such that <m>d\neq 1</m> and <m>d\neq p</m>, yet by definition of divides we can find a <m>k\in\Z</m> such that <m>p=dk</m> and we can find a <m>t\in\N</m> such that <m>n=tp</m>, thus <m>n=tdk</m>, therefore <m>d\in R</m> Yet by <xref ref="lem-divisor-less-than"/> we have that <m>d\leq p</m> yet we assumed <m>d\neq p</m> hence <m>d\lt p</m> a contradiction to <m>p</m> being the smallest element of <m>R</m>. <m>\square</m>
+        Para llegar a una contradicción, supongamos que <m>p</m> no es primo, es decir, supongamos que <m>p</m> es compuesto. Por la definición de compuesto, podemos encontrar un divisor positivo <m>d</m> tal que <m>d\neq 1</m> y <m>d\neq p</m>; además, por la definición de divisibilidad, podemos encontrar un <m>k\in\Z</m> tal que <m>p=dk</m> y podemos encontrar un <m>t\in\N</m> tal que <m>n=tp</m>. Así, <m>n=tdk</m> y, por lo tanto, <m>d\in R</m>. Pero, por el <xref ref="lem-divisor-less-than"/>, tenemos que <m>d\leq p</m> y supusimos que <m>d\neq p</m>; así, <m>d\lt p</m>, lo cual contradice que <m>p</m> sea el elemento mínimo de <m>R</m>. <m>\square</m>
       </p>
     </proof>
   </example>
   <p>
-    We have used the next proposition without proof throughout the text, now we can finally present a proof here.
+    Hemos usado la próxima proposición sin demostración a lo largo del texto; ahora, por fin, podemos presentar aquí una demostración.
   </p>
   <proposition xml:id="prop-div-algo">
-    <title>The Division Algorithm</title>
-    <idx><h>division algorithm</h><h>proof</h></idx>
+    <title>El algoritmo de la división</title>
+    <idx><h>algoritmo de la división</h><h>demostración</h></idx>
     <statement>
       <p>
-        For all integers <m>a</m> and <m>b</m>, with <m>a\neq 0</m>, there exists unique integers <m>q</m> and <m>r</m> such that 
+        Para todos los enteros <m>a</m> y <m>b</m>, con <m>a\neq 0</m>, existen enteros únicos <m>q</m> y <m>r</m> tales que 
         <me>
           b=qa+r
         </me>
-        with <m>0\leq r\lt |a|</m>
+        con <m>0\leq r\lt |a|</m>.
       </p>
     </statement>
   </proposition>
@@ -110,74 +110,78 @@
 
   </p>
   <proof>
-    <title>Proof of the Division Algorithm</title>
+    <title>Demostración del algoritmo de la división</title>
     <p>
-      Let <m>a</m> and <m>b</m> be integers with <m>a\neq0</m>. 
+      Sean <m>a</m> y <m>b</m> enteros con <m>a\neq0</m>. 
     </p>
     
     <p>
-      Consider the set:
+      Considera el conjunto:
       <me>
-        S=\{b-ak\text{ }|\text{ }k\in\Z\text{ and }b-ak\geq0\}
+        S=\{b-ak\text{ }|\text{ }k\in\Z\text{ y }b-ak\geq0\}
       </me>
-      Notice that if <m>0\in S</m> then we can find a <m>t\in\Z</m> such that <m>b-at=0</m> thus <m>b=at</m> and hence <m>t</m> plays the role of our desired <m>q</m> and we can simply set <m>r=0</m>. So we now assume that <m>0\not\in S</m>.
+      Observa que, si <m>0\in S</m>, entonces podemos encontrar un <m>t\in\Z</m> tal que <m>b-at=0</m>; así, <m>b=at</m> y, por lo tanto, <m>t</m> hace el papel de nuestro <m>q</m> deseado y simplemente podemos tomar <m>r=0</m>. Así que ahora supongamos que <m>0\not\in S</m>.
     </p>
     <p>
-      Since 0 is not in <m>S</m>, then <m>b\neq0</m> as if <m>b</m> were zero then <m>b-a\cdot0= 0</m>. Now if <m>b\gt0</m> then <m>b-a\cdot 0\in S</m> and thus <m>S\neq\emptyset</m>, if <m>b\lt0</m> and <m>a\gt0</m> then <m>b-a\cdot(2b)\gt 0</m> thus <m>b-a\cdot(2b)\in S</m> and again <m>S</m> is not empty, if <m>a\lt 0</m> then the same can be said of <m>b-(-1)\cdot a\cdot(2b)</m>. Therefore <m>S\neq\emptyset</m> and hence we can use WOP to determine that there must be a smallest element, name this element <m>r</m>. By the definition of <m>S</m> we can find an integer <m>q</m> such that <m>r=b-aq</m>. Thus <m>b=aq+r</m> and <m>r\geq 0</m>. 
+      Como 0 no está en <m>S</m>, tenemos que <m>b\neq0</m>, pues, si <m>b</m> fuera cero, tendríamos <m>b-a\cdot0= 0</m>. Ahora bien, si <m>b\gt0</m>, entonces <m>b-a\cdot 0\in S</m> y, por lo tanto, <m>S\neq\emptyset</m>; si <m>b\lt0</m> y <m>a\gt0</m>, entonces <m>b-a\cdot(2b)\gt 0</m>, así que <m>b-a\cdot(2b)\in S</m> y, de nuevo, <m>S</m> no está vacío; si <m>a\lt 0</m>, entonces se puede decir lo mismo de <m>b-(-1)\cdot a\cdot(2b)</m>. Por lo tanto, <m>S\neq\emptyset</m> y, así, podemos usar el PBO para determinar que debe haber un elemento mínimo; llamemos a este elemento <m>r</m>. Por la definición de <m>S</m>, podemos encontrar un entero <m>q</m> tal que <m>r=b-aq</m>. Así, <m>b=aq+r</m> y <m>r\geq 0</m>. 
     </p>
     <p>
-      For the sake of contradiction assume that <m>r\gt |a|</m>, hence <m>r-a\gt 0</m> when <m>a\gt 0</m> and <m>r+a\gt0</m> when <m>a\gt 0</m>.
+      Para llegar a una contradicción, supongamos que <m>r\geq |a|</m>; así, <m>r-a\geq 0</m> cuando <m>a\gt 0</m>, y <m>r+a\geq 0</m> cuando <m>a\lt 0</m>.
       </p>
       <p>
-        <alert>Case 1:</alert> Assume <m>a\gt 0</m>
+        <alert>Caso 1:</alert> Supongamos que <m>a\gt 0</m>.
       </p>
       <p>
-      Next note that <m>b-a(q-1)=b-aq+a=r+a\gt0</m> thus <m>b-a(q+1)\in S</m>, yet <m>b-a(q+1)\lt b-aq</m> a contradiction to <m>r</m> being the smallest member of <m>S</m>, hence <m>r\leq a=|a|</m> as desired. 
+      Ahora observa que <m>b-a(q+1)=b-aq-a=r-a\geq 0</m>; por lo tanto, <m>b-a(q+1)\in S</m>. Pero <m>b-a(q+1)\lt b-aq</m>, lo cual contradice que <m>r</m> sea el elemento mínimo de <m>S</m>; así, <m>r\lt a=|a|</m>, como queríamos. 
     </p>
     <p>
-      <alert>Case 2:</alert> Assume <m>a\lt0</m>
+      <alert>Caso 2:</alert> Supongamos que <m>a\lt0</m>.
     </p>
     
     <p>
-      Now note that <m>b-a(q-1)=b-aq+a=r+a\gt0</m> thus <m>b-a(q-1)\in S</m>, yet <m>b-a(q-1)\lt b-aq</m> a contradiction to <m>r</m> being the smallest member of <m>S</m>, hence <m>r\leq -a=|a|</m> as desired. 
+      Ahora observa que <m>b-a(q-1)=b-aq+a=r+a\geq 0</m>; por lo tanto, <m>b-a(q-1)\in S</m>. Pero <m>b-a(q-1)\lt b-aq</m>, lo cual contradice que <m>r</m> sea el elemento mínimo de <m>S</m>; así, <m>r\lt -a=|a|</m>, como queríamos.
+    </p>
+    <p>
+      Por lo tanto, hemos mostrado que tales enteros <m>q</m> y <m>r</m> existen. La proposición también dice que <m>q</m> y <m>r</m> son únicos, y la demostración de esa parte se deja al lector.
     </p>
   </proof>
   <p>
   </p>
 
   <proposition xml:id="prop-fun-thm-arith">
-    <title>The Fundamental Theorem of Arithmetic</title>
-    <idx><h>fundamental theorem of arithmetic</h></idx>
+    <title>El teorema fundamental de la aritmética</title>
+    <idx><h>teorema fundamental de la aritmética</h></idx>
     <statement>
       <p>
-        Every natural number greater than 1 is either prime or can be expressed as a product of primes.
+        Todo número natural mayor que 1 es primo o se puede expresar como un producto de primos.
       </p>
     </statement>
   </proposition>
   <p>
+    También es cierto que este producto de primos es <em>único</em>, salvo por el orden en que escribimos los primos, pero omitimos esa parte de la demostración.
   </p>
   <proof>
-    <title>Proof of The Fundamental Theorem of Arithmetic</title>
+    <title>Demostración del teorema fundamental de la aritmética</title>
     <p>
-      For this proof we will use PCI
+      En esta demostración usaremos el PIC.
     </p>
     <p>
-      <alert>(i) (Base Case):</alert> 
+      <alert>(i) (Caso base):</alert> 
     </p>
     <p>
-      Our base case is 2 in this example as we are trying to prove the statement for any <m>m\gt1</m>. So consider <m>2\in\N</m> by <xref ref="lem-divisor-less-than"/> anything that divides 2 must be less than or equal to 2, and hence it is either 1 or 2, and thus 2 is prime, hence we have established our base case. 
+      En este ejemplo nuestro caso base es 2, ya que estamos tratando de demostrar el enunciado para cualquier <m>m\gt1</m>. Así que considera <m>2\in\N</m>. Por el <xref ref="lem-divisor-less-than"/>, cualquier entero positivo que divida a 2 debe ser menor o igual que 2, así que es 1 o 2; por lo tanto, 2 es primo y, así, hemos establecido nuestro caso base. 
     </p>
     <p>
-            <alert>(ii) (Induction Assumption):</alert>
+            <alert>(ii) (Hipótesis de inducción):</alert>
         </p>
         <p>
-            Assume we can find an <m>n\in\N</m> such that for any <m>t\in\N</m> such that <m>1\lt t\lt n</m> then <m>t</m> is either prime or can be expressed uniquely as a product of primes.
+            Sea <m>n\in\N</m> arbitrario, con <m>n\gt 2</m>, y supongamos que cualquier <m>t\in\N</m> tal que <m>1\lt t\lt n</m> es primo o se puede expresar como un producto de primos.
         </p>
         <p>
-            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n)\right)}</m></alert>
+            <alert>(iii) <m>\mathbf{\left(\text{Demostrar: }P(n)\right)}</m></alert>
         </p>
     <p>
-      By <xref ref="ex-prime-factor"/> we can find an integer <m>q</m> and a prime number <m>p</m> such that <m>n=qp</m>. By <xref ref="lem-divisor-less-than"/> we have that <m>q\lt n</m>. If <m>q=1</m> then <m>n</m> is prime and we are done, so assume that <m>q\gt 1</m>. Since <m>1\lt q\lt n</m> by our induction assumption we can write <m>q</m> as a product of primes, denote this as <m>q=\prod_{i=1}^s p_i</m> for some <m>s\geq 1</m> and each <m>p_i</m> is a prime. Thus <m>n=\left(\prod_{i=1}^s p_i\right)\cdot p</m> hence we have written <m>n</m> as a product of primes.  
+      Por el <xref ref="ex-prime-factor"/>, podemos encontrar un entero <m>q</m> y un número primo <m>p</m> tales que <m>n=qp</m>. Por el <xref ref="lem-divisor-less-than"/>, tenemos que <m>q\leq n</m> y, como <m>p</m> es primo, tenemos que <m>p\gt 1</m>; así, <m>q\lt n</m>. Si <m>q=1</m>, entonces <m>n</m> es primo y hemos terminado, así que supongamos que <m>q\gt 1</m>. Como <m>1\lt q\lt n</m>, por nuestra hipótesis de inducción podemos escribir <m>q</m> como un producto de primos; denotémoslo como <m>q=\prod_{i=1}^s p_i</m> para algún <m>s\geq 1</m>, donde cada <m>p_i</m> es primo. Por lo tanto, <m>n=\left(\prod_{i=1}^s p_i\right)\cdot p</m>; así, hemos escrito <m>n</m> como un producto de primos.  
     </p>
   </proof>
   

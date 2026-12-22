@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="subsec-2-3-1-easy-tables" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Basic Tables</title>
+  <title>Tablas básicas</title>
   <p>
-    <idx><h>truth table</h></idx>
-    In a <term>truth table</term>, we take arbitrary propositions indicated by letters, such as <m>P</m>, <m>Q</m>, <m>R</m>, <m>S</m>, 
-    and <m>T</m>, and consider all the cases of each being either True (T) or False (F). We then explore how combining them with connectives
-    changes the truth value of the compound propositions. 
+    <idx><h>tabla de verdad</h></idx>
+    En una <term>tabla de verdad</term> tomamos proposiciones arbitrarias, representadas por letras como <m>P</m>, <m>Q</m>, <m>R</m>, <m>S</m> 
+    y <m>T</m>, y consideramos todos los casos en los que cada una es verdadera (V) o falsa (F). Luego exploramos cómo cambia
+    el valor de verdad de las proposiciones compuestas cuando las combinamos con conectivos. 
   </p>
   <p>
-    <idx><h>propositional forms</h></idx>
-    We will call these arbitrary propositions/compound propositions,  <term>propositional forms</term>. 
-      These propositional forms do not have a truth value. Instead, each form
-has a list of truth values that depend on the values assigned to its components. This
-list is displayed by presenting all possible combinations for the truth values of its
-components in a truth table. 
+    <idx><h>formas proposicionales</h></idx>
+    A estas proposiciones arbitrarias, simples o compuestas, las llamaremos <term>formas proposicionales</term>. 
+      Las formas proposicionales no tienen un valor de verdad. En cambio, cada forma
+tiene una lista de valores de verdad que dependen de los valores asignados a sus componentes. Esa
+lista se muestra presentando, en una tabla de verdad, todas las combinaciones posibles de los valores de verdad de sus
+componentes. 
   </p>
   <p>
-    To do this we will need to first be able to collect all the combinations of truth values of the basic components 
-    of a compound proposition. So for example, if the compound proposition has two components, lets name them
-    <m>P</m> and <m>Q</m>, then all combinations are:
+    Para hacerlo, primero tenemos que poder reunir todas las combinaciones de los valores de verdad de los componentes básicos 
+    de una proposición compuesta. Por ejemplo, si la proposición compuesta tiene dos componentes, llamémoslos
+    <m>P</m> y <m>Q</m>, entonces todas las combinaciones son:
   </p>
   <figure xml:id="table-truths">
     <tabular halign="center">
@@ -29,18 +29,18 @@ components in a truth table.
         
       </row>
       <row>
-        <cell>T</cell>
-        <cell>T</cell>
+        <cell>V</cell>
+        <cell>V</cell>
         
       </row>
       <row>
-        <cell>T</cell>
+        <cell>V</cell>
         <cell>F</cell>
         
       </row>
       <row>
         <cell>F</cell>
-        <cell>T</cell>
+        <cell>V</cell>
        
       </row>
       <row>
@@ -52,14 +52,14 @@ components in a truth table.
   
 </figure>
   <p>
-    Now to see everything together, we will begin with a couple of simple ones, first the conjunction (<m>P\wedge Q</m>). Since 
-    the conjunction involves two components (<m>P</m> and <m>Q</m>) their truth tables must include all combinations of 
-    their two truth values, just as collected above in figure <xref ref="table-truths"/>.
+    Ahora, para verlo todo junto, comenzaremos con un par de tablas sencillas; primero, la de la conjunción (<m>P\wedge Q</m>). Como 
+    la conjunción tiene dos componentes (<m>P</m> y <m>Q</m>), su tabla de verdad debe incluir todas las combinaciones de 
+    los valores de verdad de ambos, tal como las reunimos arriba en la <xref ref="table-truths"/>.
   </p>
 
   
 <figure>
-    <idx><h>conjunction</h> <h>truth table</h></idx>
+    <idx><h>conjunción</h> <h>tabla de verdad</h></idx>
     <tabular halign="center">
       <row header="yes" bottom="minor" >
         <cell><m>P</m></cell>
@@ -67,18 +67,18 @@ components in a truth table.
         <cell><m>P\wedge Q</m></cell>
       </row>
       <row>
-        <cell>T</cell>
-        <cell>T</cell>
-        <cell>T</cell>
+        <cell>V</cell>
+        <cell>V</cell>
+        <cell>V</cell>
       </row>
       <row>
-        <cell>T</cell>
+        <cell>V</cell>
         <cell>F</cell>
         <cell>F</cell>
       </row>
       <row>
         <cell>F</cell>
-        <cell>T</cell>
+        <cell>V</cell>
         <cell>F</cell>
       </row>
       <row>
@@ -90,13 +90,13 @@ components in a truth table.
 </figure>
 
   <p>
-    Next, the disjunction (<m>P\vee Q</m>). Since 
-    the disjunction also only involves two components (<m>P</m> and <m>Q</m>) their truth tables must again include all combinations of 
-    their two truth values, just as collected above in <xref ref="table-truths"/>.
+    Ahora, la disyunción (<m>P\vee Q</m>). Como 
+    la disyunción también tiene solo dos componentes (<m>P</m> y <m>Q</m>), su tabla de verdad debe incluir, otra vez, todas las combinaciones de 
+    los valores de verdad de ambos, tal como las reunimos arriba en la <xref ref="table-truths"/>.
   </p>
 
 <figure>
-  <idx><h>disjunction</h><h>truth table</h></idx>
+  <idx><h>disyunción</h><h>tabla de verdad</h></idx>
   <tabular halign="center">
     <row header="yes" bottom="minor" >
       <cell><m>P</m></cell>
@@ -104,19 +104,19 @@ components in a truth table.
       <cell><m>P\vee Q</m></cell>
     </row>
     <row>
-      <cell>T</cell>
-      <cell>T</cell>
-      <cell>T</cell>
+      <cell>V</cell>
+      <cell>V</cell>
+      <cell>V</cell>
     </row>
     <row>
-      <cell>T</cell>
+      <cell>V</cell>
       <cell>F</cell>
-      <cell>T</cell>
+      <cell>V</cell>
     </row>
     <row>
       <cell>F</cell>
-      <cell>T</cell>
-      <cell>T</cell>
+      <cell>V</cell>
+      <cell>V</cell>
     </row>
     <row>
       <cell>F</cell>
@@ -127,11 +127,11 @@ components in a truth table.
 
 </figure>
 <p>
-  Next, we will see the truth table for the negation, <m>\sim P</m>. Since the negation only involves one component (<m>P</m>) we 
-  simply need the two truth values that <m>P</m> can obtain.
+  A continuación veremos la tabla de verdad de la negación, <m>\sim P</m>. Como la negación tiene un solo componente (<m>P</m>), 
+  simplemente necesitamos los dos valores de verdad que puede tomar <m>P</m>.
 </p>
 <figure>
-<idx><h>negation</h><h>truth table</h></idx>
+<idx><h>negación</h><h>tabla de verdad</h></idx>
   <tabular halign="center">
     <row header="yes" bottom="minor" >
       <cell><m>P</m></cell>
@@ -139,13 +139,13 @@ components in a truth table.
       
     </row>
     <row>
-      <cell>T</cell>
+      <cell>V</cell>
       <cell>F</cell>
       
     </row>
     <row>
       <cell>F</cell>
-      <cell>T</cell>
+      <cell>V</cell>
       
     </row>
   
@@ -154,12 +154,12 @@ components in a truth table.
 </figure>
 
 <p>
-  Now, we see the implication, <m>P\implies Q</m> in action. Again, this has two components so we must list them all. 
+  Ahora veamos la implicación, <m>P\implies Q</m>, en acción. De nuevo, tiene dos componentes, así que debemos listar todas las combinaciones. 
 </p>
   
     <figure>
-    <idx><h>implies</h><h>truth table</h></idx>
-    <idx><h>conditional</h><h>truth table</h></idx>
+    <idx><h>implica</h><h>tabla de verdad</h></idx>
+    <idx><h>condicional</h><h>tabla de verdad</h></idx>
         <tabular halign="center">
           <row header="yes" bottom="minor" >
             <cell><m>P</m></cell>
@@ -167,24 +167,24 @@ components in a truth table.
             <cell><m>P\implies Q</m></cell>
           </row>
           <row>
-            <cell>T</cell>
-            <cell>T</cell>
-            <cell>T</cell>
+            <cell>V</cell>
+            <cell>V</cell>
+            <cell>V</cell>
           </row>
           <row>
-            <cell>T</cell>
+            <cell>V</cell>
             <cell>F</cell>
             <cell>F</cell>
-          </row>
-          <row>
-            <cell>F</cell>
-            <cell>T</cell>
-            <cell>T</cell>
           </row>
           <row>
             <cell>F</cell>
+            <cell>V</cell>
+            <cell>V</cell>
+          </row>
+          <row>
             <cell>F</cell>
-            <cell>T</cell>
+            <cell>F</cell>
+            <cell>V</cell>
           </row>
         </tabular>
       
@@ -199,39 +199,39 @@ components in a truth table.
             <cell><m>(\sim P)\implies Q</m></cell>
           </row>
           <row>
-            <cell>T</cell>
-            <cell>T</cell>
+            <cell>V</cell>
+            <cell>V</cell>
             <cell>F</cell>
-            <cell>T</cell>
+            <cell>V</cell>
           </row>
           <row>
-            <cell>T</cell>
+            <cell>V</cell>
             <cell>F</cell>
             <cell>F</cell>
-            <cell>T</cell>
-          </row>
-          <row>
-            <cell>F</cell>
-            <cell>T</cell>
-            <cell>T</cell>
-            <cell>T</cell>
+            <cell>V</cell>
           </row>
           <row>
             <cell>F</cell>
+            <cell>V</cell>
+            <cell>V</cell>
+            <cell>V</cell>
+          </row>
+          <row>
             <cell>F</cell>
-            <cell>T</cell>
+            <cell>F</cell>
+            <cell>V</cell>
             <cell>F</cell>
           </row>
         </tabular>
       
     </figure>
    <p>
-    The biconditional is an important one, which we use as the word equivalent. This table shows us that this is an apt word use.
+    El bicondicional es muy importante; lo usamos con el sentido de la palabra “equivalente”. Esta tabla nos muestra que esa palabra es muy apropiada.
    </p>
    <figure>
-   <idx><h>iff</h><h>truth table</h></idx>
-    <idx><h>if and only if</h><h>truth table</h></idx>
-    <idx><h>biconditional</h><h>truth table</h></idx>
+   <idx><h>syss</h><h>tabla de verdad</h></idx>
+    <idx><h>si y solo si</h><h>tabla de verdad</h></idx>
+    <idx><h>bicondicional</h><h>tabla de verdad</h></idx>
     <tabular halign="center">
       <row header="yes" bottom="minor" >
         <cell><m>P</m></cell>
@@ -240,24 +240,24 @@ components in a truth table.
         
       </row>
       <row>
-        <cell>T</cell>
-        <cell>T</cell>
-        <cell>T</cell>
+        <cell>V</cell>
+        <cell>V</cell>
+        <cell>V</cell>
       </row>
       <row>
-        <cell>T</cell>
+        <cell>V</cell>
         <cell>F</cell>
         <cell>F</cell>
       </row>
       <row>
         <cell>F</cell>
-        <cell>T</cell>
+        <cell>V</cell>
        <cell>F</cell>
       </row>
       <row>
         <cell>F</cell>
         <cell>F</cell>
-        <cell>T</cell>
+        <cell>V</cell>
       </row>
     </tabular>
   

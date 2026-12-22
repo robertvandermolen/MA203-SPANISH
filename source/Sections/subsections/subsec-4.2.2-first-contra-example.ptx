@@ -1,57 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="sec-4-2-2-first-contrapositive" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>First Example of Contrapositive</title>
+<title>Primer ejemplo de contraposición</title>
 <introduction>
 <p>
-    For our first example, just as in <xref ref="sec-4-2-direct-proof"/>, we will give as many <em>gory</em> 
-    details as we can think of to help the eager student of proofs.
+    En nuestro primer ejemplo, igual que en la <xref ref="sec-4-2-direct-proof"/>, daremos todos los detalles <em>escabrosos</em> 
+    que se nos ocurran para ayudar al entusiasta estudiante de demostraciones.
 </p>
-    <p><alert>Prove:</alert> <m>\forall m \in \mathbb{Z} </m> if <m>m^2</m> is odd, then <m>m</m> is odd.</p>
+    <p><alert>Demuestra:</alert> <m>\forall m \in \mathbb{Z} </m>, si <m>m^2</m> es impar, entonces <m>m</m> es impar.</p>
 
-    <p>Before we begin any proof we sing our song (play-along):</p>
-        <p>"What's the <m>{\color{blue}{P}}</m>?"</p> 
+    <p>Antes de comenzar cualquier demostración, cantamos nuestra canción (¡canta conmigo!):</p>
+        <p>“¿Cuál es la <m>{\color{blue}{P}}</m>?”</p> 
         <answer>
-        <p><m>m^2</m> is odd</p>
+        <p><m>m^2</m> es impar</p>
         <p>
-            But... for this question we need to really know the <m>\sim P</m>:
+            Pero... para esta pregunta lo que de verdad necesitamos saber es la <m>\sim Q</m>:
         </p>
         <p>
-            <m>m</m> is not odd
-        </p>
-        </answer>
-        <p>"What's the <m>{\color{red}{Q}}</m>?"</p> 
-        <answer>
-        <p><m>m</m> is odd</p>
-        <p>
-            But... again... for this question we need to really know the <m>\sim Q</m>:
-        </p>
-        <p>
-            <m>m^2</m> is not odd
+            <m>m</m> no es impar
         </p>
         </answer>
-        <p>"What're the definitions?" </p>
+        <p>“¿Cuál es la <m>{\color{red}{Q}}</m>?”</p> 
         <answer>
-        <p>Odd and even! (found in <xref ref="subsec-4-1-2-terms"/>)</p>
+        <p><m>m</m> es impar</p>
+        <p>
+            Pero... de nuevo... para esta pregunta lo que de verdad necesitamos saber es la <m>\sim P</m>:
+        </p>
+        <p>
+            <m>m^2</m> no es impar
+        </p>
         </answer>
-        <p>"Now, what to do?"</p> 
+        <p>“¿Cuáles son las definiciones?” </p>
         <answer>
-        <p>Proof by contraposition - because we are trying to learn it</p>
+        <p>¡Impar y par! (están en la <xref ref="subsec-4-1-2-terms"/>)</p>
+        </answer>
+        <p>“Y ahora, ¿qué haces tú?”</p> 
+        <answer>
+        <p>Una demostración por contraposición, porque es lo que estamos tratando de aprender</p>
         </answer>
 
-    <p><alert>The Breakdown of the original:</alert></p>
+    <p><alert>El desglose del original:</alert></p>
     <p>
         <me>
-            {\color{orange}{\forall m\in\Z}}\text{ if }{\color{blue}{m^2 \text{ is odd }}}\text{ then }
-            {\color{red}{m\text{ is odd}}}
+            {\color{orange}{\forall m\in\Z}}\text{, si }{\color{blue}{m^2 \text{ es impar}}}\text{, entonces }
+            {\color{red}{m\text{ es impar}}}
         </me>
     </p>
     <p></p>
-    <p><alert>The Breakdown of the contrapositive:</alert></p>
+    <p><alert>El desglose de la contrapositiva:</alert></p>
     <p>
         <me>
-            {\color{orange}{\forall m\in\Z}}\text{ if }{\color{red}{m \text{ is not odd }}}\text{ then }
-            {\color{blue}{m^2\text{ is not odd}}}
+            {\color{orange}{\forall m\in\Z}}\text{, si }{\color{red}{m \text{ no es impar}}}\text{, entonces }
+            {\color{blue}{m^2\text{ no es impar}}}
         </me>
     </p>    
     <p></p>
@@ -59,11 +59,11 @@
     <p>
        <note>
         <p>
-            When first getting used to the contrapositive students have at times made the mistake of negating the <m>{\color{orange}{\text{beginning quantifier}}}</m>
-            which in this case would be <m>\exists m\in\Z</m>. Be careful as the statement actually has the form <m>\forall m\in\Z</m> <m>R(m)</m> where
+            Al empezar a acostumbrarse a la contrapositiva, los estudiantes a veces han cometido el error de negar el <m>{\color{orange}{\text{cuantificador inicial}}}</m>,
+            que en este caso quedaría como <m>\exists m\in\Z</m>. Ten cuidado, pues el enunciado en realidad tiene la forma <m>\forall m\in\Z</m> <m>R(m)</m>, donde
             <me>
-                R(m):\text{ if }m^2 \text{ is odd then }
-                m\text{ is odd}
+                R(m):\text{ si }m^2 \text{ es impar, entonces }
+                m\text{ es impar}
             </me>
         </p>
        </note>
@@ -71,129 +71,132 @@
     <p></p>
 </introduction>
 <subsection xml:id="sec-3-5-2-example-begin" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title><m>{\color{red}{\text{The Beginning}}}</m></title>
-    <p>Just like before, "shovel off" the <m>{\color{orange}{\text{beginning quantifier}}}</m> 
+<title><m>{\color{red}{\text{El comienzo}}}</m></title>
+    <p>Igual que antes, “quítate de encima” el <m>{\color{orange}{\text{cuantificador inicial}}}</m> 
         <me>
             {\color{orange}{\forall m\in\Z}}
         </me>
-        using the guidance of <xref ref="how-to-quantifiers"/> by choosing an arbitrary element, with language like:</p> 
+        siguiendo la guía de la <xref ref="how-to-quantifiers"/>: escoge un elemento arbitrario con frases como:</p> 
         <p>
             <ul>
                 <li>
                     <p>
-                        Let <m>m</m> be an integer
+                        Sea <m>m</m> un entero
                     </p>
                 </li>
                 <li>
                     <p>
-                        Choose an arbitrary integer <m>m</m>
+                        Escogemos un entero arbitrario <m>m</m>
                     </p>
                 </li>
                 <li>
                     <p>
-                        Pick an integer <m>m</m>
+                        Elige un entero <m>m</m>
                     </p>
                 </li>
                 <li>
                     <p>
-                        Take any integer <m>m</m> of your choice
+                        Toma cualquier entero <m>m</m> que quieras
                     </p>
                 </li>
                 <li>
                     <p>
-                        Let <m>m</m> be a freely chosen integer
+                        Sea <m>m</m> un entero escogido libremente
                     </p>
                 </li>
                 <li>
                     <p>
-                        Assume <m>m</m> is an integer, chosen arbitrarily 
+                        Supongamos que <m>m</m> es un entero, escogido arbitrariamente 
                     </p>
                 </li>
                 <li>
                     <p>
-                        Designate an integer <m>m</m> of arbitrary selection
+                        Desígnese un entero <m>m</m> de selección arbitraria
                     </p>
                 </li>
                 <li>
                     <p>
-                        Grab yerself any ol' integer, and let it be called <m>m</m>!
+                        ¡Agárrate un entero ahí, el que sea, y ponle <m>m</m>!
                     </p>
                 </li>
                 <li>
                     <p>
-                        Hark! Select an integer, and let it bear the name <m>m</m>, chosen as thou wilt
+                        ¡Oíd! Escoged un entero, cual os plazca, y lleve por nombre <m>m</m>
                     </p>
                 </li>
                 <li>
                     <p>
-                        Pick an integer, any integer, and call it <m>m</m>. Doesn't matter which—it could be lurking anywhere, but <m>m</m> is the one we'll follow
+                        Escoge un entero, cualquier entero, y llámalo <m>m</m>. No importa cuál: podría estar acechando en cualquier parte, pero <m>m</m> es el que vamos a seguir
                     </p>
                 </li>
                 <li>
                     <p>
-                        Aye, take <m>m</m>, an integer, any integer, 
-                        an <m>m</m> of no particular choosing but of the choosing all the same—floating through the mind like a thought barely caught, 
-                        yet caught still: <m>m</m> it is.
+                        Sí, toma <m>m</m>, un entero, cualquier entero, 
+                        un <m>m</m> de ninguna elección en particular, pero elegido de todos modos, que flota por la mente como un pensamiento apenas atrapado 
+                        y, aun así, atrapado: <m>m</m> será.
                     </p>
                 </li>
             </ul>
         </p>
         <p>
-       Now we take care of the <m>{\color{red}{\text{beginning}}}</m> of our proof using this new method of proof by contraposition, 
-       by assuming <m>{\color{red}{\sim Q}}</m>.</p>
-    <p>Assume <m>m</m> is not odd.</p>
+       Ahora nos ocupamos del <m>{\color{red}{\text{comienzo}}}</m> de nuestra demostración con este nuevo método de demostración por contraposición, 
+       suponiendo <m>{\color{red}{\sim Q}}</m>.</p>
+    <p>Supongamos que <m>m</m> no es impar.</p>
     <p>
-        Now, many of you may be reading this last line, yelling, with your fist in the air saying, "who says not odd? Just say even!" 
-        Yet, we must of course consult our <em>allowed assumptions</em> section (<xref ref="sec-4-1-what-we-assume-ch-04"/>) and the assumption
-        that "not odd" is equivalent to "even" is not one of those!
+        Ahora, puede que muchos de ustedes estén leyendo esta última línea y gritando, con el puño en alto: “¿Quién dice ‘no es impar’? ¡Di ‘es par’ y ya!”. 
+        Pero, por supuesto, tenemos que consultar nuestra sección de <em>suposiciones permitidas</em> (<xref ref="sec-4-1-what-we-assume-ch-04"/>), ¡y la suposición
+        de que “no es impar” equivale a “es par” no es una de ellas!
     </p>
 </subsection>
 
 <subsection xml:id="sec-3-5-2-example-muddle" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title><m>{\color{green}{\text{The Muddle}}}</m></title>
+<title><m>{\color{green}{\text{El enredo}}}</m></title>
 <p>
-    The pain point of even vs odd is not lost to me, and it will be helpful to be able to write proofs without having to
-    prove that not odd is the same as even every single time. This want to not prove something over and over again, or 
-    to separate a smaller proof from a different result comes up a lot, so when we want to do this we create a Lemma. 
+    No se me escapa lo fastidioso que resulta esto de par contra impar, y será útil poder escribir demostraciones sin tener que demostrar, en cada ocasión, que no ser impar es lo mismo que ser par. Este deseo de no demostrar algo una y otra vez, o 
+    de separar una demostración más pequeña de otro resultado, surge con mucha frecuencia; cuando queremos hacer eso, creamos un lema. 
 </p>    
 <historical>
     <p>
-        The word <em>Lemma</em> comes from the Ancient Greek λῆμμα, (perfect passive εἴλημμαι) 
-        something received or taken. Thus, something taken for granted in an argument.
+        La palabra <em>lema</em> viene del griego antiguo λῆμμα (perfecto pasivo εἴλημμαι), 
+        algo recibido o tomado. Es decir, algo que se da por sentado en un argumento.
     </p>
 </historical>
 <lemma xml:id="lem-odd-not-even">
     <statement>
         <p>
-           Let <m>y</m> be an integer, then <m>y</m> is either even or odd.
+           Sea <m>y</m> un entero; entonces, <m>y</m> es par o impar, pero no ambas cosas.
         </p>
     </statement>
 </lemma>
 <proof>
     <p>
-        By the division algorithm
-            (<xref ref="sec-4-1-1-what-we-assume"/>) we can find integers <m>q</m> and <m>r</m> such that 
-            <m>0\leq r\lt 2</m> such that <m>y=2q+r</m>. Yet since <m>r</m> is an integer and <m>0\leq r\lt 2</m> 
-            and the only integers which satisfy this inequality
-            are 0 and 1, we are left only with <m>y=2q+0=2q</m> (even) or <m>y=2q+1</m> (odd). <m>\square</m>
+        Por el algoritmo de la división
+            (<xref ref="sec-4-1-1-what-we-assume"/>), podemos encontrar enteros <m>q</m> y <m>r</m>, con 
+            <m>0\leq r\lt 2</m>, tales que <m>y=2q+r</m>. Pero, como <m>r</m> es un entero, <m>0\leq r\lt 2</m> 
+            y los únicos enteros que satisfacen esta desigualdad
+            son 0 y 1, solo nos quedan <m>y=2q+0=2q</m> (par) o <m>y=2q+1</m> (impar).
+    </p>
+    <p>
+        El algoritmo de la división también nos dice que el residuo <m>r</m> es único, así que <m>r</m> no puede ser 0 y 1 a la vez;
+            por lo tanto, <m>y</m> no puede ser par e impar a la vez. <m>\square</m>
     </p>
 </proof>
 <p>
-    With our assumption that <m>m</m> is not odd and this Lemma in hand we could use Disjunctive Syllogism (<xref ref="argument-types"/>) 
-    in our proof to write:
+    Con nuestra suposición de que <m>m</m> no es impar y con este lema en mano, podríamos usar el silogismo disyuntivo (<xref ref="argument-types"/>) 
+    en nuestra demostración para escribir:
 </p>
 <p>
-    Since we assumed that <m>m</m> is not odd by <xref ref="lem-odd-not-even"/> we can conclude that <m>m</m> is even.
+    Como supusimos que <m>m</m> no es impar, por el <xref ref="lem-odd-not-even"/> podemos concluir que <m>m</m> es par.
 </p>
 <p>
-    Now we finally have in our proof that <m>m</m> is even so we can go back to what we have become accustomed to: using the definitions. 
-    Specifically in this example we could write something like:
+    Ahora por fin tenemos en nuestra demostración que <m>m</m> es par, así que podemos volver a lo que ya es costumbre: usar las definiciones. 
+    Específicamente, en este ejemplo podríamos escribir algo como:
 </p>
-<p>Thus, by definition of even we can find an integer <m>k</m> such that <m>m=2k</m></p>
+<p>Por lo tanto, por la definición de par, podemos encontrar un entero <m>k</m> tal que <m>m=2k</m>.</p>
 <p>
-    Then we could continue <em>following our nose</em> to do the common muddle so far in this text, and that is to <em>calculate</em>.
+    Luego podríamos seguir <em>guiándonos por el olfato</em> y hacer lo más común en los enredos de este texto hasta ahora: <em>calcular</em>.
 </p>
-    <p>Calculate:</p>
+    <p>Calculamos:</p>
     <md>
         <mrow>m^2\amp=(2k)(2k)</mrow>
         <mrow>\amp=2(2k^2)</mrow>
@@ -201,44 +204,44 @@
 </subsection>
 
 <subsection xml:id="sec-3-5-2-example-end" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title><m>{\color{blue}{\text{The End}}}</m></title>
+<title><m>{\color{blue}{\text{El final}}}</m></title>
 <p>
-    From the <m>{\color{green}{\text{muddle}}}</m> we have that 
+    Del <m>{\color{green}{\text{enredo}}}</m> tenemos que 
     <me>
         m^2=2(2k^2)
     </me>
-    from the definition of even (<xref ref="defn-even"/>) we can now conclude:
+    y, por la definición de par (<xref ref="defn-even"/>), ahora podemos concluir:
 </p>    
-<p>Since <m>2k^2</m> is an integer, according to the definition of even, <m>m^2</m> is even.</p>
+<p>Como <m>2k^2</m> es un entero, según la definición de par, <m>m^2</m> es par.</p>
 <p>
-    Now this is not exactly what we want to conclude. We want to conclude that: <m>{\color{green}{m^2\text{ is not odd}}}</m> 
-    so again using Disjunctive Syllogism (<xref ref="argument-types"/>) and our newest lemma we could write:
+    Ahora bien, esto no es exactamente lo que queremos concluir. Queremos concluir que <m>{\color{green}{m^2\text{ no es impar}}}</m>, 
+    así que, usando esta vez la parte de <em>pero no ambas cosas</em> de nuestro lema más reciente, podríamos escribir:
 </p>
 <p>
-    Because we have concluded that <m>m^2</m> is even by <xref ref="lem-odd-not-even"/> we can now conclude that <m>m^2</m> is not odd.
+    Como hemos concluido que <m>m^2</m> es par, por el <xref ref="lem-odd-not-even"/> ahora podemos concluir que <m>m^2</m> no es impar.
 </p>
-    <p>Finally, we can write our wrap up sentence!</p>
-    <p>Hence, by proof by contraposition if <m>m^2</m> is odd then m is odd. <m>\square</m></p>
+    <p>Por último, ¡podemos escribir nuestra oración de cierre!</p>
+    <p>Por lo tanto, mediante una demostración por contraposición, si <m>m^2</m> es impar, entonces <m>m</m> es impar. <m>\square</m></p>
 
-    <p>Now let's see everything written together in a single spot.</p>
+    <p>Ahora veamos todo escrito en un solo lugar.</p>
 <example>
 
-    <p><alert>Prove:</alert> For any integer <m>m</m>, if <m>m^2</m> is odd, then <m>m</m> is odd.</p>
-    <p>Let <m>m</m> be an integer. Assume <m>m</m> is not odd. Hence, by <xref ref="lem-odd-not-even"/> we can conclude that <m>m</m> is even.</p>
+    <p><alert>Demuestra:</alert> Para cualquier entero <m>m</m>, si <m>m^2</m> es impar, entonces <m>m</m> es impar.</p>
+    <p>Sea <m>m</m> un entero. Supongamos que <m>m</m> no es impar. Entonces, por el <xref ref="lem-odd-not-even"/>, podemos concluir que <m>m</m> es par.</p>
     <p>
-        By definition of even we can find an integer <m>k</m> such that <m>m=2k</m>
+        Por la definición de par, podemos encontrar un entero <m>k</m> tal que <m>m=2k</m>.
     </p>
-    <p>Calculate:</p>
+    <p>Calculamos:</p>
     <md>
         <mrow>m^2\amp=(2k)(2k)</mrow>
         <mrow>\amp=2(2k^2)</mrow>
     </md>
     <p>
-        Since <m>2k^2</m> is an integer, according to the definition of even, <m>m^2</m> is even. 
-        Because we have concluded that <m>m^2</m> is even by <xref ref="lem-odd-not-even"/> we 
-        can now conclude that <m>m^2</m> is not odd.
+        Como <m>2k^2</m> es un entero, según la definición de par, <m>m^2</m> es par. 
+        Como hemos concluido que <m>m^2</m> es par, por el <xref ref="lem-odd-not-even"/> 
+        ahora podemos concluir que <m>m^2</m> no es impar.
     </p>
-    <p>Hence, by proof by contraposition if <m>m^2</m> is odd then m is odd. <m>\square</m></p>
+    <p>Por lo tanto, mediante una demostración por contraposición, si <m>m^2</m> es impar, entonces <m>m</m> es impar. <m>\square</m></p>
 </example>
 
 </subsection>

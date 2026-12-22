@@ -1,52 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-2-2-conditionals" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Conditionals and Biconditionals</title>
+<title>Condicionales y bicondicionales</title>
 
 <p>
-    <idx><h>complete</h></idx>
-    In the last section we saw a few connectives. 
-    Using only these connectives is possible and 
-    is all you need for a <term>complete</term>
-    logical system, but it ignores an important 
-    decree used quite often in 
-    logic/debate/mathematics. That is, the 
-    implication. 
+    <idx><h>completo</h></idx>
+    En la sección anterior vimos algunos conectivos. 
+    Es posible usar solo esos conectivos, y son 
+    todo lo que necesitas para un sistema lógico 
+    <term>completo</term>, pero así se pasa por alto 
+    un tipo de declaración muy importante que se usa a menudo en 
+    la lógica, los debates y las matemáticas: la 
+    implicación. 
 </p>
 <section xml:id="sec-2-2-1-conditional" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Conditionals</title>
+    <title>Condicionales</title>
     
     
 <definition xml:id="def-condition">
-    <title>Conditional</title>
+    <title>Condicional</title>
     
-    <idx><h>conditional</h></idx>
-    <p>Given the propositions <m>P</m> and <m>Q</m>,</p>
+    <idx><h>condicional</h></idx>
+    <p>Dadas las proposiciones <m>P</m> y <m>Q</m>,</p>
     <statement>
         <p>
-            the <term>conditional statement</term>
-            <m>P\implies Q</m> is the proposition
+            el <term>enunciado condicional</term>
+            <m>P\implies Q</m> es la proposición
         </p>
         <p>
-            "If <m>P</m> then <m>Q</m>"
+            “Si <m>P</m>, entonces <m>Q</m>”.
         </p>
         <p>
-            Proposition <m>P</m> is called the <term>antecedent</term>
-            and <m>Q</m> is the <term>consequent</term>. 
+            La proposición <m>P</m> se llama <term>antecedente</term>
+            y <m>Q</m> es el <term>consecuente</term>. 
         </p>
         <p>
-            The conditional statement <m>P\implies Q</m>
-            is true exactly when <m>P</m> is false or <m>Q</m>
-            is true. 
+            El enunciado condicional <m>P\implies Q</m>
+            es verdadero exactamente cuando <m>P</m> es falsa o <m>Q</m>
+            es verdadera. 
         </p>
     </statement>
 </definition>
 <p>
-    <idx><h>implies</h></idx>
-    There are many ways of translating the conditional
-    to English statements, which we will in the next table,
-    but perhaps the most popular is <term>implies</term>,
-    that is, "<m>P</m> implies <m>Q</m>." 
+    <idx><h>implica</h></idx>
+    Hay muchas maneras de traducir el condicional
+    al español, como haremos en la próxima tabla,
+    pero quizás la más popular es <term>implica</term>;
+    es decir, “<m>P</m> implica <m>Q</m>”. 
 </p>
 <sbsgroup widths="45% 45%"  valign="middle">
     <sidebyside >
@@ -54,76 +54,76 @@
            <m>P\implies Q</m>:
         </p>
         <p>
-            Example:
+            Ejemplo:
         </p>
     </sidebyside>
 <sidebyside >
     <p>
-        If <m>P</m> then <m>Q</m>
+        Si <m>P</m>, entonces <m>Q</m>
     </p>
     <p>
-        If I am cooking tonight then I will do dishes
+        Si esta noche cocino yo, entonces lavaré los platos
     </p>
 
 </sidebyside>
 <sidebyside>
     <p>
-        <m>P</m> implies <m>Q</m>
+        <m>P</m> implica <m>Q</m>
     </p>
     <p>
-        The water temperature is <m>100^\circ</m>C implies the water is boiling
-    </p>
-</sidebyside>
-<sidebyside>
-   <p> <m>P</m> is sufficient for <m>Q</m></p>
-    <p>
-        The water temperature is <m>100^\circ</m>C is sufficient for the water is boiling
+        Que la temperatura del agua sea de <m>100^\circ</m>C implica que el agua está hirviendo
     </p>
 </sidebyside>
 <sidebyside>
-   <p> <m>P</m> only if <m>Q</m></p>
+   <p> <m>P</m> es condición suficiente para <m>Q</m></p>
     <p>
-        I am cooking tonight only if I will do the dishes
+        Que la temperatura del agua sea de <m>100^\circ</m>C es condición suficiente para que el agua esté hirviendo
+    </p>
+</sidebyside>
+<sidebyside>
+   <p> <m>P</m> solo si <m>Q</m></p>
+    <p>
+        Cocinaré esta noche solo si voy a lavar los platos
     </p>
 </sidebyside>
 <sidebyside>
     <p>
-        <m>Q</m>, if <m>P</m>
+        <m>Q</m>, si <m>P</m>
     </p>
     <p>
-        The water is boiling if the water temperature is <m>100^\circ</m>C
+        El agua está hirviendo si la temperatura del agua es de <m>100^\circ</m>C
     </p>
 </sidebyside>
 <sidebyside>
             <p>
-                <m>Q</m> whenever <m>P</m>
+                <m>Q</m> siempre que <m>P</m>
             </p>
             <p>
-                The water is boiling whenever the water temperature is <m>100^\circ</m>C
+                El agua está hirviendo siempre que la temperatura del agua es de <m>100^\circ</m>C
             </p>
 </sidebyside>
   <sidebyside>
     <p>
-        <m>Q</m> is necessary for <m>P</m>
+        <m>Q</m> es condición necesaria para <m>P</m>
     </p>
     <p>
-        The water is boiling is necessary for the water temperature is <m>100^\circ</m>C
+        Que el agua esté hirviendo es condición necesaria para que la temperatura del agua sea de <m>100^\circ</m>C
     </p>
   </sidebyside>        
     <sidebyside>
         <p>
-            <m>Q</m> when <m>P</m>
+            <m>Q</m> cuando <m>P</m>
         </p>
         <p>
-            The water is boiling when the water temperature is <m>100^\circ</m>C
+            El agua está hirviendo cuando la temperatura del agua es de <m>100^\circ</m>C
         </p>
     </sidebyside>
     <sidebyside>
         <p>
-            Since <m>P</m> we get <m>Q</m>
+            Como <m>P</m>, obtenemos <m>Q</m>
         </p>
         <p>
-            Since we have seen that 4 is even we get that 2 divides 4.
+            Como hemos visto que 4 es par, obtenemos que 2 divide a 4.
         </p>
     </sidebyside>
            
@@ -131,72 +131,72 @@
 </sbsgroup>
 
 <p>
-    I have found the truth values of this connective to be the most challenging for students. To help, I suggest the student always think
-    of the next example.
+    He notado que los valores de verdad de este conectivo son los que más trabajo les dan a los estudiantes. Para ayudarte, te sugiero que siempre pienses
+    en el próximo ejemplo.
 </p>
 <p>
     <example xml:id="ex-lying">
-        <title>The Lying Politician</title>
-        <idx><h>implies</h></idx>
-        <idx><h>conditional</h></idx>
-        <idx><h>lying politician</h></idx>
+        <title>El político mentiroso</title>
+        <idx><h>implica</h></idx>
+        <idx><h>condicional</h></idx>
+        <idx><h>político mentiroso</h></idx>
         <p>
-            <m>P</m>: I am elected
+            <m>P</m>: Gano las elecciones
         </p>
         <p>
-            <m>Q</m>: I will lower taxes
+            <m>Q</m>: Bajaré los impuestos
         </p>
         <p>
-            <m>P\implies Q</m>: If I am elected then I will lower taxes.
+            <m>P\implies Q</m>: Si gano las elecciones, entonces bajaré los impuestos.
         </p>
         <p>
-            So when is politician lying?
+            Entonces, ¿cuándo está mintiendo el político?
         </p>
         <p>
-            There are a couple of cases: 
+            Hay un par de casos: 
             <ol>
                 <li>
                     <p>
-                        The politician is indeed elected:
+                        El político, en efecto, gana las elecciones:
                     </p>
                     <ol>
                         <li>
                             <p>
-                                The politician lowers taxes!
+                                ¡El político baja los impuestos!
                             </p>
                             <p>
-                                The politician is not lying!
+                                ¡El político no está mintiendo!
                             </p>
                         </li>
                         <li>
                             <p>
-                                The politician does not lower taxes
+                                El político no baja los impuestos.
                             </p>
                             <p>
-                                The politician is lying!
+                                ¡El político está mintiendo!
                             </p>
                         </li>
                     </ol>
                 </li>
                 <li>
                     <p>
-                        The politician is not elected:
+                        El político no gana las elecciones:
                     </p>
                     <ol>
                         <li>
                             <p>
-                                The politician works hard with community leaders and lobbies to get taxes lowered
+                                El político trabaja duro con los líderes de la comunidad y hace cabildeo para que bajen los impuestos.
                             </p>
                             <p>
-                                The politician is not lying!
+                                ¡El político no está mintiendo!
                             </p>
                         </li>
                         <li>
                             <p>
-                                The politician sits on their couch all day eating Fruit Loops, and taxes are not lowered
+                                El político se pasa el día entero en el sofá comiendo Froot Loops, y los impuestos no bajan.
                             </p>
                             <p>
-                                The politician is not lying!
+                                ¡El político no está mintiendo!
                             </p>
                         </li>
                     </ol>
@@ -206,41 +206,41 @@
     </example>
 </p>
 <p>
-    Students often have the hardest time seeing that when the politician is not elected, there is no obligation to do anything, and hence 
-    the politician is not lying!
+    Lo que más les suele costar a los estudiantes es ver que, cuando el político no gana las elecciones, no tiene obligación de hacer nada y, por lo tanto, 
+    ¡no está mintiendo!
 </p>
 <p>
-    Of course no examples can make the concept click for everyone, working with a student, we came up with the following example the reader may find helpful. 
+    Por supuesto, ningún ejemplo logra que el concepto le haga clic a todo el mundo. Trabajando con alguien de la clase, se nos ocurrió el siguiente ejemplo, que quizás te resulte útil. 
 </p>
 <example>
 <p>
-    Consider the following propositions
+    Considera las siguientes proposiciones:
 </p>
     <p>
-            <m>P</m>: Blueberries are on sale
+            <m>P</m>: Los arándanos están en oferta
         </p>
         <p>
-            <m>Q</m>: I will buy blueberries
+            <m>Q</m>: Compraré arándanos
         </p>
         <p>
-            <m>P\implies Q</m>: If Blueberries are on sale then I will buy blueberries
+            <m>P\implies Q</m>: Si los arándanos están en oferta, entonces compraré arándanos
         </p>
         <p>
-            When I tell my wife <m>P\implies Q</m> before I go to the store, when am I lying to her?
+            Cuando le digo <m>P\implies Q</m> a mi esposa antes de ir a la tienda, ¿en qué casos le estoy mintiendo?
         </p>
         <p>
-            There are a couple of cases: 
+            Hay un par de casos: 
             <ol>
                 <li>
                     <p>
-                        Blueberries are on sale:
+                        Los arándanos están en oferta:
                         <ol>
                             <li>
                                 <p>
-                                    When I buy the blueberries I am telling the truth
+                                    Cuando compro los arándanos, estoy diciendo la verdad.
                                 </p>
                                 <p>
-                                    When I do not buy the blueberries I am lying!
+                                    Cuando no compro los arándanos, ¡estoy mintiendo!
                                 </p>
                             </li>
                         </ol>
@@ -248,16 +248,16 @@
                 </li>
                 <li>
                     <p>
-                        Blueberries are not on sale:
+                        Los arándanos no están en oferta:
                         <ol>
                             <li>
                                 <p>
-                                    When I buy blueberries, I'm telling the truth because I never said I wasn't going to buy them, maybe I am really really craving them! 
+                                    Cuando compro arándanos, estoy diciendo la verdad porque nunca dije que no los iba a comprar; ¡quizás tengo unas ganas tremendas de comerlos! 
                                 </p>
                             </li>
                             <li>
                                 <p>
-                                    When I don't buy blueberries, I'm still telling the truth because when they are not on sale I am under no obligation to buy them!
+                                    Cuando no compro arándanos, sigo diciendo la verdad porque, si no están en oferta, ¡no tengo ninguna obligación de comprarlos!
                                 </p>
                             </li>
                         </ol>
@@ -268,39 +268,39 @@
 
 </example>
 <p>
-    The next section covers what many students naturally interpret as what the lying politician is actually saying.
+    La próxima sección trata de lo que muchos estudiantes, de forma natural, interpretan que el político mentiroso está diciendo en realidad.
 </p>
 </section>
 
 <section xml:id="sec-2-2-2-biconditional" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Biconditionals</title>
+    <title>Bicondicionales</title>
     <definition xml:id="def-biconditional">
-        <title>Biconditional</title>
-        <idx><h>biconditional</h></idx>
+        <title>Bicondicional</title>
+        <idx><h>bicondicional</h></idx>
         
-        <p>Given the propositions <m>P</m> and <m>Q</m>,</p>
+        <p>Dadas las proposiciones <m>P</m> y <m>Q</m>,</p>
         <statement>
             <p>
-                the <term>biconditional statement</term>
-                <m>P\iff Q</m> is the proposition
+                el <term>enunciado bicondicional</term>
+                <m>P\iff Q</m> es la proposición
             </p>
             <p>
-                "<m>P</m> if and only if <m>Q</m>"
+                “<m>P</m> si y solo si <m>Q</m>”.
             </p>
            
             <p>
-                The biconditional statement <m>P\iff Q</m>
-                is true exactly when <m>P</m> and <m>Q</m>
-                have the same truth value.
+                El enunciado bicondicional <m>P\iff Q</m>
+                es verdadero exactamente cuando <m>P</m> y <m>Q</m>
+                tienen el mismo valor de verdad.
             </p>
         </statement>
     </definition>
     <p>
-        <idx><h>iff</h></idx>
-        <idx><h>if and only if</h></idx>
-        <idx><h>biconditional</h></idx>
-        Instead of writing "if and only if" we will often
-        elect to only type <alert>"iff."</alert> Just as with the implication, the biconditional has many English translations:
+        <idx><h>syss</h></idx>
+        <idx><h>si y solo si</h></idx>
+        <idx><h>bicondicional</h></idx>
+        En lugar de escribir “si y solo si”, a menudo
+        optaremos por escribir solo <alert>“syss”</alert>. Al igual que la implicación, el bicondicional tiene muchas traducciones al español:
     </p>
     <sbsgroup widths="45% 45%"  valign="middle">
         <sidebyside >
@@ -308,44 +308,44 @@
                <m>P\iff Q</m>:
             </p>
             <p>
-                Example:
+                Ejemplo:
             </p>
         </sidebyside>
     <sidebyside >
         <p>
-             <m>P</m> if and only if <m>Q</m>
+             <m>P</m> si y solo si <m>Q</m>
         </p>
         <p>
-             I will buy dinner if and only if you buy the movie tickets
+             Yo pagaré la cena si y solo si tú compras los boletos del cine
         </p>
     
     </sidebyside>
     <sidebyside>
         <p>
-            <m>P</m> if, but only if <m>Q</m>
+            <m>P</m> si, pero solo si, <m>Q</m>
         </p>
         <p>
-            The water temperature is <m>100^\circ</m>C if, but only if the water is boiling
-        </p>
-    </sidebyside>
-    <sidebyside>
-       <p> <m>P</m> is equivalent to <m>Q</m></p>
-        <p>
-            The water temperature is <m>100^\circ</m>C is equivalent for the water is boiling
+            La temperatura del agua es de <m>100^\circ</m>C si, pero solo si, el agua está hirviendo
         </p>
     </sidebyside>
     <sidebyside>
-       <p> <m>P</m> is necessary and sufficient for <m>Q</m></p>
+       <p> <m>P</m> es equivalente a <m>Q</m></p>
         <p>
-            I am cooking tonight is necessary and sufficient for you to do the dishes
+            Que la temperatura del agua sea de <m>100^\circ</m>C es equivalente a que el agua esté hirviendo
+        </p>
+    </sidebyside>
+    <sidebyside>
+       <p> <m>P</m> es condición necesaria y suficiente para <m>Q</m></p>
+        <p>
+            Que yo cocine esta noche es condición necesaria y suficiente para que tú laves los platos
         </p>
     </sidebyside>
                
     
     </sbsgroup>
     <p>
-        It is this biconditional that I believe many students hear when they hear the phrase: "If I am elected then I will lower taxes." 
-        When indeed they mean "Taxes will be lowered if, but only if I am elected."
+        Creo que este bicondicional es lo que muchos estudiantes oyen cuando escuchan la frase “Si gano las elecciones, entonces bajaré los impuestos”, 
+        como si en realidad dijera “Los impuestos bajarán si, pero solo si, gano las elecciones”.
     </p>
 </section>
 

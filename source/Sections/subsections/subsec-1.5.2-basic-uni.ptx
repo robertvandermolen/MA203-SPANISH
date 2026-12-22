@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="subsec-2-5-2-basic-uni" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Common Universes</title>
+<title>Universos comunes</title>
 
 <p>
-    Throughout the text we will use a lot of common universes in our text, but also to really drive home the wide application 
-    of these theories we will use some less common universes as well. The most common universes we will deal with are the 
-    numbers, of which we will mostly discuss the following:
+    A lo largo del texto usaremos muchos universos comunes, pero, para que quede bien clara la amplia aplicación 
+    de estas teorías, también usaremos algunos universos menos comunes. Los universos más comunes con los que trataremos son los 
+    números, de los cuales hablaremos sobre todo de los siguientes:
 </p>
 
 <p>
     
 
 <sbsgroup widths="45% 45%"  valign="middle">
-<idx><h>natural numbers</h></idx>
-<idx><h>integers</h></idx>
-<idx><h>whole numbers</h></idx>
-<idx><h>rational numbers</h></idx>
-<idx><h>real numbers</h></idx>
-<idx><h>complex numbers</h></idx>
+<idx><h>números naturales</h></idx>
+<idx><h>números enteros</h></idx>
+<idx><h>enteros positivos</h></idx>
+<idx><h>números racionales</h></idx>
+<idx><h>números reales</h></idx>
+<idx><h>números complejos</h></idx>
 <sidebyside>
         <p>
             <m>\mathbb{W}=\{1,2,3,...\}</m>
         </p>
         <p>
-            The Whole Numbers
+            Los enteros positivos
         </p>
     </sidebyside>
     <sidebyside>
@@ -32,7 +32,7 @@
         <m>\mathbb{N}=\{0,1,2,3,...\}</m>
         </p>
         <p>
-            The Natural Numbers
+            Los números naturales
         </p>
     </sidebyside>
     <sidebyside>
@@ -40,16 +40,16 @@
             <m>\mathbb{Z}=\{...,-3,-2,-1,0,1,2,3,...\}</m>
         </p>
         <p>
-            The Integers
+            Los números enteros
         </p>
     </sidebyside>
     
     <sidebyside>
         <p>
-            <m>\mathbb{Q}=\{\frac{a}{b}:a,b\in\mathbb{Z}, \text{ with }b\neq 0\}</m>
+            <m>\mathbb{Q}=\{\frac{a}{b}:a,b\in\mathbb{Z}, \text{ con }b\neq 0\}</m>
         </p>
         <p>
-            The Rational Numbers
+            Los números racionales
         </p>
     </sidebyside>
     <sidebyside>
@@ -57,7 +57,7 @@
             <m>\mathbb{R}</m>
         </p>
         <p>
-            The Real Numbers
+            Los números reales
         </p>
     </sidebyside>
     <sidebyside>
@@ -65,15 +65,15 @@
             <m>\mathbb{C}</m>
         </p>
         <p>
-            The Complex Numbers
+            Los números complejos
         </p>
     </sidebyside>
 </sbsgroup>
 
 </p>
 <p>
-    Notice that I take the extremely divisive standpoint that <m>\mathbb{N}</m> contains 0. Later in the book, <xref ref="subsec-5-5-2-power-set-counting"/>, we will
-    justify this, but for now, I am your teacher and thus you are in my camp on this issue!
+    Fíjate en que adopto la postura, sumamente polémica, de que <m>\mathbb{N}</m> contiene al 0. Más adelante en el libro, en la <xref ref="subsec-5-5-2-power-set-counting"/>,
+    la justificaremos; pero, por ahora, aquí la clase la doy yo y, por lo tanto, ¡en este asunto estás en mi bando!
 </p>
 
 </subsection>

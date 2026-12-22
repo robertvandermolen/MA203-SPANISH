@@ -1,117 +1,117 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="subsec-5-6-cross" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Cross Product</title>
+<title>Producto cartesiano</title>
 <p>
-    In this section we introduce the concept of cross product. This is yet another way of making new sets from old sets. 
+    En esta sección presentamos el concepto de producto cartesiano. Esta es otra manera más de formar conjuntos nuevos a partir de los viejos. 
 </p>
 <definition xml:id="def-cross-product">
-<title>Cross Product</title>
-<idx><h>cross product</h></idx>
-<idx><h>cartesian product</h></idx>
-<idx><h>set</h><h>cross product</h></idx>
+<title>Producto cartesiano</title>
+<idx><h>producto cartesiano</h></idx>
+<idx><h>producto cruz</h></idx>
+<idx><h>conjunto</h><h>producto cartesiano</h></idx>
 
     <statement>
         <p>
-            Given two sets <m>A</m> and <m>B</m>, we can define a new set which we will call the <term>cross product</term> of <m>A</m> and <m>B</m> (or the <term>cartesian product</term>) defined as:
+            Dados dos conjuntos <m>A</m> y <m>B</m>, podemos definir un nuevo conjunto, que llamaremos el <term>producto cartesiano</term> de <m>A</m> y <m>B</m> (o el <term>producto cruz</term>), definido como:
             <me>
-                A\times B=\{(a,b)\text{ }|\text{ }a\in A\text{ and }b\in B\}
+                A\times B=\{(a,b)\text{ }|\text{ }a\in A\text{ y }b\in B\}
             </me>
             
         </p>
     </statement>
 </definition>
 <p>
-    This is the collection of all ordered pairs. We explore this new construction in the following examples.
+    Esta es la colección de todos los pares ordenados. Exploramos esta nueva construcción en los siguientes ejemplos.
 </p>
 <example>
     <p>
-        Consider the sets
+        Considera los conjuntos
     </p>
     <image source="/images/a_for_cross.jpeg" width="54%"/>
      <image source="/images/b_for_cross.jpeg" width="45%"/>
     <p>
-        thus the cross product is the following set:
+        Así, el producto cartesiano es el siguiente conjunto:
     </p>
     <image source="/images/a_cross_b.jpeg" width="100%"/>
 </example>
 <p>
-    Our next example explores the lack of commutation of the cross product.
+    Nuestro próximo ejemplo explora la falta de conmutatividad del producto cartesiano.
 </p>
 <example>
-    <p>Let's look at another cross product of some sets. Calculate <m>A\times B</m> and <m>B\times A</m> given the sets <m>A = \{2, G, E\}</m>
-    and <m>B = \{\pi , e, P\}</m></p>
+    <p>Veamos otro producto cartesiano de conjuntos. Calcula <m>A\times B</m> y <m>B\times A</m> dados los conjuntos <m>A = \{2, G, E\}</m>
+    y <m>B = \{\pi , e, P\}</m>.</p>
 
     <me>A\times B = \{(2, \pi), (2, e), (2, P), (G, \pi), (G, e), (G, P), (E, \pi ), (E, e), (E, P)\}</me>
     <me>B\times A = \{(\pi , 2), (\pi , G), (\pi , E), (e, 2), (e, G), (e, E), (P, 2), (P, G), (P, E)\}</me>
 </example>
 <p>
-    You've actually seen the cross product since very early on in your mathematical education. Generally, the ordered pairs you would consider were the cartesian plane, the good ol' <m>x</m> and <m>y</m> axis.
+    En realidad, has visto el producto cartesiano desde muy temprano en tu educación matemática. Por lo general, los pares ordenados que considerabas eran los del plano cartesiano, el de los viejos y queridos ejes <m>x</m> e <m>y</m>.
 </p>
 <example>
     <p>
-        This time if we consider a set I've tried very hard to stay away from, namely the real numbers, <m>\R</m>, then the cartesian plane is the set <m>\R\times \R</m>.
+        Si esta vez consideramos un conjunto que me he esforzado mucho por evitar, a saber, los números reales, <m>\R</m>, entonces el plano cartesiano es el conjunto <m>\R\times \R</m>.
     </p>
     <p>
-        Throughout your youth you have surely seen many points illustrated on this cartesian plane, such as the elements <m>{\color{red}(1,3)}</m>, <m>{\color{blue}(2,-2)}</m>, and <m>{\color{green}(-2,-1)}</m>
+        A lo largo de tu juventud seguramente has visto muchos puntos ilustrados en este plano cartesiano, como los elementos <m>{\color{red}(1,3)}</m>, <m>{\color{blue}(2,-2)}</m> y <m>{\color{green}(-2,-1)}</m>.
     </p>
     <image source="/images/r_cross_r.jpeg" width="100%"/>
 </example>
 <p>
-    With this basic understanding of the cross-product, we are ready to start proving with it.
+    Con esta comprensión básica del producto cartesiano, estamos listos para empezar a demostrar con él.
 </p>
 <example>
 <p>
-    <alert>Prove:</alert>
+    <alert>Demuestra:</alert>
 
-        For sets <m>A</m>, <m>B</m>, <m>C</m>, and <m>D</m>, if <m>A\subseteq C</m> and <m>B\subseteq D</m> then <m>A\times B\subseteq C\times D</m>
+        Para cualesquiera conjuntos <m>A</m>, <m>B</m>, <m>C</m> y <m>D</m>, si <m>A\subseteq C</m> y <m>B\subseteq D</m>, entonces <m>A\times B\subseteq C\times D</m>.
     </p>
     <proof>
     <p>
-        We begin by assuming that <m>A\subseteq C</m> and that <m>B\subseteq D</m>. Our objective is to prove that <m>A\times B\subseteq C\times D</m>, that is, we need to show a subset. We do this by choosing an arbitrary element, <m>x\in A\times B</m>. 
+        Comenzamos suponiendo que <m>A\subseteq C</m> y que <m>B\subseteq D</m>. Nuestro objetivo es demostrar que <m>A\times B\subseteq C\times D</m>, es decir, necesitamos mostrar que es un subconjunto. Lo hacemos escogiendo un elemento arbitrario, <m>x\in A\times B</m>. 
     </p>
     <p>
-        To understand this element, we of course refer to the definition (<xref ref="def-cross-product"/>), from which we see the defining condition promises that we can find two elements, one from <m>A</m> and one from <m>B</m>. Name these elements, <m>a\in A</m> and <m>b\in B</m>, such that <m>x=(a,b)</m>. 
+        Para entender este elemento, por supuesto recurrimos a la definición (<xref ref="def-cross-product"/>), en la que vemos que la condición que lo define nos promete que podemos encontrar dos elementos, uno de <m>A</m> y uno de <m>B</m>. Llamemos a estos elementos <m>a\in A</m> y <m>b\in B</m>, de modo que <m>x=(a,b)</m>. 
     </p>
     <p>
-        By our assumption that <m>A\subseteq C</m>, since we established <m>a\in A</m>, by definition of subset we get that <m>a\in C</m>. Similarly, by our assumption that <m>B\subseteq D</m> and since we established that <m>b\in B</m> again by the definition of subset <m>b\in D</m>. 
+        Por nuestra suposición de que <m>A\subseteq C</m>, como establecimos que <m>a\in A</m>, por la definición de subconjunto obtenemos que <m>a\in C</m>. De manera similar, por nuestra suposición de que <m>B\subseteq D</m>, y como establecimos que <m>b\in B</m>, de nuevo por la definición de subconjunto, <m>b\in D</m>. 
     </p>
     <p>
-        Therefore, by the definition of cross product <m>x=(a,b)\in C\times D</m> as desired. <m>\square</m>
+        Por lo tanto, por la definición de producto cartesiano, <m>x=(a,b)\in C\times D</m>, como queríamos. <m>\square</m>
     </p>
     </proof>
 </example>
 
     <example>
     <p>
-        <alert>Prove:</alert>
+        <alert>Demuestra:</alert>
    
-            Let <m>A</m> and <m>B</m> be sets, then <m>A\times (B\cup C) = (A\times B)\cup (A\times C)</m>
+            Sean <m>A</m>, <m>B</m> y <m>C</m> conjuntos; entonces, <m>A\times (B\cup C) = (A\times B)\cup (A\times C)</m>.
         </p>
   
   <proof>
-    <p><alert>[Want to show: <m>\mathbf{A\times (B\cup C)\subseteq(A\times B)\cup(A\times C)}</m>]</alert></p>
+    <p><alert>[Queremos mostrar: <m>\mathbf{A\times (B\cup C)\subseteq(A\times B)\cup(A\times C)}</m>]</alert></p>
     <p>
-        We begin by choosing an arbitrary element <m>x \in A \times (B\cup C)</m>. By the definition of cross product, we can find <m>m \in A</m> and <m>\ell \in B\cup C</m> such that 
-        <m>x = (m, \ell)</m>. By definition of union, <m>\ell \in B</m> or <m>\ell \in C</m>.
+        Comenzamos escogiendo un elemento arbitrario <m>x \in A \times (B\cup C)</m>. Por la definición de producto cartesiano, podemos encontrar <m>m \in A</m> y <m>\ell \in B\cup C</m> tales que 
+        <m>x = (m, \ell)</m>. Por la definición de unión, <m>\ell \in B</m> o <m>\ell \in C</m>.
     </p>
     <p>
-         Hence <m>(m, \ell) \in A \times B</m>, when <m>\ell\in B</m>, or <m>(m, \ell) \in A \times C</m>, when <m>\ell \in C</m>. Thus, by definition of union, <m>x=(m, \ell) \in (A \times B) \cup (A \times C)</m>
-        Thus by definition of subset, since <m>x \in A\times (B\cup C)</m> and <m>x \in (A\times B)\cup (A\times C)</m>, hence we have that
-        <m>A\times (B\cup C) \subset (A\times B)\cup (A\times C)</m>.
+         Así, <m>(m, \ell) \in A \times B</m>, cuando <m>\ell\in B</m>, o <m>(m, \ell) \in A \times C</m>, cuando <m>\ell \in C</m>. Por lo tanto, por la definición de unión, <m>x=(m, \ell) \in (A \times B) \cup (A \times C)</m>.
+        Entonces, por la definición de subconjunto, como <m>x \in A\times (B\cup C)</m> y <m>x \in (A\times B)\cup (A\times C)</m>, tenemos que
+        <m>A\times (B\cup C) \subseteq (A\times B)\cup (A\times C)</m>.
     </p>
-    <p><alert>[Want to show: <m>\mathbf{(A\times B)\cup(A\times C)\subseteq A\times (B\cup C)}</m>]</alert></p>
-    <p>This time, let <m>y \in (A \times B)\cup (A\times C)</m>. Hence by definition of union, <m>y \in (A\times B)</m> or <m>y \in (A\times C)</m>. Hence, by definition
-        of cross product, we can find <m>s\in A</m> and <m>t \in B</m> such that <m>y=(s, t)</m> <alert>or</alert> <m>d\in A</m> and <m>r\in C</m> such that <m>y=(d, r)</m>.</p>
-    <p><alert>Case 1:</alert> <m>\mathbf{y=(s, t)}</m></p>
-    <p>Since <m>t\in B</m>, by definition of union, <m>t\in B\cup C</m>. And since <m>s\in A</m>, <m>y=(s, t) \in A\times(B\cup C)</m>, by definition of 
-        cross product. Thus by definition of subset, since <m>y \in (A\times B)\cup (A\times C)</m> and <m>y \in A\times (B\cup C)</m>, therefore we can conclude that
-        <m>(A\times B)\cup (A\times C) \subset A\times (B\cup C)</m></p>
-    <p><alert>Case 2:</alert> <m>\mathbf{y = (d,r)}</m></p>
-    <p>Since <m>l\in C</m>, by definition of union, <m>r\in B\cup C</m>. And since <m>d\in A</m>, by definition of cross product,
-        <m>y=(d,r) \in A\times (B\cup C)</m>. Thus by definition of subset, since <m>y \in (A\times B)\cup (A\times C)</m> and <m>y \in A\times (B\cup C)</m>, thus we have
-        <m>(A\times B)\cup (A\times C) \subset A\times (B\cup C)</m> </p>
-    <p>Thus, since both cases hold, by direct proof and proof by cases, <m>A\times (B\cup C) = (A\times B)\cup (A\times C)</m> <m>\square</m></p>
+    <p><alert>[Queremos mostrar: <m>\mathbf{(A\times B)\cup(A\times C)\subseteq A\times (B\cup C)}</m>]</alert></p>
+    <p>Esta vez, sea <m>y \in (A \times B)\cup (A\times C)</m>. Así, por la definición de unión, <m>y \in (A\times B)</m> o <m>y \in (A\times C)</m>. Entonces, por la definición
+        de producto cartesiano, podemos encontrar <m>s\in A</m> y <m>t \in B</m> tales que <m>y=(s, t)</m> <alert>o</alert> <m>d\in A</m> y <m>r\in C</m> tales que <m>y=(d, r)</m>.</p>
+    <p><alert>Caso 1:</alert> <m>\mathbf{y=(s, t)}</m></p>
+    <p>Como <m>t\in B</m>, por la definición de unión, <m>t\in B\cup C</m>. Y, como <m>s\in A</m>, <m>y=(s, t) \in A\times(B\cup C)</m>, por la definición de 
+        producto cartesiano. Por lo tanto, por la definición de subconjunto, como <m>y \in (A\times B)\cup (A\times C)</m> e <m>y \in A\times (B\cup C)</m>, podemos concluir que
+        <m>(A\times B)\cup (A\times C) \subseteq A\times (B\cup C)</m>.</p>
+    <p><alert>Caso 2:</alert> <m>\mathbf{y = (d,r)}</m></p>
+    <p>Como <m>r\in C</m>, por la definición de unión, <m>r\in B\cup C</m>. Y, como <m>d\in A</m>, por la definición de producto cartesiano,
+        <m>y=(d,r) \in A\times (B\cup C)</m>. Por lo tanto, por la definición de subconjunto, como <m>y \in (A\times B)\cup (A\times C)</m> e <m>y \in A\times (B\cup C)</m>, tenemos que
+        <m>(A\times B)\cup (A\times C) \subseteq A\times (B\cup C)</m>. </p>
+    <p>Así, como ambos casos se cumplen, por demostración directa y demostración por casos, <m>A\times (B\cup C) = (A\times B)\cup (A\times C)</m>. <m>\square</m></p>
   </proof>
   </example>
 </section>

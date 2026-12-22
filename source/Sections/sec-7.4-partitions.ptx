@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-7-5-patitions" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Partitions</title>
+  <title>Particiones</title>
 
   <p>
-   When I say partition you already have a sense of the word, like wall or a fence, it brings to mind separate areas or groups. We make this concept inside of a set more formal in our following definition. 
+   Cuando digo <em>partición</em>, ya tienes una idea de lo que significa la palabra: como una pared o una cerca, te hace pensar en áreas o grupos separados. En la siguiente definición, formalizamos este concepto dentro de un conjunto. 
   </p>
 
   <definition xml:id="def-partition">
-    <title>Partition</title>
-    <idx><h>partition</h></idx>
+    <title>Partición</title>
+    <idx><h>partición</h></idx>
     <statement>
       <p>
-        Let <m>A</m> be a non-empty set. <m>\mathscr{P}</m> is a <term>partition</term> of <m>A</m> if <m>\mathscr{P}</m> is a set of subsets of <m>A</m>
-        such that:
+        Sea <m>A</m> un conjunto no vacío. <m>\mathscr{P}</m> es una <term>partición</term> de <m>A</m> si <m>\mathscr{P}</m> es un conjunto de subconjuntos de <m>A</m>
+        tal que:
       </p>
       <ol marker="(i)">
         <li>
           <p>
-            If <m>X\in \mathscr{P} \text{, then }X\neq \emptyset</m>
+            Si <m>X\in \mathscr{P} \text{, entonces }X\neq \emptyset</m>.
           </p>
         </li>
         <li>
           <p>
-            If <m>X\in \mathscr{P}</m> and <m>Y \in \mathscr{P}</m>, then <m>X=Y</m> or <m>X\cap Y = \emptyset</m>
+            Si <m>X\in \mathscr{P}</m> e <m>Y \in \mathscr{P}</m>, entonces <m>X=Y</m> o <m>X\cap Y = \emptyset</m>.
           </p>
         </li>
         <li>
@@ -35,179 +35,179 @@
     </statement>
   </definition>
   <p>
-    This is quite rigorous of a definition but do not loose that this is simply separating things into separate non-overlapping groups somewhat like a drawer organizer.
+    Esta definición es bastante rigurosa, pero no pierdas de vista que se trata simplemente de separar cosas en grupos que no se solapan, más o menos como en un organizador de gavetas.
   </p>
   <image source="/images/drawer.png" width="80%"/>
   <p>
-    Sets at their heart have no defining characteristics, so we often draw them as blobs with no discernible shape so as we do not accidentally divine some pattern that does not exist. We then visualize a partition as a sectioning off of this amorphous blob as in the following figure, where we have an arbitrary set <m>A</m> and a family of subsets <m>\mathscr{X}=\{X_1,X_2,X_3,X_4,X_5,X_6,X_7,X_8\}</m> which partition <m>A</m>.
+    En el fondo, los conjuntos no tienen características que los definan, así que a menudo los dibujamos como manchas sin una forma discernible, para no adivinar por accidente algún patrón que no existe. Entonces visualizamos una partición como una división en secciones de esta mancha amorfa, como en la siguiente figura, donde tenemos un conjunto arbitrario <m>A</m> y una familia de subconjuntos <m>\mathscr{X}=\{X_1,X_2,X_3,X_4,X_5,X_6,X_7,X_8\}</m> que forma una partición de <m>A</m>.
   </p>
   <image source="/images/blob.jpeg" width="80%"/>
   <example>
     <p>
-      Consider the set <m>T</m> containing the following elements
+      Considera el conjunto <m>T</m>, que contiene los siguientes elementos:
     </p>
     <image source="/images/toy_set.jpeg" width="100%"/>
     <p>
-      and consider the family of subsets <m>\mathscr{S}=\{S_1,S_2,S_3,S_4\}</m>, where each set is defined as follows
+      y considera la familia de subconjuntos <m>\mathscr{S}=\{S_1,S_2,S_3,S_4\}</m>, donde cada conjunto se define de la siguiente manera:
     </p>
     <image source="/images/ess.jpeg" width="49%"/>
     <p>
-      Notice that all of the subsets are non-empty (condition (i))any two sets that are not the same share no toys (condition (ii)), and that they indeed include all of the toys (condition (iii))
+      Observa que ninguno de los subconjuntos es vacío (condición (i)), que dos conjuntos distintos nunca comparten juguetes (condición (ii)) y que, en efecto, los subconjuntos incluyen todos los juguetes (condición (iii)).
     </p>
     <image source="/images/blob_toys.jpeg" width="67%"/>
   </example>
   <example>
     <p>
-      Consider the family of set <m>\mathscr{A}=\{A_n\text{ }|\text{ }n\in\N\}</m> where each set is defined as follows for any <m>n\in\N</m>
+      Considera la familia de conjuntos <m>\mathscr{A}=\{A_n\text{ }|\text{ }n\in\N\}</m>, donde, para cualquier <m>n\in\N</m>, cada conjunto se define de la siguiente manera:
       <me>
-        A_n=\{a\in\Z\text{ }|\text{ }3|(a-n)\}
+        A_n=\{a\in\Z\text{ }|\text{ }3|(n-a)\}
       </me>
-      <alert>Prove:</alert> <m>\mathscr{A}</m> is a partition of <m>\Z</m>.
+      <alert>Demuestra:</alert> <m>\mathscr{A}</m> es una partición de <m>\Z</m>.
     </p>
     <p>
       <proof>
          <p>
-        There are three conditions to being a partition, so we will split our proof into three parts:
+        Hay tres condiciones para ser una partición, así que dividiremos nuestra demostración en tres partes:
       </p>
       <p>
-        <alert>Condition (i)</alert>
+        <alert>Condición (i)</alert>
       </p>
       <p>
-        Let <m>n\in\N</m>, notice that <m>(n-n)=0=3\cdot0</m> and since <m>0</m> is an integer we can conclude that <m>3</m> divides <m>n-n</m> and hence <m>n\in A_n</m>.
+        Sea <m>n\in\N</m>. Observa que <m>(n-n)=0=3\cdot0</m> y, como <m>0</m> es un entero, podemos concluir que <m>3</m> divide a <m>n-n</m> y, así, <m>n\in A_n</m>.
       </p>
       <p>
-        Therefore for any <m>n\in\N</m> we have that <m>A_n\neq\emptyset</m>, thus proving that <m>\mathscr{A}</m> satisfies condition (i) of a partition.
+        Por lo tanto, para cualquier <m>n\in\N</m>, tenemos que <m>A_n\neq\emptyset</m>, lo cual demuestra que <m>\mathscr{A}</m> satisface la condición (i) de una partición.
       </p>
       <p>
-        <alert>Condition (ii)</alert>
+        <alert>Condición (ii)</alert>
       </p>
       <p>
-        Let <m>r</m> and <m>s</m> be arbitrary natural numbers, assume that <m>A_r\cap A_s\neq\emptyset</m>, and hence we can find at least one mutual element of <m>A_r</m> and <m>A_s</m>, name one of these elements <m>y\in A_r\cap A_s</m>. By definition of <m>A_r</m> and <m>A_s</m> we have that both <m>3|(r-y)</m> and <m>3|(s-y)</m>. By definition of divides we can find two integers <m>k</m> and <m>m</m> so that <m>r-y=3k</m> and <m>s-y=3m</m>, hence we can calculate
+        Sean <m>r</m> y <m>s</m> números naturales arbitrarios. Supongamos que <m>A_r\cap A_s\neq\emptyset</m>, por lo que podemos encontrar al menos un elemento en común de <m>A_r</m> y <m>A_s</m>; llamemos a uno de estos elementos <m>y\in A_r\cap A_s</m>. Por las definiciones de <m>A_r</m> y <m>A_s</m>, tenemos que tanto <m>3|(r-y)</m> como <m>3|(s-y)</m>. Por la definición de divisibilidad, podemos encontrar dos enteros <m>k</m> y <m>m</m> tales que <m>r-y=3k</m> y <m>s-y=3m</m>. Así, podemos calcular:
         <me>
           r-s=(r-y)-(s-y)=3k-3m=3(k-m)
         </me>
-        For a similar calculation,
+        Con un cálculo similar,
         <me>
           s-r=(s-y)-(r-y)=3m-3k=3(m-k)
         </me>
       </p>
       <p>
-        (If perhaps you have felt lost in this proof so far, we are using the <em>concluding an or</em> technique from <xref ref="subsec-3-5-proofs-of-or"/>) It is our desire to show equality of these two sets, as usual, breaking our proof in to two more parts
+        (Si acaso te has perdido en esta demostración hasta ahora, estamos usando la técnica de <em>concluir un “o”</em> de la <xref ref="subsec-3-5-proofs-of-or"/>). Queremos mostrar la igualdad de estos dos conjuntos, así que, como de costumbre, dividimos nuestra demostración en dos partes más.
       </p>
       <p>
-        <m>\mathbf{\text{Proof of }A_r\subseteq A_s}</m>
+        <m>\mathbf{\text{Demostración de }A_r\subseteq A_s}</m>
       </p>
       <p>
-       let <m>x\in A_r</m> by definition of <m>A_r</m> this means that <m>3|(r-x)</m> thus by definition of divides we can find a <m>w\in\Z</m> such that <m>r-a=3w</m>, thus calculate
+       Sea <m>x\in A_r</m>. Por la definición de <m>A_r</m>, esto significa que <m>3|(r-x)</m>; así, por la definición de divisibilidad, podemos encontrar un <m>w\in\Z</m> tal que <m>r-x=3w</m>. Entonces calculamos:
        <me>
         s-x=(r-x)-(r-s)=3w-3(k-m)=3(w-k+m)
        </me>
-       and since <m>w-k+m</m> is an integer we can conclude that 3 divides <m>s-x</m> hence we have that <m>x\in A_s</m> as desired.
+       Como <m>w-k+m</m> es un entero, podemos concluir que 3 divide a <m>s-x</m>; así, tenemos que <m>x\in A_s</m>, como queríamos.
       </p>
       <p>
-        <m>\mathbf{\text{Proof of }A_r\supseteq A_s}</m>
+        <m>\mathbf{\text{Demostración de }A_r\supseteq A_s}</m>
       </p>
       <p>
-        let <m>z\in A_s</m> by definition of <m>A_s</m> this means that <m>3|(s-z)</m>, by definition of divides we can find an integer <m>t</m> so that <m>s-z=3t</m>. Now calculate
+        Sea <m>z\in A_s</m>. Por la definición de <m>A_s</m>, esto significa que <m>3|(s-z)</m>; por la definición de divisibilidad, podemos encontrar un entero <m>t</m> tal que <m>s-z=3t</m>. Ahora calculamos:
         <me>
           r-z=(s-z)-(s-r)=3t-3(m-k)=3(t-m+k)
         </me>
-        since <m>t-m+k</m> is an integer we have that <m>3</m> divides <m>r-z</m> and hence <m>z\in A_r</m> as desired.
+        Como <m>t-m+k</m> es un entero, tenemos que <m>3</m> divide a <m>r-z</m> y, así, <m>z\in A_r</m>, como queríamos.
       </p>
       <p>
-        since we have shown both <m>A_r\subseteq A_s</m> and we have shown <m>A_r\supseteq A_s</m> we can conclude that <m>A_r=A_s</m>. Furthermore, this proves that <m>\mathscr{A}</m> satisfies condition (ii) of being a partition.
+        Como hemos mostrado tanto que <m>A_r\subseteq A_s</m> como que <m>A_r\supseteq A_s</m>, podemos concluir que <m>A_r=A_s</m>. Además, esto demuestra que <m>\mathscr{A}</m> satisface la condición (ii) para ser una partición.
       </p>
       <p>
-        <alert>Condition (iii)</alert>
+        <alert>Condición (iii)</alert>
       </p>
       <p>
-        For this last condition we again should show to containments of sets
+        Para esta última condición, de nuevo debemos mostrar que cada uno de los dos conjuntos es un subconjunto del otro.
       </p>
       <p>
-        <m>\displaystyle\mathbf{\text{Proof of }\bigcup_{n\in\N}A_n\subseteq\Z}</m>
+        <m>\displaystyle\mathbf{\text{Demostración de }\bigcup_{n\in\N}A_n\subseteq\Z}</m>
       </p>
       <p>
-        For this part let <m>\displaystyle p\in\bigcup_{n\in\N}A_n</m>, by definition of union over a family, we can find a <m>b\in\N</m> such that <m>p\in A_b</m>, yet by definition of <m>A_b</m> we have that <m>p\in\Z</m> as desired. (most texts would call this the obvious direction)
+        Para esta parte, sea <m>\displaystyle p\in\bigcup_{n\in\N}A_n</m>. Por la definición de unión sobre una familia, podemos encontrar un <m>b\in\N</m> tal que <m>p\in A_b</m>; pero, por la definición de <m>A_b</m>, tenemos que <m>p\in\Z</m>, como queríamos (la mayoría de los textos llamaría a esta la dirección obvia).
       </p>
       <p>
-        <m>\displaystyle\mathbf{\text{Proof of }\bigcup_{n\in\N}A_n\supseteq\Z}</m>
+        <m>\displaystyle\mathbf{\text{Demostración de }\bigcup_{n\in\N}A_n\supseteq\Z}</m>
       </p>
       <p>
-        Now, let <m>\ell\in\Z</m>, by the division algorithm <xref ref="prop-div-algo"/>, we can find integers <m>q</m> and <m>r</m> such that <m>0\leq r\lt |\ell|</m> and 
+        Ahora, sea <m>\ell\in\Z</m>. Por el algoritmo de la división (<xref ref="prop-div-algo"/>), podemos encontrar enteros <m>q</m> y <m>r</m> tales que <m>0\leq r\lt 3</m> y 
         <me>
           \ell=3q+r
         </me>
-        thus <m>r\in\mathbb{N}</m>. Next notice
+        Así, <m>r\in\mathbb{N}</m>. Ahora observa que
         <me>
-          \ell-r=(3q+r)-r=3q
+          r-\ell=r-(3q+r)=3(-q)
         </me>
-        and since <m>q</m> is an integer we have that 3 divides <m>\ell-r</m>, therefore <m>\ell\in A_r</m>. Hence <m>\ell\in\bigcup_{n\in\mathbb{N}}A_n</m>
+        y, como <m>-q</m> es un entero, tenemos que 3 divide a <m>r-\ell</m>; por lo tanto, <m>\ell\in A_r</m>. Así, <m>\ell\in\bigcup_{n\in\mathbb{N}}A_n</m>.
       </p>
       <p>
-        Since we have shown both <m>\displaystyle \bigcup_{n\in\N}A_n\subseteq\Z</m> and <m>\displaystyle \bigcup_{n\in\N}A_n\supseteq\Z</m> we can conclude <m>\displaystyle \bigcup_{n\in\N}A_n=\Z</m>, thus <m>\mathscr{A}</m> satisfies condition (iii) of being a partition.
+        Como hemos mostrado tanto que <m>\displaystyle \bigcup_{n\in\N}A_n\subseteq\Z</m> como que <m>\displaystyle \bigcup_{n\in\N}A_n\supseteq\Z</m>, podemos concluir que <m>\displaystyle \bigcup_{n\in\N}A_n=\Z</m>; así, <m>\mathscr{A}</m> satisface la condición (iii) para ser una partición.
       </p>
       <p>
-        Since we have shown the three conditions of being a partition we can conclude that <m>\mathscr{A}</m> is a partition.
+        Como hemos mostrado las tres condiciones para ser una partición, podemos concluir que <m>\mathscr{A}</m> es una partición.
       </p>
       </proof>
     </p>
   </example>
   <p>
-    It turns out that this last example is actually a quite apt example of partitions. Partitions turn out not to be something new, they are actually just equivalence relations. We make this comment more precise in the following two propositions.
+    Resulta que este último ejemplo es, en realidad, un ejemplo muy representativo de las particiones. Las particiones no son algo nuevo: en realidad, son simplemente relaciones de equivalencia. Precisamos este comentario en las siguientes dos proposiciones.
   </p>
 
   <proposition xml:id="thm-equiv-is-partition">
     <statement>
       <p>
-        If <m>R</m> is an equivalence relation on a non-empty set <m>A</m> then <m>A/R</m> is a partition of <m>A</m>.
+        Si <m>R</m> es una relación de equivalencia en un conjunto no vacío <m>A</m>, entonces <m>A/R</m> es una partición de <m>A</m>.
       </p>
     </statement>
   </proposition>
   <p>
     <proof>
-      <title>Proof of <xref ref="thm-equiv-is-partition"/></title>
+      <title>Demostración de la <xref ref="thm-equiv-is-partition"/></title>
       
       <p>
-        Let <m>R</m> be an equivalence relation on a non-empty set <m>A</m>.
+        Sea <m>R</m> una relación de equivalencia en un conjunto no vacío <m>A</m>.
       </p>
       <p>
-        There are three conditions to being a partition, so we will split our proof into three parts
+        Hay tres condiciones para ser una partición, así que dividiremos nuestra demostración en tres partes.
       </p>
       <p>
-        <alert>Condition (i)</alert>
+        <alert>Condición (i)</alert>
       </p>
       <p>
-        Let <m>x\in A</m>, then since <m>R</m> is an equivalence relation, in particular <m>R</m> is reflexive, thus we have <m>xRx</m> thus <m>x\in\bar{x}</m> and hence <m>\bar{x}\neq\emptyset</m>, thus <m>A/R</m> satisfies condition (i) of being a partition.
+        Sea <m>x\in A</m>. Como <m>R</m> es una relación de equivalencia, en particular <m>R</m> es reflexiva, por lo que tenemos <m>xRx</m>; así, <m>x\in\bar{x}</m> y, por ende, <m>\bar{x}\neq\emptyset</m>. Por lo tanto, <m>A/R</m> satisface la condición (i) para ser una partición.
       </p>
       <p>
-        <alert>Condition (ii)</alert>
+        <alert>Condición (ii)</alert>
       </p>
       <p>
-        let <m>a\in A</m> and <m>b\in A</m>, and assume that <m>\bar{a}\cap\bar{b}\neq\emptyset</m>, then by <xref ref="prop-equiv"/> (b) we can conclude that <m>\bar{a}=\bar{b}</m>, and hence <m>A/R</m> satisfies condition (ii) of being a partition.
+        Sean <m>a\in A</m> y <m>b\in A</m>, y supongamos que <m>\bar{a}\cap\bar{b}\neq\emptyset</m>. Entonces, por la <xref ref="prop-equiv"/> (c), podemos concluir que <m>aRb</m> y, así, por la <xref ref="prop-equiv"/> (b), podemos concluir que <m>\bar{a}=\bar{b}</m>. Por lo tanto, <m>A/R</m> satisface la condición (ii) para ser una partición.
       </p>
       <p>
-        <alert>Condition (iii)</alert>
+        <alert>Condición (iii)</alert>
       </p>
       <p>
-        We will split this condition into two parts
+        Dividiremos esta condición en dos partes.
       </p>
       <p>
-        <m>\displaystyle\mathbf{\text{Proof of }\bigcup_{y\in A}\bar{y}\subseteq A}</m>
+        <m>\displaystyle\mathbf{\text{Demostración de }\bigcup_{y\in A}\bar{y}\subseteq A}</m>
       </p>
       <p>
-        Let <m>\displaystyle s\in\bigcup_{y\in A}\bar{y}</m>, hence we can find a <m>t\in A</m> such that <m>s\in\bar{t}</m>, by <xref ref="prop-equiv"/> (a) we have that <m>\bar{t}\subseteq A</m> and hence <m>s\in A</m> as desired.
+        Sea <m>\displaystyle s\in\bigcup_{y\in A}\bar{y}</m>. Entonces podemos encontrar un <m>t\in A</m> tal que <m>s\in\bar{t}</m>. Por la <xref ref="prop-equiv"/> (a), tenemos que <m>\bar{t}\subseteq A</m> y, así, <m>s\in A</m>, como queríamos.
       </p>
       <p>
-        <m>\displaystyle\mathbf{\text{Proof of }\bigcup_{y\in A}\bar{y}\supseteq A}</m>
+        <m>\displaystyle\mathbf{\text{Demostración de }\bigcup_{y\in A}\bar{y}\supseteq A}</m>
       </p>
       <p>
-        Let <m>c\in A</m>, then since <m>R</m> is an equivalence relation, in particular it is reflexive, thus <m>cRc</m> and hence <m>c\in\bar{c}</m> therefore <m>\displaystyle c\in\bigcup_{y\in A}\bar{y}</m> as desired.
+        Sea <m>c\in A</m>. Como <m>R</m> es una relación de equivalencia, en particular es reflexiva; así, <m>cRc</m> y, por ende, <m>c\in\bar{c}</m>. Por lo tanto, <m>\displaystyle c\in\bigcup_{y\in A}\bar{y}</m>, como queríamos.
       </p>
       <p>
-        Since we have shown that both <m>\displaystyle\bigcup_{y\in A}\bar{y}\subseteq A</m> and <m>\displaystyle\bigcup_{y\in A}\bar{y}\supseteq A</m> we can conclude that <m>\displaystyle\bigcup_{y\in A}\bar{y}= A</m>, therefore we have shown that <m>A/R</m> satisfies condition(iii) of being a partition.
+        Como hemos mostrado tanto que <m>\displaystyle\bigcup_{y\in A}\bar{y}\subseteq A</m> como que <m>\displaystyle\bigcup_{y\in A}\bar{y}\supseteq A</m>, podemos concluir que <m>\displaystyle\bigcup_{y\in A}\bar{y}= A</m>. Por lo tanto, hemos mostrado que <m>A/R</m> satisface la condición (iii) para ser una partición.
       </p>
       <p>
-        Since we have shown the three conditions of being a partition we can conclude that <m>\mathscr{A}</m> is a partition.
+        Como hemos mostrado las tres condiciones para ser una partición, podemos concluir que <m>A/R</m> es una partición.
       </p>
     </proof>
   </p>
@@ -215,45 +215,45 @@
   <proposition xml:id="thm-partition-is-equiv">
     <statement>
       <p>
-        Let <m>\mathscr{P}</m> be a partition of a nonempty set <m>A</m>. For <m>x</m> and <m>y\in A</m> define <m>xQy</m> if and
-        only if there exists <m>C\in \mathscr{P}</m> such that <m>x\in C</m> and <m>y\in C</m>. Then <m>Q</m> is an equivalence
-        relation on <m>A</m>.
+        Sea <m>\mathscr{P}</m> una partición de un conjunto no vacío <m>A</m>. Para <m>x</m> e <m>y\in A</m>, define <m>xQy</m> si y
+        solo si existe <m>C\in \mathscr{P}</m> tal que <m>x\in C</m> e <m>y\in C</m>. Entonces, <m>Q</m> es una relación de
+        equivalencia en <m>A</m>.
       </p>
       
     </statement>
   </proposition>
 
   <proof>
-    <title>Proof of <xref ref="thm-partition-is-equiv"/></title>
+    <title>Demostración de la <xref ref="thm-partition-is-equiv"/></title>
     
     <p>
-      We will prove the three conditions for <m>Q</m> to be an equivalence relation.
+      Demostraremos las tres condiciones para que <m>Q</m> sea una relación de equivalencia.
     </p>
     <p>
-      <alert>[Reflexive]</alert>
+      <alert>[Reflexiva]</alert>
     </p>
     <p>
-      let <m>x\in A</m>. Since <m>\mathscr{P}</m> is a partition, <m>\displaystyle\bigcup_{X\in\mathscr{P}} X = A</m> we have that <m>\displaystyle x\in\bigcup_{X\in\mathscr{P}}X</m>. Hence we can find a <m>C \in \mathscr{P}</m>
-      such that <m>x\in C</m>. Hence, <m>(x,x)\in Q</m>, since <m>x\in C</m> and <m>x\in C</m>.
+      Sea <m>x\in A</m>. Como <m>\mathscr{P}</m> es una partición, <m>\displaystyle\bigcup_{X\in\mathscr{P}} X = A</m>, por lo que tenemos que <m>\displaystyle x\in\bigcup_{X\in\mathscr{P}}X</m>. Así, podemos encontrar un <m>C \in \mathscr{P}</m>
+      tal que <m>x\in C</m>. Por lo tanto, <m>(x,x)\in Q</m>, pues <m>x\in C</m> y <m>x\in C</m>.
     </p>
     <p>
-      <alert>[Symmetric]</alert>
+      <alert>[Simétrica]</alert>
     </p>
     <p>
-      Let <m>(x,y)\in Q</m>. By definition of <m>Q</m> we can find <m>D\in \mathscr{P}</m> such that <m>x\in D</m> and 
-      <m>y\in D</m>. Hence, <m>y\in D</m> and <m>x\in D</m>. Thus by definition of <m>Q</m>, <m>(y,x)\in Q</m>.
+      Sea <m>(x,y)\in Q</m>. Por la definición de <m>Q</m>, podemos encontrar <m>D\in \mathscr{P}</m> tal que <m>x\in D</m> e 
+      <m>y\in D</m>. Así, <m>y\in D</m> y <m>x\in D</m>. Entonces, por la definición de <m>Q</m>, <m>(y,x)\in Q</m>.
     </p>
     <p>
-      <alert>[Transitive]</alert>
+      <alert>[Transitiva]</alert>
     </p>
     <p>
-      Let <m>(x,y)\in Q</m> and <m>(y,z)\in Q</m>. By definition of <m>Q</m> we can find <m>C_1, C_2 \in \mathscr{P}</m>
-      such that <m>x\in C_1</m> and <m>y\in C_1</m>, and <m>y\in C_2</m> and <m>z\in C_2</m>. Hence, <m>y\in C_1 \cap C_2</m>.
-      Hence <m>C_1\cap C_2 \neq \emptyset</m>. Hence by definition of partition, <m>C_1=C_2</m>. Hence <m>x\in C</m>
-      and <m>z\in C</m>. Hence by definition of <m>Q, (x,z) \in Q</m>. 
+      Sean <m>(x,y)\in Q</m> y <m>(y,z)\in Q</m>. Por la definición de <m>Q</m>, podemos encontrar <m>C_1, C_2 \in \mathscr{P}</m>
+      tales que <m>x\in C_1</m> e <m>y\in C_1</m>, así como <m>y\in C_2</m> y <m>z\in C_2</m>. Así, <m>y\in C_1 \cap C_2</m>
+      y, por ende, <m>C_1\cap C_2 \neq \emptyset</m>. Entonces, por la definición de partición, <m>C_1=C_2</m>. Así, <m>x\in C_1</m>
+      y <m>z\in C_1</m>. Por lo tanto, por la definición de <m>Q, (x,z) \in Q</m>. 
     </p>
     <p>
-      Since <m>Q</m> satisfies the three conditions of being an equivalence relation it is an equivalence relation as desired.
+      Como <m>Q</m> satisface las tres condiciones para ser una relación de equivalencia, es una relación de equivalencia, como queríamos.
     </p>
   </proof>
   

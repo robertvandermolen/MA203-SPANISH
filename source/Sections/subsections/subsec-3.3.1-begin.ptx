@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="sec-4-3-1-begin" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title><m>{\color{red}{\text{The Beginning}}}</m></title>
+<title><m>{\color{red}{\text{El comienzo}}}</m></title>
 
 <p>
-    One purpose of our fun song is for us to to split what we want to prove into the <m>{\color{red}{\text{Beginning}}}</m>
-    and the <m>{\color{blue}{\text{End}}}</m>.
+    Uno de los propósitos de nuestra divertida canción es dividir lo que queremos demostrar en el <m>{\color{red}{\text{comienzo}}}</m>
+    y el <m>{\color{blue}{\text{final}}}</m>.
 </p>
 <p>
-     Once we have it split like that we see something left over... this is the 
-    <m>{\color{orange}{\text{beginning quantifier}}}</m>. This quantifier is quite often forgotten/assumed when it is not
-    written, but assumed nonetheless. Therefore, we call it the <em>hidden quantifier</em>. Either way the statement we are trying to prove is
-    now broken up as follows:
+     Una vez que lo dividimos así, vemos que sobra algo... es el 
+    <m>{\color{orange}{\text{cuantificador inicial}}}</m>. Muchas veces este cuantificador se olvida o no se
+    escribe, pero de todos modos se da por supuesto. Por eso lo llamamos el <em>cuantificador oculto</em>. Sea como sea, el enunciado que intentamos demostrar
+    queda ahora dividido de la siguiente manera:
     <me>
-        {\color{orange}{\forall x\in\Z}}\text{ if }{\color{red}{x\text{ is odd}}}\text{ then }{\color{blue}{x+1\text{ is even}}}
+        {\color{orange}{\forall x\in\Z}}\text{, si }{\color{red}{x\text{ es impar}}}\text{, entonces }{\color{blue}{x+1\text{ es par}}}
     </me>
     
 </p>
-<p>To prove our statement with this  <m>{\color{orange}{\text{beginning quantifier}}}</m>, according to 
-    Universal Generalization from <xref ref="how-to-quantifiers"/> we need to show it works with an
-arbitrary integer.</p>
+<p>Para demostrar nuestro enunciado con este  <m>{\color{orange}{\text{cuantificador inicial}}}</m>, según 
+    la generalización universal de la <xref ref="how-to-quantifiers"/>, tenemos que mostrar que funciona con un
+entero arbitrario.</p>
 
-<p>To indicate this in our proof we may begin with either of the sentences:</p>
-    <p> "Let <m>x</m> be an integer."</p>
-    <p>or</p>
-    <p>"Choose an arbitrary integer <m>x</m>"</p>
+<p>Para indicarlo en nuestra demostración, podemos comenzar con cualquiera de estas oraciones:</p>
+    <p> “Sea <m>x</m> un entero”.</p>
+    <p>o</p>
+    <p>“Escogemos un entero arbitrario <m>x</m>”.</p>
     <p></p>
     <p>
-        Now, we can take care of the <m>{\color{red}{\text{Beginning}}}</m> from the direct proof:
+        Ahora podemos ocuparnos del <m>{\color{red}{\text{comienzo}}}</m> de la demostración directa:
     </p>
-    <p>Assume the "<m>{\color{red}{P}}</m>"</p> 
-    <p>"<m>{\color{red}{\text{Assume that }x\text{ is odd}}}</m>."</p>
+    <p>Suponemos la “<m>{\color{red}{P}}</m>”:</p> 
+    <p>“<m>{\color{red}{\text{Supongamos que }x\text{ es impar}}}</m>”.</p>
     <p></p>
 
 

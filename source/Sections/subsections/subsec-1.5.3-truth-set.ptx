@@ -1,85 +1,85 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="subsec-2-5-2-truth-sets" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Truth Sets and Predicate Forms</title>
+<title>Conjuntos de verdad y formas de predicados</title>
 
 <p>
-    When we are discussing a general universe of discourse we will denote it as <m>\mathcal{U}</m>. We will also often need 
-    to speak of a predicate in general terms so we will use the <em>function</em> notation for predicates. Such
-    as for the predicate <m>x\geq 3</m> we can denote it by <m>P(x)</m>. And thus we can now determine that a statement like
-    <m>P(2)</m>, which is <m>2\geq3</m>, is false.
+    Cuando hablemos de un universo de discurso en general, lo denotaremos <m>\mathcal{U}</m>. A menudo también necesitaremos 
+    hablar de un predicado en términos generales, así que usaremos la notación de <em>función</em> para los predicados. Por
+    ejemplo, podemos denotar el predicado <m>x\geq 3</m> como <m>P(x)</m>. Y así podemos determinar que un enunciado como
+    <m>P(2)</m>, es decir, <m>2\geq3</m>, es falso.
 </p>
 <p>
-    <idx><h>truth set</h></idx>
-    <idx><h>predicate</h></idx>
-    After setting our universe, we can now talk about the <term>truth set</term> of a predicate <m>P(x)</m>, that is,
-    the collection of all of the elements in our universe that make <m>P(x)</m> true. 
+    <idx><h>conjunto de verdad</h></idx>
+    <idx><h>predicado</h></idx>
+    Una vez fijado nuestro universo, ya podemos hablar del <term>conjunto de verdad</term> de un predicado <m>P(x)</m>; es decir,
+    la colección de todos los elementos de nuestro universo que hacen verdadero a <m>P(x)</m>. 
 </p>
 
 
 <example>
-    <idx><h>truth set</h></idx>
+    <idx><h>conjunto de verdad</h></idx>
     <p>
         
-        The truth set for the open sentence "<m>x^2\lt 3</m>" depends on the universe of discourse. When the universe is set 
-        as <m>\mathcal{U}=\mathbb{N}</m> 
+        El conjunto de verdad del enunciado abierto “<m>x^2\lt 3</m>” depende del universo de discurso. Cuando el universo 
+        es <m>\mathcal{U}=\mathbb{N}</m>, 
     
-        then the truth set is <m>\{0,1\}</m>. When the universe is 
-        <m>\mathcal{U}=\mathbb{Z}</m>
+        el conjunto de verdad es <m>\{0,1\}</m>. Cuando el universo es 
+        <m>\mathcal{U}=\mathbb{Z}</m>,
         
         
-        then the truth set is <m>\{-1,0,1\}</m>. If the universe was to be <m>\mathcal{U}=\mathbb{R}</m>
-         then the truth set would be the open interval <m>(-\sqrt{3},\sqrt{3})</m>. 
+        el conjunto de verdad es <m>\{-1,0,1\}</m>. Si el universo fuera <m>\mathcal{U}=\mathbb{R}</m>,
+         entonces el conjunto de verdad sería el intervalo abierto <m>(-\sqrt{3},\sqrt{3})</m>. 
     
     </p>
 
 </example>
 
 <definition xml:id="def-equiv-predicate">
-    <title>Equivalent Predicates</title>
-    <idx><h>predicate</h><h>equivalent</h></idx>
-    <idx><h>equivalent</h><h>predicate</h></idx>
+    <title>Predicados equivalentes</title>
+    <idx><h>predicado</h><h>equivalente</h></idx>
+    <idx><h>equivalente</h><h>predicado</h></idx>
     
     <statement>
         <p>
-            For a fixed universe of discourse, we say that two predicates, <m>P(x)</m> and <m>Q(x)</m>, are 
-            <term>equivalent</term> iff they have the same truth set.
+            Para un universo de discurso fijo, decimos que dos predicados, <m>P(x)</m> y <m>Q(x)</m>, son 
+            <term>equivalentes</term> syss tienen el mismo conjunto de verdad.
         </p>
         <p>
-            We will denote this as <m>P(x)\equiv Q(x)</m>
+            Lo denotaremos <m>P(x)\equiv Q(x)</m>.
         </p>
     </statement>
 </definition>
 <p>
-    Now let's see an example of this in play with some, perhaps, unexpected results.
+    Ahora veamos esto en acción en un ejemplo con resultados que quizás no esperabas.
 </p>
 <example>
-<idx><h>predicate</h><h>equivalent</h></idx>
-    <idx><h>equivalent</h><h>predicate</h></idx>
+<idx><h>predicado</h><h>equivalente</h></idx>
+    <idx><h>equivalente</h><h>predicado</h></idx>
     <p>
-        The predicates <m>P(x): x^2+2x=-1</m> and <m>Q(x):x\lt 1</m> are equivalent in the universe 
-        <m>\mathcal{U}=\mathbb{W}</m>. They are not equivalent in the universe <m>\mathcal{U}=\mathbb{Z}</m>.
+        Los predicados <m>P(x): x^2+2x=-1</m> y <m>Q(x):x\lt 1</m> son equivalentes en el universo 
+        <m>\mathcal{U}=\mathbb{W}</m>. No son equivalentes en el universo <m>\mathcal{U}=\mathbb{Z}</m>.
     </p>
     <p>
-        To see this is true notice that with the universe <m>\mathcal{U}=\mathbb{W}</m> both <m>P(x)</m> and <m>Q(x)</m> have no elements which make it true, that is both of their truth sets are empty. 
+        Para ver que esto es cierto, observa que, con el universo <m>\mathcal{U}=\mathbb{W}</m>, ningún elemento hace verdadero a <m>P(x)</m> ni a <m>Q(x)</m>; es decir, los dos conjuntos de verdad son vacíos. 
     </p>
     <p>
-        On the other hand for the universe <m>\mathcal{U}=\mathbb{Z}</m>, <m>P(x)</m> has the truth set of <m>\{-1\}</m> yet <m>Q(x)</m> has the truth set of <m>\{..., -3,-2,-1,0\}</m> and these two sets are clearly not the same.
+        En cambio, para el universo <m>\mathcal{U}=\mathbb{Z}</m>, el conjunto de verdad de <m>P(x)</m> es <m>\{-1\}</m>, mientras que el conjunto de verdad de <m>Q(x)</m> es <m>\{..., -3,-2,-1,0\}</m>, y está claro que estos dos conjuntos no son iguales.
     </p>
 </example>
 <p>
-    This next example should work the way you expected.
+    El próximo ejemplo debería funcionar tal como lo esperabas.
 </p>
 <example>
     <p>
-        The open statements <m>R(x):x^2=9</m> and <m>S(x):x=3</m> are equivalent in the universe <m>\mathcal{U}=\mathbb{N}</m>
-        but they again are not equivalent in the universe <m>\mathcal{U}=\mathbb{Z}</m>
+        Los enunciados abiertos <m>R(x):x^2=9</m> y <m>S(x):x=3</m> son equivalentes en el universo <m>\mathcal{U}=\mathbb{N}</m>,
+        pero, de nuevo, no son equivalentes en el universo <m>\mathcal{U}=\mathbb{Z}</m>.
     </p>
     <p>
-        For <m>\mathcal{U}=\mathbb{N}</m> the truth set for both <m>R(x)</m> and <m>S(x)</m> is <m>\{3\}</m> 
+        Para <m>\mathcal{U}=\mathbb{N}</m>, el conjunto de verdad tanto de <m>R(x)</m> como de <m>S(x)</m> es <m>\{3\}</m>. 
     </p>
     <p>
-        Yet, for <m>\mathcal{U}=\Z</m> the truth set for <m>R(x)</m> is <m>\{-3,3\}</m> but the truth set for <m>S(x)</m> is still <m>\{3\}</m>. 
+        En cambio, para <m>\mathcal{U}=\Z</m>, el conjunto de verdad de <m>R(x)</m> es <m>\{-3,3\}</m>, pero el conjunto de verdad de <m>S(x)</m> sigue siendo <m>\{3\}</m>. 
     </p>
 </example>
 

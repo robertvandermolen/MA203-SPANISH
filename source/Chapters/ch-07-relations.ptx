@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <chapter xml:id="ch-07" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Relations</title>
+  <title>Relaciones</title>
 
   <introduction>
     <p>
-      This is chapter involves itself with one of most important concepts of all of mathematics. It is the concept of relationship. This concept has already been explored (admittedly very little as I tried my best to avoid it) in this course but has been a major component of your traditional mathematics education. 
+      Este capítulo trata de uno de los conceptos más importantes de todas las matemáticas: el concepto de relación. Este concepto ya se ha explorado en este curso (muy poco, lo admito, pues hice todo lo posible por evitarlo), pero ha sido un componente fundamental de tu educación matemática tradicional. 
     </p>
     <p>
-      In this course it has been seen with the little we have done with inequalities and even addition, believe it or not, but what you will hopefully immediately notice is the relations you have the most experience with are functions. Using your the years of intuition when working with the more general concept of relation will serve you very well in this chapter.
+      En este curso se ha visto en lo poco que hemos hecho con las desigualdades y hasta con la suma, aunque no lo creas; pero lo que espero que notes de inmediato es que las relaciones con las que tienes más experiencia son las funciones. Usar tus años de intuición al trabajar con el concepto más general de relación te será de gran ayuda en este capítulo.
     </p>
   </introduction>
 
-  <!-- include sections -->
+  <!-- incluir las secciones -->
   <xi:include href="../Sections/sec-7.1-intro-to-relations.ptx" />
   <xi:include href="../Sections/sec-7.2-first-properties-relations.ptx" />
   <xi:include href="../Sections/sec-7.3-equiv-relations.ptx" />

@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-1-3" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Logical Equivalences</title>
+<title>Equivalencias lógicas</title>
 <introduction>
     <p>
-        In this course, students will often treat this beginning material of propositions and truth tables
-         as not connected to the proofs, and just a way to get some good grades on early homework. I cannot blame
-         the student for this - when thrown into an unknown world it is hard to hold on to everything.  
+        En este curso, los estudiantes suelen tratar este material inicial sobre proposiciones y tablas de verdad
+         como si no tuviera relación con las demostraciones y fuera solo una manera de sacar buenas notas en las primeras tareas. No puedo
+         culparlos: cuando te lanzan a un mundo desconocido, es difícil aferrarse a todo.  
     </p>
     <p>
-        Yet, we will now dive into equivalences. In the world of proving it may often be difficult to prove a statement 
-        how it appears in the homework, or how you first discovered it, but if you were to simply re-word it, it
-        becomes simpler to prove. These reworkings are the equivalences.
+        Aun así, ahora nos sumergiremos en las equivalencias. En el mundo de las demostraciones, muchas veces resulta difícil demostrar un enunciado 
+        tal como aparece en la tarea, o tal como lo descubriste, pero basta con expresarlo de otra manera para que
+        demostrarlo sea más sencillo. Esas reformulaciones son las equivalencias.
     </p>
 </introduction>
 
-<!-- Subsections -->
+<!-- Subsecciones -->
 <xi:include href="./subsections/subsec-1.4.1-what-equiv.ptx" />
 <xi:include href="./subsections/subsec-1.4.2-important-equiv.ptx" />
 <xi:include href="./subsections/subsec-1.4.3-logic-algebra.ptx" />

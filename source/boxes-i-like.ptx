@@ -1,11 +1,11 @@
 
 
-<!--This makes a Pomeroy Blue box (both border and background) title element is
-the title shown kinda like definiton or example.. replace blah.. with what you want in the box!-->
+<!--Esto crea una caja de color azul Pomeroy (tanto el borde como el fondo); el elemento title es
+el título que se muestra, más o menos como en una definición o un ejemplo... ¡reemplaza bla... con lo que quieras en la caja!-->
 
   <assemblage>
-    <title>poop</title>
+    <title>caca</title>
     <p>
-      blah...
+      bla...
     </p>
   </assemblage>

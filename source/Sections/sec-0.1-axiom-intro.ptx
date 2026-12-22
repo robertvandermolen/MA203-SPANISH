@@ -1,122 +1,122 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-1-1-axioms" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>In the Beginning We Had Shapes</title>
+<title>En el principio eran las figuras</title>
 <introduction>
 <p>
-    As was true in ancient Athens, seems to ring true still in our sacred halls of academia, even more true after Bourbaki 
-    came in with their wrecking ball, and that is: 
+    Lo que era cierto en la antigua Atenas parece seguir siéndolo en los sagrados recintos de la academia, y más aún después de que
+    Bourbaki llegara con su bola de demolición:
 </p>
 <p>
     ΑΓΕΩΜΕΤΡΗΤΟΣ ΜΗΔΕΙΣ ΕΙΣΙΤΩ
 </p>
 
 <p>
-    Of course if that was "all Greek to you," do not fret fair Caesar, that was simply the author paying tribute to those 
-    that came before... 
+    Claro que, si todo eso te sonó “a griego”, no te aflijas, noble César: era simplemente mi manera de rendirles homenaje a quienes
+    vinieron antes...
 </p>
 <p>
-    The history of math books are littered with reference to tax collectors and assessors, but besides the lousy 
-    adjectives that we call numbers we have had <alert>Geometry!</alert>
+    Los libros de historia de las matemáticas están repletos de referencias a recaudadores de impuestos y tasadores, pero, además de esos
+    pésimos adjetivos que llamamos números, siempre hemos tenido <alert>¡la geometría!</alert>
 </p>
 
 </introduction>
 
 <section xml:id="subsec-0-1-1-undefined-terms" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Undefined Terms</title>
+    <title>Términos no definidos</title>
     
     
 
 
 <p>
-    It is our intention to be able to agree, beyond a shadow of doubt, on the truth of a litany of statements. These agreements are called proofs.
-     As one first ventures on this journey they often take many things for granted, perhaps the most important is that we have 
-     a mutual agreement/understanding of the words and symbols being used in the discourse. This is easier said than done, as 
-     when one is defining a word they must of course use <em>more words</em>, then those words would of course need 
-    even more <em>words</em> to define them... and so on.... and so forth.  
+    Nuestra intención es poder ponernos de acuerdo, sin la menor sombra de duda, sobre la verdad de toda una letanía de enunciados. Esos acuerdos se llaman demostraciones.
+     Cuando uno se aventura por primera vez en este viaje, suele dar muchas cosas por sentadas; quizás la más importante es que
+     compartimos un mismo entendimiento de las palabras y los símbolos que se usan en el discurso. Pero del dicho al hecho hay mucho trecho:
+     para definir una palabra hay que usar, claro está, <em>más palabras</em>, y esas palabras, a su vez, necesitarían
+    todavía más <em>palabras</em> para definirlas... y así... y así sucesivamente.
 </p>
 <p>
-    When would this pattern end? To ever have a discussion that went forward we would
-    eventually need to stop. The <em>stopping</em> words, are commonly referred to
-    as <alert>undefined terms</alert>. 
+    ¿Cuándo terminaría este patrón? Para que una discusión pudiera avanzar,
+    en algún momento tendríamos que parar. A las palabras en las que <em>paramos</em> se les conoce comúnmente
+    como <alert>términos no definidos</alert>. 
     
-    For example, the almost universally agreed upon undefined terms for geometry are: <term>point</term>, <term>line</term>,
-    and <term>incident</term>. 
+    Por ejemplo, los términos no definidos de la geometría, en los que casi todo el mundo está de acuerdo, son: <term>punto</term>, <term>recta</term>
+    e <term>incidente</term>. 
 </p>
 
 <historical>
     <p>
-Surprisingly, as Aristotle had already explained the necessity of undefined terms, Euclid did attempt to define the words such as point and line. 
-Luckily, this did not effect his discourse, as the definitions were vague and used at best to visualize a geometry, rather than fix them with an 
-immutable meaning.
+Sorprendentemente, aunque Aristóteles ya había explicado la necesidad de los términos no definidos, Euclides sí intentó definir palabras como punto y recta. 
+Por suerte, esto no afectó su discurso, pues las definiciones eran vagas y servían, a lo sumo, para visualizar una geometría, y no para fijarles a esas palabras un 
+significado inmutable.
     </p>
 </historical>
 
 </section>
 
 <section xml:id="subsec-1-1-2-axioms" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Axioms</title>
+    <title>Axiomas</title>
 <p>
-After we have all agreed on the undefined terms, we would then need to set some <em>ground rules</em>. These rules
-that our new undefined terms must follow are known as <term>axioms</term>. Using our geometry example from above, one
-common axiom of euclidean geometry is:
+Una vez que todos estemos de acuerdo en los términos no definidos, tendremos que establecer algunas <em>reglas básicas</em>. Estas reglas,
+que nuestros nuevos términos no definidos deben cumplir, se conocen como <term>axiomas</term>. Siguiendo con nuestro ejemplo de la geometría, un
+axioma común de la geometría euclidiana es:
 </p>
 <p>
     <ol>
         <li>
             <p>
-                For any two points there exists a line incident to both.
+                Para cualesquiera dos puntos existe una recta incidente con ambos.
             </p>
         </li>
     </ol>
 </p>
 <p>
-    The etymology of the word axiom comes from a Greek word meaning "to require." I find this apropos as axioms are
-    required - otherwise we would have no footing to begin a discourse. 
+    La etimología de la palabra axioma se remonta a una palabra griega que significa “exigir”. Me parece muy apropiado, pues los axiomas son
+    una exigencia: sin ellos no tendríamos base alguna para comenzar un discurso. 
 </p>
 </section>
 
 <section xml:id="subsec-0-1-3-defns" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Definitions</title>
+    <title>Definiciones</title>
     <p>
-        Now once we have our undefined terms and axioms, we begin building perhaps the most important part of 
-        all proofs: the <term>definitions</term>. One of the <alert>major take-aways</alert> from this
-        course is that I would like the student to understand the importance of a definition. You can only prove something
-        is true when you know that thing, when you know that thing's definition. 
+        Una vez que tenemos nuestros términos no definidos y nuestros axiomas, comenzamos a construir la que quizás sea la parte más importante de 
+        toda demostración: las <term>definiciones</term>. Una de las <alert>lecciones principales</alert> que quiero que te lleves de este
+        curso es la importancia de una definición. Solo puedes demostrar que algo
+        es verdadero cuando conoces ese algo, es decir, cuando conoces su definición. 
     </p>
 </section>
 
 <section xml:id="subsec-0-1-4-proofs" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Proofs</title>
+    <title>Demostraciones</title>
     <p>
-        There are two interpretations of what has been presented before you. One, hopefully how it has been presented
-        here, is that there is no other way one could argue/debate without this structure. Otherwise, a party could
-        simply keep going backwards and backwards with no assumptions/axioms to back stop the debate. 
+        Hay dos interpretaciones de lo que acabas de leer. Una, que espero que sea la que se ha
+        transmitido aquí, es que no hay manera de argumentar ni de debatir sin esta estructura. De lo contrario, una de las partes podría
+        simplemente seguir retrocediendo y retrocediendo, sin suposiciones ni axiomas que le pusieran un tope al debate. 
     </p>
     <p>
-        The other point of view, perhaps most popular in textbooks, is to call this approach <term>deductive reasoning</term>,
-        and draw contrast to that of <term>inductive reasoning</term>, somehow pitting the two against each other. 
-        The epitome of physicists versus mathematicians - even applied mathematicians vs theoretical mathematicians. 
+        El otro punto de vista, quizás el más popular en los libros de texto, es llamar a este enfoque <term>razonamiento deductivo</term>
+        y contrastarlo con el <term>razonamiento inductivo</term>, como si hubiera que enfrentar al uno con el otro. 
+        Es el epítome de físicos contra matemáticos, e incluso de matemáticos aplicados contra matemáticos teóricos. 
     </p>
     <p>
-        The differences attempting to be drawn between the world we have just set forward and that of collecting data 
-        and observing specific 
-        instances or phenomena, striving to form a theory, <alert>a model</alert>, that reveals patterns or 
-        relationships among quantities and structures in nature. This process labeled as inductive reasoning, drawing 
-        general conclusions from particular cases/patterns. Which is supposed to be in stark opposition to deductive reasoning, 
-        where we draw conclusions based on statements accepted as true, our axioms and undefined terms. After which proofs are built, to
-        ensure that conclusions are drawn logically to arrive at truth. Yet, it is impossible to separate these. It is the phenomena
-        of our surrounding universe that Euclid yearned to define and describe in his geometries. 
+        La diferencia que se intenta marcar es entre el mundo que acabamos de plantear y el de recopilar datos 
+        y observar casos o fenómenos
+        específicos con el afán de formar una teoría, <alert>un modelo</alert>, que revele patrones o 
+        relaciones entre las cantidades y las estructuras de la naturaleza. A este proceso se le llama razonamiento inductivo: sacar 
+        conclusiones generales a partir de casos o patrones particulares. Se supone que está en marcada oposición al razonamiento deductivo, 
+        en el que sacamos conclusiones a partir de enunciados aceptados como verdaderos: nuestros axiomas y términos no definidos. Sobre esa base se construyen las demostraciones, para
+        garantizar que las conclusiones se obtengan de manera lógica y así llegar a la verdad. Sin embargo, es imposible separar los dos razonamientos. Son los fenómenos
+        del universo que nos rodea los que Euclides anhelaba definir y describir en sus geometrías. 
     </p>
     <p>
-        Yet, do not take these abstractions as something to be taken for granted. To quote Russell, 
-        "It is only at a high stage of civilization that we could take this series as a starting point." Or perhaps to quote another, 
-        "undoubtedly it took a million years to get the taste of an oyster just right."
+        Eso sí, no des por sentadas estas abstracciones. Para citar a Russell: 
+        “Solo en una etapa avanzada de la civilización pudimos tomar esta serie como punto de partida”. O quizás para citar a otro: 
+        “Sin duda hizo falta un millón de años para que el sabor de la ostra quedara en su punto”.
     </p>
     <p>
-        In this class we will not explore the amazing world of tracing back every single conclusion to an undefined term 
-        or axiom, but instead we will start with A LOT of assumptions, assumptions students at this stage are used to making, namely 
-        "college algebra." Then later we will use fewer and fewer assumptions, only dipping our toe in the <em>endless</em> pond of abstraction.
+        En esta clase no exploraremos el asombroso mundo de rastrear cada conclusión hasta un término no definido 
+        o un axioma; en cambio, comenzaremos con MUCHAS suposiciones, suposiciones que a estas alturas los estudiantes ya están acostumbrados a hacer: las del 
+        “álgebra universitaria”. Más adelante usaremos cada vez menos suposiciones, y apenas meteremos la punta del pie en el estanque <em>infinito</em> de la abstracción.
     </p>
 </section>
 

@@ -1,154 +1,156 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-4-6-existential-proofs" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Existential Proofs</title>
+<title>Demostraciones existenciales</title>
 <p>
-    In this section we will we discuss some proofs surrounding the existential quantifier. We begin by explaining the basics of proving statements that involve an existential. 
+    En esta sección hablaremos de algunas demostraciones relacionadas con el cuantificador existencial. Comenzamos explicando lo básico de cómo demostrar enunciados que incluyen un existencial. 
 </p>
 <assemblage>
-    <title>Proving <m>\exists x\in\mathcal{U}</m> <m>P(x)</m></title>
+    <title>Cómo demostrar <m>\exists x\in\mathcal{U}</m> <m>P(x)</m></title>
     <p>
-      Produce an actual candidate <m>c\in\mathcal{U}</m>
+      Presentamos un candidato concreto <m>c\in\mathcal{U}</m>
     </p>
     <p>
-        show <m>P(c)</m> is true
+        Mostramos que <m>P(c)</m> es verdadera
     </p>
     <p>
-        Therefore <m>\exists x\in\mathcal{U}</m> <m>P(x)</m>
+        Por lo tanto, <m>\exists x\in\mathcal{U}</m> <m>P(x)</m>
     </p>
   </assemblage>
 <p>
-    It's the old saying of just "show me." Proving existentials in this manner will come up in your future algebra and analysis courses repeatedly as some of their most important concepts are defined with an exists. The following example is perhaps not the most enlightening but it does serve the purpose of a first example.
+    Es el viejo dicho de “ver para creer”. Demostrar existenciales de esta manera es algo que surgirá una y otra vez en tus futuros cursos de álgebra y análisis, ya que algunos de sus conceptos más importantes se definen con un “existe”. Quizás el siguiente ejemplo no sea el más esclarecedor, pero cumple con su propósito de primer ejemplo.
 </p>
 <example>
     <p>
-        <alert>Prove:</alert> There exists a rational number <m>x</m> such that <m>x+\frac{3}{4}=2</m>
+        <alert>Demuestra:</alert> Existe un número racional <m>x</m> tal que <m>x+\frac{3}{4}=2</m>.
     </p>
     <proof>
         <p>
-            I now present for your consideration the rational number: 
+            Someto ahora a tu consideración el número racional 
             <me>
                 \frac{5}{4}
-            </me>
-            One can see that this is indeed a rational number as both 5 and 4 are integers and <m>\text{GCD}(5,4)=1</m>. Thus, it satisfies the definition of a rational number (<xref ref="defn-rational"/>). To see that this rational number indeed does the job for our statement notice that:
+            </me>.
+            Se puede ver que este es, en efecto, un número racional, pues tanto 5 como 4 son enteros y <m>\text{MCD}(5,4)=1</m>. Así, satisface la definición de número racional (<xref ref="defn-rational"/>). Para ver que este número racional efectivamente cumple con lo que pide nuestro enunciado, observa que:
             <md>
                 <mrow>\frac{5}{4}+\frac{3}{4} \amp = \frac{5+3}{4}</mrow>
                 <mrow> \amp =\frac{8}{4}</mrow>
                 <mrow> \amp = 2</mrow>
             </md>
-            therefore there truly does exist a rational number <m>x</m> so that <m>x+\frac{3}{4}=2</m>
+            Por lo tanto, en verdad existe un número racional <m>x</m> tal que <m>x+\frac{3}{4}=2</m>.
         </p>
     </proof>
 </example>
+<!-- esto tiene un razonamiento circular y necesita un resultado que aparece más adelante en el libro :(
 <p>
-    For our next example we will dig a little deeper into the existential proof in more of a mock experience of your future courses. But first, we will need to take advantage of the following lemma, which we present with proof here, even though the proof does not involve an existential.
+    Para nuestro próximo ejemplo profundizaremos un poco más en la demostración existencial, en una especie de simulacro de tus futuros cursos. Pero primero tendremos que aprovechar el siguiente lema, que presentamos aquí con su demostración, aunque la demostración no incluya un existencial.
 </p>
 <lemma xml:id="lem-divides-less-than">
     <statement>
         <p>
-            For all positive integers <m>a</m> and <m>b</m> if <m>a|b</m> then <m>a\leq b</m>
+            Para todos los enteros positivos <m>a</m> y <m>b</m>, si <m>a|b</m>, entonces <m>a\leq b</m>.
         </p>
     </statement>
 </lemma>
 <proof>
     <p>
-        Let <m>a</m> and <m>b</m> be positive integers. For the sake of contradiction assume that <m>a|b</m> and <m>b\lt a</m>. By the definition of divides (<xref ref="defn-divides"/>) we can find an integer <m>k</m> so that <m>b=ak</m>. Now since <m>b\lt a</m> then <m>b=0\cdot a+b</m> where 0 is the quotient and <m>b</m> is the remainder. This satisfies the division algorithm (<xref ref="sec-4-1-1-what-we-assume"/>), yet since both <m>a</m> and <m>b</m> are positive the <m>k</m> also satisfies the condition of quotient. This is a contradiction as the quotient from the division algorithm is unique. <m>\square</m>
+        Sean <m>a</m> y <m>b</m> enteros positivos. Para llegar a una contradicción, supongamos que <m>a|b</m> y que <m>b\lt a</m>. Por la definición de divisibilidad (<xref ref="defn-divides"/>), podemos encontrar un entero <m>k</m> tal que <m>b=ak</m>. Ahora bien, como <m>b\lt a</m>, tenemos que <m>b=0\cdot a+b</m>, donde 0 es el cociente y <m>b</m> es el residuo. Esto satisface el algoritmo de la división (<xref ref="sec-4-1-1-what-we-assume"/>); sin embargo, como tanto <m>a</m> como <m>b</m> son positivos, <m>k</m> también satisface la condición de cociente. Esto es una contradicción, pues el cociente del algoritmo de la división es único. <m>\square</m>
     </p>
 </proof>
 <example>
     <p>
-        <alert>Prove:</alert> For any integers <m>x</m> and <m>y</m>, there exists a smallest positive integer that is in the 1-d integer cone formed by <m>x</m> and <m>y</m>.
+        <alert>Demuestra:</alert> Para cualesquiera enteros <m>x</m> e <m>y</m>, existe un menor entero positivo que está en el cono entero unidimensional formado por <m>x</m> e <m>y</m>.
     </p>
     <proof>
         <p>
-            Let <m>x</m> and <m>y</m> be integers. Next we need to provide an integer which is smallest among all integers in the 1-d integer cone formed by <m>x</m> and <m>y</m>. We present for your scrutiny the integer
+            Sean <m>x</m> e <m>y</m> enteros. Ahora necesitamos presentar un entero que sea el menor de todos los enteros del cono entero unidimensional formado por <m>x</m> e <m>y</m>. Sometemos a tu escrutinio el entero
             <me>
-                d=\text{GCD}(x,y)
+                d=\text{MCD}(x,y)
             </me>
-            Now, we are left with the task to show that <m>d</m> is the smallest positive integer in the 1-d integer cone formed by <m>x</m> and <m>y</m>. To say this another way, we need to prove that the greatest common divisor of <m>x</m> and <m>y</m> is the smallest positive integer in the 1-d integer cone formed by <m>x</m> and <m>y</m>. 
+            Ahora nos queda la tarea de mostrar que <m>d</m> es el menor entero positivo del cono entero unidimensional formado por <m>x</m> e <m>y</m>. Dicho de otra manera, necesitamos demostrar que el máximo común divisor de <m>x</m> e <m>y</m> es el menor entero positivo del cono entero unidimensional formado por <m>x</m> e <m>y</m>. 
         </p>
         <p>
-            To prove this, let <m>d</m> be the smallest positive integer in the 1-d integer cone formed by <m>x</m> and <m>y</m> (it will be our goal to show it is our <m>d</m> from above). By the definition of the 1-d integer cone (<xref ref="def-integer-cone"/>) we can find integers <m>s</m> and <m>t</m> such that 
+            Para demostrarlo, sea <m>d</m> el menor entero positivo del cono entero unidimensional formado por <m>x</m> e <m>y</m> (nuestra meta será mostrar que es nuestro <m>d</m> de arriba). Por la definición de cono entero unidimensional (<xref ref="def-integer-cone"/>), podemos encontrar enteros <m>s</m> y <m>t</m> tales que 
             <me>
                 d=sx+ty
             </me>
-             To show that this smallest positive integer is the greatest common divisor, by the definition of greatest common divisor (<xref ref="defn-gcd"/>) it must be a divisor of both <m>x</m> and <m>y</m>.
+             Para mostrar que este menor entero positivo es el máximo común divisor, por la definición de máximo común divisor (<xref ref="defn-gcd"/>), debe ser un divisor tanto de <m>x</m> como de <m>y</m>.
         </p>
         <p>
-            By the division algorithm (<xref ref="sec-4-1-1-what-we-assume"/>) we can find positive integers <m>q</m> and <m>r</m> such that <m>0\leq r\lt d</m> and such that <m>x=qd+r</m>. Yet by substituting in the form of <m>d</m> above we see <m>x=q(sx+ty)+r</m> and hence
+            Por el algoritmo de la división (<xref ref="sec-4-1-1-what-we-assume"/>), podemos encontrar enteros positivos <m>q</m> y <m>r</m> tales que <m>0\leq r\lt d</m> y tales que <m>x=qd+r</m>. Pero, al sustituir la forma de <m>d</m> de arriba, vemos que <m>x=q(sx+ty)+r</m> y, por lo tanto,
             <me>
                 r=x-q(sx+ty)=(1-qs)x+(qt)y
             </me>
-            and since <m>(1-qs)</m> and <m>qt</m> are both integers by the definition of 1-d integer cone, then <m>r</m> is in the 1-d integer cone formed by <m>x</m> and <m>y</m> yet we assumed <m>d</m> was the smallest positive one, so because we assumed <m>0\leq r\lt d</m> then <m>r=0</m> hence <m>a=qd</m> and since <m>q</m> is an integer by the definition of divides <m>d|x</m>. 
+            y, como <m>(1-qs)</m> y <m>qt</m> son ambos enteros, por la definición de cono entero unidimensional, <m>r</m> está en el cono entero unidimensional formado por <m>x</m> e <m>y</m>; pero supusimos que <m>d</m> era el menor positivo, así que, como supusimos que <m>0\leq r\lt d</m>, tenemos que <m>r=0</m>; por lo tanto, <m>a=qd</m> y, como <m>q</m> es un entero, por la definición de divisibilidad, <m>d|x</m>. 
         </p>
         <p>
-            similarly by the division algorithm (<xref ref="sec-4-1-1-what-we-assume"/>) we can find positive integers <m>z</m> and <m>w</m> such that <m>0\leq w\lt d</m> such that <m>y=zd+w</m> yet by substituting in the form of <m>d</m> above we see <m>y=z(sx+ty)+w</m> and hence
+            De manera similar, por el algoritmo de la división (<xref ref="sec-4-1-1-what-we-assume"/>), podemos encontrar enteros positivos <m>z</m> y <m>w</m>, con <m>0\leq w\lt d</m>, tales que <m>y=zd+w</m>; pero, al sustituir la forma de <m>d</m> de arriba, vemos que <m>y=z(sx+ty)+w</m> y, por lo tanto,
             <me>
                 w=y-z(sx+ty)=(zs)x+(1-zt)y
             </me>
-            and since <m>(1-zt)</m> and <m>zs</m> are both integers by the definition of 1-d integer cone, then <m>w</m> is in the 1-d integer cone formed by <m>x</m> and <m>y</m> yet we assumed <m>d</m> was the smallest positive one, so because we assumed <m>0\leq w\lt d</m> then <m>w=0</m> hence <m>y=zd</m> and since <m>z</m> is an integer by the definition of divides <m>d|y</m>. 
+            y, como <m>(1-zt)</m> y <m>zs</m> son ambos enteros, por la definición de cono entero unidimensional, <m>w</m> está en el cono entero unidimensional formado por <m>x</m> e <m>y</m>; pero supusimos que <m>d</m> era el menor positivo, así que, como supusimos que <m>0\leq w\lt d</m>, tenemos que <m>w=0</m>; por lo tanto, <m>y=zd</m> y, como <m>z</m> es un entero, por la definición de divisibilidad, <m>d|y</m>. 
         </p>
         <p>
-            Therefore by the definition of common divisor (<xref ref="defn-divisor"/>) <m>d</m> is a common divisor of <m>x</m> and <m>y</m>.
+            Por lo tanto, por la definición de divisor común (<xref ref="defn-divisor"/>), <m>d</m> es un divisor común de <m>x</m> e <m>y</m>.
         </p>
         <p>
-            By the definition of greatest common divisor (<xref ref="defn-gcd"/>) we still need to show that any other divisor is smaller than <m>d</m>. To do this let <m>c</m> be a common divisor of <m>x</m> and <m>y</m>. By definition of common divisor both <m>c|x</m> and <m>c|y</m> hence by definition of divides (<xref ref="defn-divides"/>) we can find integers <m>a</m> and <m>b</m> so that <m>x=ac</m> and <m>y=bc</m> thus substituting in our above relations we have
+            Por la definición de máximo común divisor (<xref ref="defn-gcd"/>), todavía necesitamos mostrar que cualquier otro divisor es menor que <m>d</m>. Para hacerlo, sea <m>c</m> un divisor común de <m>x</m> e <m>y</m>. Por la definición de divisor común, tanto <m>c|x</m> como <m>c|y</m>; por lo tanto, por la definición de divisibilidad (<xref ref="defn-divides"/>), podemos encontrar enteros <m>a</m> y <m>b</m> tales que <m>x=ac</m> y <m>y=bc</m>; así, al sustituir en nuestras relaciones anteriores, tenemos
             <me>
                 d=sac+tbc=(sa+tb)c
             </me>
-            and since <m>sa+tb</m> is an integer by the definition of divides <m>c|d</m>. Finally by <xref ref="lem-divides-less-than"/> we have <m>c\lt d</m> as desired. 
+            y, como <m>sa+tb</m> es un entero, por la definición de divisibilidad, <m>c|d</m>. Por último, por el <xref ref="lem-divides-less-than"/>, tenemos <m>c\lt d</m>, como queríamos. 
         </p>
         <p>
-            Since we have verified both parts in the definition of greatest common divisor we have that
+            Como hemos verificado ambas partes de la definición de máximo común divisor, tenemos que
             <me>
-                d=\text{GCD}(x,y)
+                d=\text{MCD}(x,y)
             </me>
             <m>\square</m>
         </p>
     </proof>
 </example>
+-->
 <p>
-    Next, we will discuss unique existence. This quantifier adds a step to our proving method as we are not simply saying there is an element out there we are saying there is only one of those elements. Uniqueness is a common theme in algebra and analysis as well.
+    A continuación, hablaremos de la existencia única. Este cuantificador le añade un paso a nuestro método de demostración, pues no estamos diciendo simplemente que hay un elemento por ahí; estamos diciendo que hay uno solo de esos elementos. La unicidad también es un tema común en álgebra y análisis.
 </p>
 <assemblage>
-    <title>Proof of <m>\exists!x\in\mathcal{U}</m> <m>P(x)</m></title>
+    <title>Demostración de <m>\exists!x\in\mathcal{U}</m> <m>P(x)</m></title>
     <p>
-      Prove <m>\exists x\in\mathcal{U}</m> <m>P(x)</m> 
+      Demostramos <m>\exists x\in\mathcal{U}</m> <m>P(x)</m> 
     </p>
     <p>
-        Assume you have <m>a\in\mathcal{U}</m> and <m>b\in\mathcal{U}</m> so that <m>P(a)</m> is true and <m>P(b)</m> is true.
+        Suponemos que tenemos <m>a\in\mathcal{U}</m> y <m>b\in\mathcal{U}</m> tales que <m>P(a)</m> es verdadera y <m>P(b)</m> es verdadera
     </p>
     <p>
-        Prove <m>a=b</m>
+        Demostramos que <m>a=b</m>
     </p>
   </assemblage>
   <p>
-    For our first example we will explore a common theme from your future algebra courses.
+    En nuestro primer ejemplo exploraremos un tema común de tus futuros cursos de álgebra.
   </p>
   <example>
     <p>
-        <alert>Prove:</alert> There exists a unique integer, <m>a</m>, so that for all integers <m>b</m> 
+        <alert>Demuestra:</alert> Existe un único entero, <m>a</m>, tal que, para todo entero <m>b</m>, 
         <me>
             a+b=b
-        </me>
+        </me>.
     </p>
     <proof>
         <p>
-            The integer that we submit for your deliberation is:
+            El entero que sometemos a tu deliberación es:
             <me>
                 0
             </me>
-            To see that zero works, to satisfy the existence, notice that when we choose an arbitrary integer <m>x</m> that: <m>0+x=x</m>.
+            Para ver que el cero funciona, y así satisfacer la existencia, observa que, cuando escogemos un entero arbitrario <m>x</m>, tenemos <m>0+x=x</m>.
         </p>
         <p>
-            Now to prove the uniqueness, assume that we have two integers <m>c</m> and <m>d</m> so that for any integer <m>b</m> both <m>c+b=b</m> and <m>d+b=b</m>. So in particular 
+            Ahora, para demostrar la unicidad, supongamos que tenemos dos enteros <m>c</m> y <m>d</m> tales que, para cualquier entero <m>b</m>, tanto <m>c+b=b</m> como <m>d+b=b</m>. Entonces, en particular, 
             <me>
                 c=d+c=c+d=d
-            </me>
-            that is <m>c=d</m>.
+            </me>,
+            es decir, <m>c=d</m>.
         </p>
         <p>
-            Therefore, we have shown that there exists an integer with the desired property and that this integer is unique. <m>\square</m>
+            Por lo tanto, hemos mostrado que existe un entero con la propiedad deseada y que este entero es único. <m>\square</m>
         </p>
     </proof>
   </example>

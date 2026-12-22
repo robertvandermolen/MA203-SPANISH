@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="subsec-4-5-proof-by-cases" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Proof by Exhaustion</title>
+<title>Demostración por agotamiento</title>
 <introduction>
     <p>
-    Our next proof method is not really a standalone method; other methods will need to accompany it. We will introduce it
-    using the direct proof as the accompaniment. Proof by cases can also be viewed as a specific 
-    example of <xref ref="subsec-3-5-proofs-of-or"/>.
+    Nuestro próximo método de demostración no es, en realidad, un método independiente; otros métodos tendrán que acompañarlo. Lo presentaremos
+    con la demostración directa como acompañante. La demostración por casos también se puede ver como un ejemplo 
+    específico de la <xref ref="subsec-3-5-proofs-of-or"/>.
     </p>
 </introduction>
-    <!--the description/supporting-->
+    <!--la descripción y su justificación-->
     <xi:include href="./subsections/subsec-4.5.1-what-are-cases.ptx" />
-    <!--the examples-->
+    <!--los ejemplos-->
     <xi:include href="./subsections/subsec-4.5.2-examples.ptx" />
 
 </section>

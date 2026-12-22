@@ -1,41 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-5-7-family" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Families</title>
+<title>Familias</title>
 <p>
-    <idx><h>family of sets</h></idx>
-    <idx><h>set</h><h>family</h></idx>
-    We now consider basic constructions like union, intersection, and the cross product between many sets at once. We consider these over a <term>family of sets</term>, which is just a fancy way of saying a set whose members are sets. We will most often use the <em>script font</em> to indicate a family, for example, <m>\mathscr{A}</m>.
+    <idx><h>familia de conjuntos</h></idx>
+    <idx><h>conjunto</h><h>familia</h></idx>
+    Ahora consideramos construcciones básicas como la unión, la intersección y el producto cartesiano entre muchos conjuntos a la vez. Las consideramos sobre una <term>familia de conjuntos</term>, que no es más que una manera elegante de decir un conjunto cuyos miembros son conjuntos. La mayoría de las veces usaremos la <em>letra caligráfica</em> para indicar una familia; por ejemplo, <m>\mathscr{A}</m>.
 </p>
 <definition xml:id="def-union-over-family">
-<title>Union over a Family</title>
-<idx><h>union</h><h>over a family</h></idx>
+<title>Unión sobre una familia</title>
+<idx><h sortby="union">unión</h><h>sobre una familia</h></idx>
     <statement>
         <p>
-            Let <m>\mathscr{A}</m> be a family of sets. We define the <term>union over</term> <m>\mathscr{A}</m> as
+            Sea <m>\mathscr{A}</m> una familia de conjuntos. Definimos la <term>unión sobre</term> <m>\mathscr{A}</m> como
             <me>
-                \bigcup_{A\in\mathscr{A}} A=\{x\text{ }|\text{ }x\in A\text{ for some }A\in\mathscr{A}\}
-            </me>
+                \bigcup_{A\in\mathscr{A}} A=\{x\text{ }|\text{ }x\in A\text{ para algún }A\in\mathscr{A}\}
+            </me>.
             
         </p>
     </statement>
 </definition>
 <p>
-    As we are still learning set-builder notation, to help us be able to unpack the condition in the previous definition, note the following condition of membership:
+    Como todavía estamos aprendiendo la notación por comprensión, para ayudarnos a desmenuzar la condición de la definición anterior, observa la siguiente condición de pertenencia:
     <me>
-        x\in\bigcup_{A\in\mathscr{A}}A\text{ }\text{ if and only if }\text{ }[\exists A\in\mathscr{A}\text{ }x\in A]
+        x\in\bigcup_{A\in\mathscr{A}}A\text{ }\text{ si y solo si }\text{ }[\exists A\in\mathscr{A}\text{ }x\in A]
     </me>
 </p>
 <example>
 <p>
-    We now illustrate the union over a family with a Venn diagram below for the family of sets <m>\mathscr{R}=\{A,B,C\}</m>
+    A continuación ilustramos, con un diagrama de Venn, la unión sobre una familia, en este caso la familia de conjuntos <m>\mathscr{R}=\{A,B,C\}</m>.
 </p>
 <image source="/images/big_cup.jpeg" width="75%"/>
 </example>
 
 <example>
 <p>
-    Consider the family of sets <m>\mathscr{B}=\{R,S,T\}</m> where each set is defined as follows
+    Considera la familia de conjuntos <m>\mathscr{B}=\{R,S,T\}</m>, donde cada conjunto se define de la siguiente manera:
     <me>
         R=\{1,3,G,\square,\triangle,\Omega\}
     </me>
@@ -45,39 +45,39 @@
     <me>
         T=\{1, \Gamma, \triangle, 200, 16\}
     </me>
-    Thus the union over <m>\mathscr{B}</m> is
+    Así, la unión sobre <m>\mathscr{B}</m> es
     <me>
         \bigcup_{B\in\mathscr{B}}B=\left(R\cup S\right)\cup T=\{1,3,G,\square,\triangle,\Omega, \alpha, \Gamma, H, 7, 900, 200, 16\}
-    </me>
+    </me>.
     
 </p>
   
 </example>
 <p>
-   Our next topic examines intersections within this new concept of families of sets.
+   Nuestro próximo tema examina las intersecciones dentro de este nuevo concepto de familias de conjuntos.
 </p>
 <definition xml:id="def-intersection-over-family">
-<title>Intersection over a Family</title>
-<idx><h>intersection</h><h>over a family</h></idx>
+<title>Intersección sobre una familia</title>
+<idx><h>intersección</h><h>sobre una familia</h></idx>
     <statement>
         <p>
-            Let <m>\mathscr{A}</m> be a family of sets. We define the <term>intersection over</term> <m>\mathscr{A}</m> as
+            Sea <m>\mathscr{A}</m> una familia de conjuntos. Definimos la <term>intersección sobre</term> <m>\mathscr{A}</m> como
             <me>
-                \bigcap_{A\in\mathscr{A}}=\{x\text{ }|\text{ }x\in A\text{ for every }A\in\mathscr{A}\}
-            </me>
+                \bigcap_{A\in\mathscr{A}}A=\{x\text{ }|\text{ }x\in A\text{ para todo }A\in\mathscr{A}\}
+            </me>.
             
         </p>
     </statement>
 </definition>
 <p>
-   To help again, we unpack the condition in the previous definition, note the following condition of membership:
+   Para ayudar de nuevo, desmenuzamos la condición de la definición anterior; observa la siguiente condición de pertenencia:
     <me>
-        x\in\bigcap_{A\in\mathscr{A}}A\text{ }\text{ if and only if }\text{ }[\forall A\in\mathscr{A}\text{ }x\in A]
+        x\in\bigcap_{A\in\mathscr{A}}A\text{ }\text{ si y solo si }\text{ }[\forall A\in\mathscr{A}\text{ }x\in A]
     </me>
 </p>
 <example>
 <p>
-    We now illustrate the intersection over a family with Venn diagram below, again, for the family of sets <m>\mathscr{R}=\{A,B,C\}</m>
+    A continuación ilustramos, con un diagrama de Venn, la intersección sobre una familia, de nuevo para la familia de conjuntos <m>\mathscr{R}=\{A,B,C\}</m>.
 </p>
 <image source="/images/big_cap.jpeg" width="75%"/>
 </example>
@@ -85,7 +85,7 @@
 
 <example>
     <p>
-    Consider the family of sets <m>\mathscr{B}=\{R,S,T\}</m> where each set is defined as follows
+    Considera la familia de conjuntos <m>\mathscr{B}=\{R,S,T\}</m>, donde cada conjunto se define de la siguiente manera:
     <me>
         R=\{1,3,G,\square,\triangle,\Omega\}
     </me>
@@ -95,76 +95,76 @@
     <me>
         T=\{1,3, \Gamma,\Omega, \triangle, 200, 16\}
     </me>
-    Thus the union over <m>\mathscr{B}</m> is
+    Así, la intersección sobre <m>\mathscr{B}</m> es
     <me>
         \bigcap_{B\in\mathscr{B}}B=\left(R\cap S\right)\cap T=\{\Omega, 3, \triangle\}
-    </me>
+    </me>.
     </p>
 </example>
 <p>
-    Now, let's explore a general proof involving these constructions.
+    Ahora exploremos una demostración general con estas construcciones.
 </p>
 <example>
     <p>
-        <alert>Prove:</alert> For a non-empty family of sets <m>\mathscr{A}</m>
+        <alert>Demuestra:</alert> Para una familia no vacía de conjuntos <m>\mathscr{A}</m>,
         <me>
             \bigcap_{A\in\mathscr{A}}A\subseteq\bigcup_{A\in\mathscr{A}}A
-        </me>
+        </me>.
     </p>
     <proof>
         <p>
-            We begin as we do for any subset proof, and that is, we choose an arbitrary element <m>x\in\bigcap_{A\in\mathscr{A}}A</m>
+            Comenzamos como en cualquier demostración de subconjunto, es decir, escogemos un elemento arbitrario <m>x\in\bigcap_{A\in\mathscr{A}}A</m>.
         </p>
         <p>
-            By definition of the intersection over a family, for any member of the family, <m>x</m> must belong to it. So choose an arbitrary <m>C\in\mathscr{A}</m>, thus <m>x\in C</m>, which by definition of union, since <m>x\in C</m> we have that <m>x\in\bigcup_{A\in\mathscr{A}}A</m>.
+            Por la definición de intersección sobre una familia, <m>x</m> debe pertenecer a cualquier miembro de la familia. Así que escogemos un <m>C\in\mathscr{A}</m> arbitrario; por lo tanto, <m>x\in C</m>. Entonces, por la definición de unión, como <m>x\in C</m>, tenemos que <m>x\in\bigcup_{A\in\mathscr{A}}A</m>.
         </p>
         <p>
-            Therefore since we chose an arbitrary element <m>x\in\bigcap_{A\in\mathscr{A}}A</m> and have shown <m>x\in\bigcup_{A\in\mathscr{A}}A</m>, we can conclude <m>\bigcap_{A\in\mathscr{A}}A\subseteq\bigcup_{A\in\mathscr{A}}A</m> as desired. <m>\square</m>
+            Por lo tanto, como escogimos un elemento arbitrario <m>x\in\bigcap_{A\in\mathscr{A}}A</m> y hemos mostrado que <m>x\in\bigcup_{A\in\mathscr{A}}A</m>, podemos concluir que <m>\bigcap_{A\in\mathscr{A}}A\subseteq\bigcup_{A\in\mathscr{A}}A</m>, como queríamos. <m>\square</m>
         </p>
     </proof>
 </example>
 
 <p>
-    If this is still a bit too abstract for our dear reader, we will now introduce a concept which allows us to look at these constructions a bit more like the summation from our calculus classes.
+    Si esto todavía le resulta un poco abstracto a nuestro querido lector, ahora presentaremos un concepto que nos permite ver estas construcciones de una manera un poco más parecida a las sumatorias de nuestras clases de cálculo.
 </p>
 <definition xml:id="def-indexed-family">
-<title>Indexed Family of Sets</title>
-<idx><h>indexed family of sets</h></idx>
-<idx><h>index set</h></idx>
+<title>Familia indexada de conjuntos</title>
+<idx><h>familia indexada de conjuntos</h></idx>
+<idx><h sortby="conjunto de indices">conjunto de índices</h></idx>
 
     <statement>
         <p>
-            Let <m>\Delta</m> be a nonempty set such that for every <m>i\in\Delta</m> we correspond a set <m>A_i</m>, an <term>indexed family of sets</term> over <m>\Delta</m>, is the family of sets, 
+            Sea <m>\Delta</m> un conjunto no vacío tal que a cada <m>i\in\Delta</m> le corresponde un conjunto <m>A_i</m>. Una <term>familia indexada de conjuntos</term> sobre <m>\Delta</m> es la familia de conjuntos 
             <me>
                 \mathscr{A}=\{A_i\text{ }|\text{ }i\in\Delta\}
-            </me>
+            </me>.
             
-            We call the set <m>\Delta</m> <term> the indexing set</term>.  
+            Al conjunto <m>\Delta</m> lo llamamos el <term>conjunto de índices</term>.  
         </p>
     </statement>
 </definition>
 <p>
-    The most common case of an index set is when <m>\Delta\subseteq\N</m> in the form of 
+    El caso más común de un conjunto de índices es cuando <m>\Delta\subseteq\N</m> tiene la forma 
     <me>
         \Delta=\{0,1,2,3,...,n\}
     </me>
-     for some <m>n\in\N</m>, in this case we will often write the intersections as
+     para algún <m>n\in\N</m>; en este caso, a menudo escribiremos la intersección como
      <me>
         \bigcap_{i\in\Delta}A_i=\bigcap_{i=0}^n A_i
      </me>
-     and the union as
+     y la unión como
      <me>
         \bigcup_{i\in\Delta}A_i=\bigcup_{i=0}^n A_i
-     </me>
+     </me>.
      
 </p>
 <p>
-    With this new construction, let's visit another example.
+    Con esta nueva construcción, veamos otro ejemplo.
 </p>
 
 <example>
     <p>
-    Consider the indexing set <m>\Delta=\{0,1,2\}</m>, and the family of sets <m>\mathscr{C}=\{C_0,C_1,C_2\}</m> where each set is defined as follows:
+    Considera el conjunto de índices <m>\Delta=\{0,1,2\}</m> y la familia de conjuntos <m>\mathscr{C}=\{C_0,C_1,C_2\}</m>, donde cada conjunto se define de la siguiente manera:
     <me>
         C_0=\left\{7,15,H,\triangle,\pi,\frac{1}{3}\right\}
     </me>
@@ -174,123 +174,123 @@
     <me>
         C_2=\left\{7,15, \Gamma,\frac{1}{3}, \pi, 0, 16\right\}
     </me>
-    Thus, the union over <m>\mathscr{C}</m> is
+    Así, la intersección sobre <m>\mathscr{C}</m> es
 
     <md>
-        <mrow>\bigcap_{i\in\Delta}=C_i\bigcap_{i=0}^{2}C_i\amp =\left(C_0\cap C_1\right)\cap C_2</mrow>
+        <mrow>\bigcap_{i\in\Delta}C_i=\bigcap_{i=0}^{2}C_i\amp =\left(C_0\cap C_1\right)\cap C_2</mrow>
         <mrow> \amp =\left\{\frac{1}{3}, 15, \pi\right\} </mrow>
     </md>
     </p>
 </example>
 <p>
-    Of course this basic use case of an index set is far from the only one. In the next example, we leave the case of a finite indexing set by setting <m>\Delta=\N</m>. This following example also illustrates perhaps the most common use case in your future math courses, with each set in our family being a subset of the real numbers.
+    Por supuesto, este uso básico de un conjunto de índices está lejos de ser el único. En el próximo ejemplo dejamos el caso de un conjunto de índices finito al tomar <m>\Delta=\N</m>. Este ejemplo también ilustra quizás el uso más común en tus futuros cursos de matemáticas, en el que cada conjunto de nuestra familia es un subconjunto de los números reales.
 </p>
 <example>
     <p>
-        Consider the indexing set <m>\N</m> and the family of sets <m>\mathscr{A}=\{A_i\text{ }|\text{ }i\in\N\}</m> defined as the following intervals,
+        Considera el conjunto de índices <m>\N</m> y la familia de conjuntos <m>\mathscr{A}=\{A_i\text{ }|\text{ }i\in\N\}</m>, definidos como los siguientes intervalos:
         <me>
-            A_i=\left[\left.\frac{1}{i+2},\frac{1}{i+1}\right.\right)=\left\{x\in\R\text{ }\left|\text{ }\frac{1}{i+1}\leq x\lt \frac{1}{i}\right.\right\}
+            A_i=\left[\left.\frac{1}{i+2},\frac{1}{i+1}\right.\right)=\left\{x\in\R\text{ }\left|\text{ }\frac{1}{i+2}\leq x\lt \frac{1}{i+1}\right.\right\}
         </me>
-        thus we have
+        Así, tenemos
         <me>
             \bigcup_{i\in\N}A_i=\bigcup_{i=0}^\infty A_i=(0,1)=\left\{x\in\R\text{ }|\text{ }0\lt x\lt 1\right\}
         </me>
-        and
+        y
         <me>
             \bigcap_{i\in\N}A_i=\bigcap_{i=0}^\infty A_i=\emptyset
-        </me>
+        </me>.
     </p>
 </example>
 <p>
-    In your next example, we leave the natural numbers for our index set, and instead explore the example where our indexing set is <m>\Q</m>.
+    En nuestro próximo ejemplo, dejamos los números naturales como conjunto de índices y, en su lugar, exploramos el caso en que nuestro conjunto de índices es <m>\Q</m>.
 </p>
 <example>
     <p>
-        Consider the the indexing set <m>\Q</m>.
-        Now define the indexed family of sets <m>\mathscr{B}=\{B_n\text{ }|\text{ }n\in\Gamma\}</m>, defined as the following closed intervals,
+        Considera el conjunto de índices <m>\Q</m>.
+        Ahora tomemos la familia indexada de conjuntos <m>\mathscr{B}=\{B_\alpha\text{ }|\text{ }\alpha\in\Q\}</m>, definidos como los siguientes intervalos cerrados:
         <me>
-            B_\alpha=\big[\alpha,\alpha+1\big]=\{x\in\R\text{ }|\text{ }\alpha\leq x\leq \alpha+1\}
+            B_\alpha=\big[-|\alpha|,|\alpha|\big]=\{x\in\R\text{ }|\text{ }-|\alpha|\leq x\leq |\alpha|\}
         </me>
-        thus we have 
+        Así, tenemos 
         <me>
-            \bigcup_{\alpha\in\Q}B_\alpha=[0,\infty)=\{x\in\R\text{ }|\text{ }0\leq x \lt\infty\}
+            \bigcup_{\alpha\in\Q}B_\alpha=(-\infty,\infty)=\R
         </me>
-        and 
+        y 
         <me>
             \bigcap_{\alpha\in\Q}B_\alpha=\{0\}
-        </me>
+        </me>.
     </p>
 </example>
 <p>
-    Now that we have built our intuition on unions and intersections over families, let's prove a result about them. 
+    Ahora que hemos desarrollado nuestra intuición acerca de las uniones e intersecciones sobre familias, demostremos un resultado sobre ellas. 
 </p>
 <!--
 <definition xml:id="def-product-over-family">
-<title>Cross-Product over a Family</title>
+<title>Producto cartesiano sobre una familia</title>
 
 
     <statement>
         <p>
-            Let <m>n\in\N</m> and define <m>\Delta=\{1,2,...,n\}</m> and let <m>\mathscr{A}=\{A_i\text{ }|\text{ }i\in\Delta\}</m> be an indexed family of sets. We define the <term>Cross-Product over </term> <m>\mathscr{A}</m> as 
+            Sea <m>n\in\N</m>, definamos <m>\Delta=\{1,2,...,n\}</m> y sea <m>\mathscr{A}=\{A_i\text{ }|\text{ }i\in\Delta\}</m> una familia indexada de conjuntos. Definimos el <term>producto cartesiano sobre</term> <m>\mathscr{A}</m> como 
             <me>
                 \prod_{i\in\Delta}A_i=\{(x_1,...,x_n)\text{ }|\text{ }x_i\in A_i\}
-            </me>
+            </me>.
             
         </p>
     </statement>
 </definition>
 <p>
-    blah..
+    bla..
 </p>
 -->
 <example>
     <p>
-        Let <m>\Delta</m> be an indexing set, and <m>\mathscr{A}=\{A_i\text{ }|\text{ }i\in\Delta\}</m> be an indexed family of sets.
+        Sea <m>\Delta</m> un conjunto de índices y sea <m>\mathscr{A}=\{A_i\text{ }|\text{ }i\in\Delta\}</m> una familia indexada de conjuntos.
     </p>
     <p>
-        <alert>Prove:</alert> If <m>B</m> is a set then 
+        <alert>Demuestra:</alert> Si <m>B</m> es un conjunto, entonces 
         <me>
             B\cap \left(\bigcup_{i\in\Delta}A_i\right)=\bigcup_{i\in\Delta}(B\cap A_i)
-        </me>
+        </me>.
     </p>
     <proof>
         <p>
-            This is a proof of the equality of two sets so we will need to break up the proof into two parts, namely we will need to show two subsets.
+            Esta es una demostración de la igualdad de dos conjuntos, así que tendremos que dividirla en dos partes; a saber, tendremos que mostrar que cada uno es un subconjunto del otro.
         </p>
         <p>
-            <alert>Proving: </alert> <m>B\cap \left(\bigcup_{i\in\Delta}A_i\right)\subseteq\bigcup_{i\in\Delta}(B\cap A_i)</m>
+            <alert>Demostración de: </alert> <m>B\cap \left(\bigcup_{i\in\Delta}A_i\right)\subseteq\bigcup_{i\in\Delta}(B\cap A_i)</m>
         </p>
         <p>
-            To prove this, we will start like most subset proofs, namely by choosing an arbitrary element <m>s\in B\cap \left(\bigcup_{i\in\Delta}A_i\right)</m>. By the definition of intersection, both <m>s\in B</m> and <m>s\in\bigcup_{i\in\Delta}A_i</m>. By the definition of union over a family, if we choose an arbitrary <m>j\in\Delta</m> we have <m>s\in A_j</m>. Thus, since <m>s\in B</m> and <m>s\in A_j</m>, by the definition of intersection we have that <m>s\in B\cap A_j</m>. Because we chose <m>j\in\Delta</m> arbitrarily, it is true that for any <m>i\in\Delta</m> <m>s\in B\cap A_i</m>. Hence, the definition of union over a family is satisfied, that is: 
+            Para demostrar esto, empezaremos como en la mayoría de las demostraciones de subconjuntos, es decir, escogiendo un elemento arbitrario <m>s\in B\cap \left(\bigcup_{i\in\Delta}A_i\right)</m>. Por la definición de intersección, tanto <m>s\in B</m> como <m>s\in\bigcup_{i\in\Delta}A_i</m>. Por la definición de unión sobre una familia, podemos encontrar un <m>j\in\Delta</m> tal que <m>s\in A_j</m>. Así, como <m>s\in B</m> y <m>s\in A_j</m>, por la definición de intersección tenemos que <m>s\in B\cap A_j</m>. Ahora bien, como <m>j\in\Delta</m>, se satisface la definición de unión sobre una familia, es decir: 
             <me>
                 s\in\bigcup_{i\in\Delta}(B\cap A_i)
             </me>
-            as desired.
+            como queríamos.
         </p>
         <p>
-            <alert>Proving: </alert> <m>\bigcup_{i\in\Delta}(B\cap A_i)\subseteq B\cap \left(\bigcup_{i\in\Delta}A_i\right)</m>
+            <alert>Demostración de: </alert> <m>\bigcup_{i\in\Delta}(B\cap A_i)\subseteq B\cap \left(\bigcup_{i\in\Delta}A_i\right)</m>
         </p>
         <p>
-            To prove this, we will start like most subset proofs, namely by choosing an arbitrary element <m>y\in \bigcup_{i\in\Delta}(B\cap A_i)</m>. By definition of union over a family when we choose an arbitrary element <m>k\in\Delta</m> we must have that <m>y\in (B\cap A_k)</m>. By definition of intersection, this means that both <m>y\in B</m> and <m>y\in A_k</m>. Since we chose <m>k\in\Delta</m> arbitrarily, we have shown that for any <m>i\in\Delta</m> that <m>y\in A_i</m>. That is, we have shown the definition of membership to a union over a family, namely that
+            Para demostrar esto, empezaremos como en la mayoría de las demostraciones de subconjuntos, es decir, escogiendo un elemento arbitrario <m>y\in \bigcup_{i\in\Delta}(B\cap A_i)</m>. Por la definición de unión sobre una familia, podemos encontrar un elemento <m>k\in\Delta</m> tal que <m>y\in (B\cap A_k)</m>. Por la definición de intersección, esto significa que tanto <m>y\in B</m> como <m>y\in A_k</m>. Como <m>k\in\Delta</m>, hemos mostrado que se cumple la definición de pertenencia a una unión sobre una familia; a saber, que
             <me>
                 y\in\bigcup_{i\in\Delta}A_i
-            </me>
-            Yet, we have also shown that <m>y\in B</m>, thus by definition of intersection we have that
+            </me>.
+            Pero también hemos concluido que <m>y\in B</m>; así, por la definición de intersección, tenemos que
             <me>
-                y\in B\cap\left(\bigcup_{i\in\Delta}A_i)\right)
+                y\in B\cap\left(\bigcup_{i\in\Delta}A_i\right)
             </me>
-            as desired.
+            como queríamos.
         </p>
         <p>
-            Since we have shown both the subsets
+            Como hemos mostrado tanto que
             <me>
                 B\cap \left(\bigcup_{i\in\Delta}A_i\right)\subseteq\bigcup_{i\in\Delta}(B\cap A_i)
             </me>
-            and
+            como que
             <me>
                 \bigcup_{i\in\Delta}(B\cap A_i)\subseteq B\cap \left(\bigcup_{i\in\Delta}A_i\right)
-            </me>
-            we can conclude the desired equality of:
+            </me>,
+            podemos concluir la igualdad deseada:
             <me>
                 B\cap \left(\bigcup_{i\in\Delta}A_i\right)=\bigcup_{i\in\Delta}(B\cap A_i)
             </me>
@@ -300,29 +300,29 @@
 </example>
 
 <p>
-    We finish up this section with a concept which will come into play when we discuss partitions later in the course.
+    Terminamos esta sección con un concepto que entrará en juego cuando hablemos de particiones más adelante en el curso.
 </p>
 <definition xml:id="def-pairwise-disjoint">
-    <title>Pairwise Disjoint</title>
+    <title>Disjunta dos a dos</title>
     <statement>
         <p>
-           The indexed family <m>\mathscr{A} = \{A_\alpha | \alpha \in \Delta\}</m> of sets is <term>pairwise disjoint</term>
-            if and only if for all <m>\alpha</m> and <m>\beta</m> in <m>\Delta</m>, either <me>A_\alpha = A_\beta</me>
-            or
-            <me>A_\alpha \cap A_\beta = \emptyset</me>
+           La familia indexada <m>\mathscr{A} = \{A_\alpha | \alpha \in \Delta\}</m> de conjuntos es <term>disjunta dos a dos</term>
+            si y solo si, para todos <m>\alpha</m> y <m>\beta</m> en <m>\Delta</m>, <me>A_\alpha = A_\beta</me>
+            o
+            <me>A_\alpha \cap A_\beta = \emptyset</me>.
         </p>
         <p>
-            In other words, the sets are completely the same, or completely different.
+            En otras palabras, los conjuntos son completamente iguales o completamente distintos.
         </p>
     </statement>
 </definition>
 <example>
     <p>
-        First consider the indexing set <m>\Delta=\{1,2,3\}</m> and the indexed family of sets <m>\mathscr{A}=\{A_1,A_2,A_3\}</m>
+        Primero considera el conjunto de índices <m>\Delta=\{1,2,3\}</m> y la familia indexada de conjuntos <m>\mathscr{A}=\{A_1,A_2,A_3\}</m>.
     </p>
     <image source="/images/yes_pair.jpeg" width="75%"/>
     <p>
-        Notice that 
+        Observa que 
         <me>
             A_1\cap A_2=\emptyset
         </me>
@@ -332,65 +332,65 @@
         <me>
             A_2\cap A_3=\emptyset
         </me>
-        and thus this family is pairwise disjoint.
+        y, por lo tanto, esta familia es disjunta dos a dos.
     </p>
     <p>
-        Next, consider the same index set of <m>\Delta=\{1,2,3\}</m> yet this time the indexed family <m>\mathscr{B}=\{B_1,B_2,B_3\}</m>
+        Ahora considera el mismo conjunto de índices, <m>\Delta=\{1,2,3\}</m>, pero esta vez con la familia indexada <m>\mathscr{B}=\{B_1,B_2,B_3\}</m>.
     </p>
     <image source="/images/not_pair.jpeg" width="75%"/>
     <p>
-        This time notice that
+        Esta vez, observa que
         <me>
             \bigcap_{i\in\Delta}B_i=\emptyset
         </me>
         
-        and
+        y
         <me>
             B_2\cap B_3=\emptyset
-        </me>
-        yet 
+        </me>,
+        pero 
         <me>
             B_1\cap B_3\neq\emptyset
         </me>
-        yet <me>B_1\neq B_3</me>
+        y, sin embargo, <me>B_1\neq B_3</me>
     </p>
     <p>
-        thus <m>\mathscr{B}</m> is <em>not</em> pairwise disjoint
+        Por lo tanto, <m>\mathscr{B}</m> <em>no</em> es disjunta dos a dos.
     </p>
 </example>
 <p>
-    We could not end the section without a proof, so here is your obligatory proof. 
+    No podíamos terminar la sección sin una demostración, así que aquí tienes la demostración de rigor. 
 </p>
 <example>
     <p>
-       Let <m>\Delta</m> be an indexing set, and let both <m>\mathscr{A}=\{A_i\text{ }|\text{ }i\in\Delta\}</m> and <m>\mathscr{B}=\{B_i\text{ }|\text{ }i\in\Delta\}</m> be indexed family of sets.
+       Sea <m>\Delta</m> un conjunto de índices, y sean <m>\mathscr{A}=\{A_i\text{ }|\text{ }i\in\Delta\}</m> y <m>\mathscr{B}=\{B_i\text{ }|\text{ }i\in\Delta\}</m> familias indexadas de conjuntos.
     </p>
     <p>
-        <alert>Prove:</alert> If <m>\mathscr{A}</m> is pairwise disjoint and <m>\mathscr{B}\subseteq\mathscr{A}</m> then <m>\mathscr{B}</m> is pairwise disjoint.
+        <alert>Demuestra:</alert> Si <m>\mathscr{A}</m> es disjunta dos a dos y <m>\mathscr{B}\subseteq\mathscr{A}</m>, entonces <m>\mathscr{B}</m> es disjunta dos a dos.
     </p>
     <proof>
         <p>
-            We begin this proof by assuming our antecedent.
+            Comenzamos esta demostración suponiendo nuestro antecedente.
         </p>
         <p>
-            Assume that <m>\mathscr{A}</m> is pairwise disjoint and <m>\mathscr{B}\subseteq\mathscr{A}</m>. It is our objective to prove that <m>\mathscr{B}</m> is pairwise disjoint, but looking above and seeing the definition of pairwise disjoint, we see that we need to prove a universal quantifier, thus we choose arbitrary <m>j\in\Delta</m> and <m>k\in\Delta</m>. Now, since we have assumed that <m>\mathscr{B}\subseteq\mathscr{A}</m> we have that both <m>B_j\in\mathscr{A}</m> and <m>B_k\in\mathscr{A}</m>, thus by definition of membership to <m>\mathscr{A}</m> we can find <m>s\in\Delta</m> and <m>t\in\Delta</m> so that <m>B_j=A_s</m> and <m>B_k=A_t</m>. 
+            Supongamos que <m>\mathscr{A}</m> es disjunta dos a dos y que <m>\mathscr{B}\subseteq\mathscr{A}</m>. Nuestro objetivo es demostrar que <m>\mathscr{B}</m> es disjunta dos a dos; pero, al mirar la definición de disjunta dos a dos de arriba, vemos que necesitamos demostrar un cuantificador universal, así que escogemos <m>j\in\Delta</m> y <m>k\in\Delta</m> arbitrarios. Ahora bien, como hemos supuesto que <m>\mathscr{B}\subseteq\mathscr{A}</m>, tenemos que tanto <m>B_j\in\mathscr{A}</m> como <m>B_k\in\mathscr{A}</m>; así, por la definición de pertenencia a <m>\mathscr{A}</m>, podemos encontrar <m>s\in\Delta</m> y <m>t\in\Delta</m> tales que <m>B_j=A_s</m> y <m>B_k=A_t</m>. 
         </p>
         <p>
-            Since we have assumed that <m>\mathscr{A}</m> is pairwise disjoint then either
+            Como hemos supuesto que <m>\mathscr{A}</m> es disjunta dos a dos, tenemos que
             <me>
                 B_j\cap B_k=A_s\cap A_t=\emptyset
             </me>
-            or 
+            o 
             <me>
                 B_j=A_s=A_t=B_k
-            </me>
-            hence we have satisfied the definition of pairwise disjoint of <m>\mathscr{B}</m>. <m>\square</m>
+            </me>.
+            Así, <m>\mathscr{B}</m> satisface la definición de disjunta dos a dos. <m>\square</m>
         </p>
     </proof>
 </example>
 <note>
     <p>
-        For the proofs in this section we see a common <m>{\color{green}{\text{muddle}}}</m> that I like to call <em>chasing the definitions</em>. I know it can be jarring at first not having your warm and safe calculative muddle, but I promise you it will be ok! And I promise you in the next chapter there will <em>always</em> be a very solid calculative step!
+        En las demostraciones de esta sección vemos un <m>{\color{green}{\text{enredo}}}</m> común que me gusta llamar <em>perseguir las definiciones</em>. Sé que al principio puede ser desconcertante no tener tu cálido y seguro enredo de cálculos, ¡pero te prometo que todo va a estar bien! ¡Y te prometo que en el próximo capítulo <em>siempre</em> habrá un paso de cálculo muy sólido!
     </p>
 </note>
 </section>

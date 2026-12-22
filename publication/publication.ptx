@@ -1,84 +1,84 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<!-- This is the publication file for a newly generated PreTeXt book.     -->
-<!-- By changing the values of attributes here, you can change how        -->
-<!-- the output looks and functions.  For the complete documentation      -->
-<!-- of publication-file options, see                                     -->
+<!-- Este es el archivo de publicación de un libro de PreTeXt recién      -->
+<!-- generado.  Al cambiar aquí los valores de los atributos, puedes      -->
+<!-- cambiar cómo se ve y cómo funciona el resultado.  La documentación   -->
+<!-- completa de las opciones de este archivo está en                     -->
 <!-- https://pretextbook.org/doc/guide/html/publisher-file-reference.html -->
 
 <publication>
   <common>
-    <!-- Level at which are html files generated (chapter/section/etc): -->
+    <!-- Nivel en el que se generan los archivos html (capítulo/sección/etc.): -->
     <chunking level="2" />
-    <!-- Depth for table of contents.  0 means no TOC -->
+    <!-- Profundidad del índice.  0 significa que no hay índice -->
     <tableofcontents level="2" />
-    <!-- Visibility of exercise components where they first appear.          -->
-    <!-- There are four components (statement/hint/answer/solution) for each -->
-    <!-- of five exercise types (inline/divisional/worksheet/reading/        -->
-    <!-- project). Some examples: -->      
+    <!-- Visibilidad de los componentes de los ejercicios donde aparecen por -->
+    <!-- primera vez.  Hay cuatro componentes (statement/hint/answer/        -->
+    <!-- solution) para cada uno de los cinco tipos de ejercicio (inline/    -->
+    <!-- divisional/worksheet/reading/project). Algunos ejemplos: -->      
     <exercise-inline statement="no" hint="no" answer="yes" solution="no" />
     <exercise-divisional statement="no" hint="no" />
     
-    <!-- Style of fill-in-the-blanks: -->
+    <!-- Estilo de los espacios para rellenar: -->
     <fillin textstyle="underline" mathstyle="shade" />
-    <!-- You can set a watermark: -->
-    <!-- <watermark scale="0.5">DRAFT</watermark> -->
+    <!-- Puedes poner una marca de agua: -->
+    <!-- <watermark scale="0.5">BORRADOR</watermark> -->
   </common>
 
 
-  <!-- Set where external assets and generated assets will be   -->
-  <!-- stored or created.  Directories are relative to the main -->
-  <!-- source PreTeXt file                                      -->
+  <!-- Indica dónde se guardarán o se crearán los recursos      -->
+  <!-- externos y los generados.  Los directorios son relativos -->
+  <!-- al archivo fuente principal de PreTeXt                   -->
   <source>
     <directories external="../assets" generated="../generated-assets" />
-    <!-- Set which marked elements are included in this version: -->
-    <!-- See
+    <!-- Indica qué elementos marcados se incluyen en esta versión: -->
+    <!-- Ver
     https://pretextbook.org/doc/guide/html/publication-file-source.html#publication-file-source-version -->
     <!-- <version include="videos labs"/> -->
   </source>
 
   <numbering>
-    <!-- the divisions element describes the numbering of divisions.  -->
-    <!-- @part-structure should be "decorative" or "structural",      -->
-    <!-- were the latter would restart numbering chapters within each -->
-    <!-- part (this only matters if your book has parts).             -->
-    <!-- The attribute @chapter-start give the number of the first    -->
-    <!-- chapter.  @level says how deep (chapter->section->subsection)-->
-    <!-- numbering should appear.                                     -->
-    <!-- For use with a book organized by part, you can set the -->
-    <!--  @part-structure to "decorative" or "structural" -->
+    <!-- El elemento divisions describe la numeración de las          -->
+    <!-- divisiones.  @part-structure debe ser "decorative" o         -->
+    <!-- "structural"; este último reinicia la numeración de los      -->
+    <!-- capítulos en cada parte (esto solo importa si tu libro tiene -->
+    <!-- partes).  El atributo @chapter-start da el número del primer -->
+    <!-- capítulo.  @level dice hasta qué profundidad (capítulo,      -->
+    <!-- sección, subsección) debe aparecer la numeración.            -->
+    <!-- En un libro organizado por partes, puedes asignarle a  -->
+    <!-- @part-structure el valor "decorative" o "structural" -->
     <divisions chapter-start="0" level="3"/> 
-    <!-- The next elements say how the levels deep to break up the    -->
-    <!-- numbering of the respective elements. Can't be more than the -->
-    <!-- @level on divisions above.                                   -->
+    <!-- Los próximos elementos dicen hasta qué nivel se divide la    -->
+    <!-- numeración de los elementos respectivos. No puede ser mayor  -->
+    <!-- que el @level de divisions, más arriba.                      -->
     <blocks level="2"/>
     <projects level="2" />
     <equations level="2" />
     <footnotes level="2" />
   </numbering>
 
-  <!-- LaTeX specific options: set @print="yes" to get pdf set up   -->
-  <!-- for printing; set @sides="two" if the printing woudl be two- -->
-  <!-- sided.  @pageref="yes/no" controls whether page number are   -->
-  <!-- included in cross-references                                 -->
+  <!-- Opciones específicas de LaTeX: usa @print="yes" para obtener -->
+  <!-- un pdf listo para imprimir y @sides="two" si se va a imprimir -->
+  <!-- por ambos lados.  @pageref="yes/no" controla si se incluyen  -->
+  <!-- los números de página en las referencias cruzadas            -->
   <latex print="yes" sides="one" font-size="10" draft="no">
-    <!-- Control text justification and bottom page behavior: -->
+    <!-- Controla la justificación del texto y el final de las páginas: -->
     <page right-alignment="flush" bottom-alignment="ragged" />
-    <!-- Add content to \geometry{}: -->
+    <!-- Agrega contenido a \geometry{}: -->
     <!-- <geometry></geometry> -->
-    <!-- The asymptote/@links set to "yes" would produce  -->
-    <!-- links the html version of asymptote graphics.    -->
+    <!-- Con asymptote/@links en "yes" se producirían      -->
+    <!-- enlaces a la versión html de los gráficos de asymptote. -->
     <asymptote links="no" />
-    <!-- Set @formatted to "no" to remove formatting on worksheets: -->
+    <!-- Pon @formatted en "no" para quitar el formato de las hojas de trabajo: -->
     <worksheets formatted="no" />
   </latex>
 
   <html>
     <platform host="web"/>
-    <!-- The host above could also be "runestone" -->
+    <!-- El host de arriba también podría ser "runestone" -->
 
-    <!-- Whether to knowl a particular elements is set here    -->
-    <!-- Lots of elements have this possibility; see the guide -->
+    <!-- Aquí se indica si un elemento en particular se convierte en knowl -->
+    <!-- (texto que se despliega).  Muchos elementos lo permiten; ver la guía -->
     <knowl
       theorem="no"
       proof="yes"
@@ -99,29 +99,23 @@
       exercise-worksheet="no"
       exercise-readingquestion="no"
     />
-    <!-- Specify the style of the html by giving names to      -->
-    <!-- override defaults.  Ex: to use "style_oscarlevin.css" -->
-    <!-- put <css style="oscarlevin"/>                         -->
-    <!-- See also                                              -->
+    <!-- Especifica el estilo del html dando nombres que       -->
+    <!-- reemplacen los predeterminados.  Ej.: para usar       -->
+    <!-- "style_oscarlevin.css", pon <css style="oscarlevin"/> -->
+    <!-- Ver también                                           -->
     <!-- https://pretextbook.org/doc/guide/html/publication-file-online.html#online-style-options -->
-    <css
-        style="default"
-        colors="default"
-        knowls="default"
-        toc="default"
-        banner="default"
-        navbar="default"
-    />
-    <!-- Search can be default or none, or you can use a Google-cx number to use google's search
-    feature (but then variant should be set to none to avoid conflict) -->
+    <!-- provide-dark-mode="no" mantiene el libro en modo claro para todos los lectores -->
+    <css theme="default-modern" provide-dark-mode="no" />
+    <!-- La búsqueda puede ser default o none, o puedes usar un número Google-cx para usar la búsqueda
+    de Google (pero entonces variant debe ser none para evitar conflictos) -->
     <search variant="default" />
-    <!-- Embedded calculators.  For math, this could be geogebra-classic, geogebra-graphing,
-    geogebra-geometry, and geogebra-3d.  For ActiveCode, you can specify a language (python,
-    javascript, etc).  -->
+    <!-- Calculadoras incrustadas.  Para matemáticas, puede ser geogebra-classic, geogebra-graphing,
+    geogebra-geometry o geogebra-3d.  Para ActiveCode, puedes especificar un lenguaje (python,
+    javascript, etc.).  -->
     <calculator model="none" activecode="none" />
-    <!-- Set the base URL of where the online version is hosted to have links in other formats -->
-    <!-- <baseurl href="changetomywebsite.org"/> -->
-    <!-- Control behavior of online WeBWorK, per type: -->
+    <!-- Indica el URL base de donde está la versión en línea para tener enlaces en otros formatos -->
+    <!-- <baseurl href="cambiaramisitioweb.org"/> -->
+    <!-- Controla el comportamiento de WeBWorK en línea, por tipo: -->
     <webwork
       inline="dynamic"
       divisional="static"
@@ -129,13 +123,13 @@
       worksheet="static"
       project="dynamic"
     />
-    <!-- Magic IDs identify HTML pages to analytics services   -->
-    <!-- Presence implies relevant Javascript will be added    -->
-    <!-- StatCounter requires both values to be set            -->
+    <!-- Los identificadores especiales identifican las páginas HTML ante los servicios de análisis -->
+    <!-- Si están presentes, se agregará el Javascript correspondiente -->
+    <!-- StatCounter requiere que se indiquen ambos valores            -->
     <!-- <analytics google-gst="UA-0123456-1" statcounter-project="0123456"
     statcounter-security="0123456"/> -->
   </html>
 
-  <!-- To use WeBWorK, you need a server.  -->
+  <!-- Para usar WeBWorK, necesitas un servidor.  -->
   <!-- <webwork server="https://webwork-ptx.aimath.org"> -->
 </publication>

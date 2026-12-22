@@ -5,7 +5,7 @@
     <mrow>\amp=2(s+t+1)</mrow>
 </md>
 
-arguments:
+argumentos:
 
     <tabular halign="center">
     <row>
@@ -19,7 +19,7 @@ arguments:
     </row>
     </tabular>
 
-    truth table:
+    tabla de verdad:
 
     <figure>
         <tabular halign="center">
@@ -29,24 +29,24 @@ arguments:
             <cell><m>P\implies Q</m></cell>
           </row>
           <row>
-            <cell>T</cell>
-            <cell>T</cell>
-            <cell>T</cell>
+            <cell>V</cell>
+            <cell>V</cell>
+            <cell>V</cell>
           </row>
           <row>
-            <cell>T</cell>
+            <cell>V</cell>
             <cell>F</cell>
             <cell>F</cell>
-          </row>
-          <row>
-            <cell>F</cell>
-            <cell>T</cell>
-            <cell>T</cell>
           </row>
           <row>
             <cell>F</cell>
+            <cell>V</cell>
+            <cell>V</cell>
+          </row>
+          <row>
             <cell>F</cell>
-            <cell>T</cell>
+            <cell>F</cell>
+            <cell>V</cell>
           </row>
         </tabular>
       

@@ -1,66 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="subsec-2-5-5-universal" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>The Universal Quantifier</title>
+<title>El cuantificador universal</title>
 
 <p>
-  The statement, "everyone reads books" is being qualified by something different than an exists, 
-  yet does have a truth value, and hence is a proposition. It is this quantifier that we 
-  call the universal quantifier.
+  El enunciado “todo el mundo lee libros” está cuantificado por algo distinto de un “existe”; 
+  aun así, tiene un valor de verdad y, por lo tanto, es una proposición. A este cuantificador lo 
+  llamamos cuantificador universal.
 </p>
 <definition xml:id="def-universal">
-  <title>Universal Quantifier</title>
-  <idx><h>universal quantifier</h></idx>
-  <idx><h>quantifier</h><h>universal</h></idx>
-  <idx><h>for all</h></idx>
+  <title>Cuantificador universal</title>
+  <idx><h>cuantificador universal</h></idx>
+  <idx><h>cuantificador</h><h>universal</h></idx>
+  <idx><h>para todo</h></idx>
   
   <statement>
     <p>
-      For a predicate <m>P(x)</m>, the statement <me>\forall x\text{ }P(x)</me> is read
-      <me>\text{"For all }x\text{ }P(x)\text{"}</me> and is true iff the truth set of <m>P(x)</m>
-      is the <em>entire</em> universe. The symbol <m>\forall</m> is called the <term>universal quantifier</term>.
+      Para un predicado <m>P(x)</m>, el enunciado <me>\forall x\text{ }P(x)</me> se lee
+      <me>\text{“Para todo }x\text{, }P(x)\text{”}</me> y es verdadero syss el conjunto de verdad de <m>P(x)</m>
+      es el universo <em>entero</em>. El símbolo <m>\forall</m> se llama <term>cuantificador universal</term>.
     </p>
   </statement>
 </definition>
 
 <p>
-  In English there are many ways to say the universal quantifier, such as:
+  En español hay muchas maneras de expresar el cuantificador universal, como:
 </p>
 <ul>
   <li>
     <p>
-      "for all"
+      “para todo”
     </p>
   </li>
   <li>
     <p>
-      "for every"
+      “para cualquier”
     </p>
   </li>
   <li>
     <p>
-      "for each"
+      “para cada”
     </p>
   </li>
  
 </ul>
 <p>
-  and so many more.
+  y muchas más.
 </p>
 <p></p>
 <example>
   <p>
-    For this example let's consider the following predicates
+    Para este ejemplo, consideremos los siguientes predicados:
   </p>
   <ol marker="(A)">
     <li>
       <p>
-        <m>P(x): x \text{ loves math textbooks}</m>
+        <m>P(x): x \text{ adora los libros de texto de matemáticas}</m>
       </p>
     </li>
     <li>
       <p>
-        <m>Q(x): x \text{ eats pizza}</m>
+        <m>Q(x): x \text{ come pizza}</m>
       </p>
     </li>
     <li>
@@ -70,18 +70,18 @@
     </li>
   </ol>
   <p>
-    In (C) for the universe <m>\mathcal{U}=\mathbb{R}</m> the proposition <m>\forall x\text{ }R(x)</m> is false, as <m>2\in\mathbb{R}</m>
-    yet 2 is not greater than 4. For (A) in the universe of all people, the proposition <m>\forall x\text{ }P(x)</m> is also false as I have met
-    many students who dislike most math textbooks. Similarly for (B) in the universe of all people the proposition
-    <m>\forall x\text{ }Q(x)</m> is also false as I have met a health conscious person who does not eat pizza. 
+    En (C), para el universo <m>\mathcal{U}=\mathbb{R}</m>, la proposición <m>\forall x\text{ }R(x)</m> es falsa, ya que <m>2\in\mathbb{R}</m>
+    y, sin embargo, 2 no es mayor que 4. Para (A), en el universo de todas las personas, la proposición <m>\forall x\text{ }P(x)</m> también es falsa, ya que he conocido
+    a muchos estudiantes a quienes no les gusta la mayoría de los libros de texto de matemáticas. De manera similar, para (B), en el universo de todas las personas, la proposición
+    <m>\forall x\text{ }Q(x)</m> también es falsa, ya que he conocido a una persona que cuida mucho su salud y no come pizza. 
   </p>
 </example>
-<idx><h>universal quantifier</h></idx>
-  <idx><h>quantifier</h><h>universal</h></idx>
-  <idx><h>for all</h></idx>
+<idx><h>cuantificador universal</h></idx>
+  <idx><h>cuantificador</h><h>universal</h></idx>
+  <idx><h>para todo</h></idx>
 <p>
-  There are many many many examples of the use of the universal quantifier, but one popular one that I'd like to 
-  take a moment to discuss is: <me>\text{All }P(x) \text{ are }Q(x)</me> this can be symbolized by 
+  Hay muchos, muchos, muchísimos ejemplos del uso del cuantificador universal, pero hay uno muy popular del que me gustaría 
+  hablar un momento: <me>\text{Todos los }P(x) \text{ son }Q(x)</me>, que se puede simbolizar como 
   <me>(\forall x)(P(x)\implies Q(x))</me>
 </p>
 </subsection>

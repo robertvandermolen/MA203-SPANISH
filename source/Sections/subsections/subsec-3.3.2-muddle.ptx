@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="sec-4-3-2-muddle" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title><m>{\color{green}{\text{The Muddle}}}</m></title>
-<p>To proceed with our proof we don't have much except the definitions. 
-    (It can be helpful, especially in these early stages of proof writing, to write the 
-    relevant definitions to the side in your scratch work - this is why it's part of the song!)</p>
-  <p>  From the definition of odd (<xref ref="defn-odd"/>) we can make the conclusion that:</p> 
-  <p><m>x</m> must look like: 
+<title><m>{\color{green}{\text{El enredo}}}</m></title>
+<p>Para continuar con nuestra demostración no tenemos mucho, aparte de las definiciones. 
+    (Puede ser útil, sobre todo en estas primeras etapas de escribir demostraciones, anotar las 
+    definiciones pertinentes a un lado de tu borrador. ¡Por eso son parte de la canción!)</p>
+  <p>  A partir de la definición de impar (<xref ref="defn-odd"/>), podemos llegar a la siguiente conclusión:</p> 
+  <p><m>x</m> tiene que verse así: 
     <me>
     x=2k+1
   </me>
-  for some integer <m>k</m>.
+  para algún entero <m>k</m>.
   </p>
   <p>
-    Invoking this definition in this manner is an application of Existential Instantiation from 
-    <xref ref="how-to-quantifiers"/>
+    Invocar la definición de esta manera es una aplicación de la instanciación existencial de la 
+    <xref ref="how-to-quantifiers"/>.
   </p>
   <p></p>
   <p>
-    To continue <em>muddling along</em> we can use some college algebra, as is allowed by <xref ref="sec-4-1-1-what-we-assume"/>
-    and calculate:
+    Para seguir <em>abriéndonos paso por el enredo</em>, podemos usar un poco de álgebra universitaria, como lo permite la <xref ref="sec-4-1-1-what-we-assume"/>,
+    y calcular:
   </p>
   <md>
     <mrow>x+1\amp=(2k+1)+1</mrow>
     <mrow>\amp=2k+2</mrow>
     <mrow>\amp=2(k+1)</mrow>
 </md>
-<p>The <m>x+1</m> on the left of this equation is the end conclusion we're <em>aiming</em> for! 
-    (<em>"What's the <m>{\color{blue}{Q}}</m>"</em> from the song)</p>
-<p> The stuff on the right is what we manipulate to make it 
-    "look like," or "fit," the definition of even. We will attempt to make this more clear in the next subsection.
+<p>¡El <m>x+1</m> a la izquierda de esta ecuación es la conclusión final a la que <em>apuntamos</em>! 
+    (el <em>“¿Cuál es la <m>{\color{blue}{Q}}</m>?”</em> de la canción)</p>
+<p> Lo que está a la derecha es lo que manipulamos para que 
+    “se vea como” la definición de par, o para que “encaje” en ella. Intentaremos aclarar esto en la próxima subsección.
 </p>
 
     <remark>
         <p>
-            I choose these as the first <em>types</em> of proofs to show/have students do first, because the 
-            <m>{\color{green}{\text{muddle}}}</m>
-            is basically the same for all of them: "invoke a definition then calculate." It gives the students
-            something to hold on to as they are still trying to digest the previous chapters...
+            Escojo estos como los primeros <em>tipos</em> de demostraciones que les muestro a los estudiantes, y que les pido que hagan, porque el 
+            <m>{\color{green}{\text{enredo}}}</m>
+            es básicamente el mismo en todas: “invocar una definición y luego calcular”. Eso les da a los estudiantes
+            algo a lo cual aferrarse mientras todavía intentan digerir los capítulos anteriores...
         </p>
     </remark>
 

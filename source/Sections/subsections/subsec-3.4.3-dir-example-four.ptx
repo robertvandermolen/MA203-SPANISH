@@ -1,83 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="sec-4-4-3-dir-example-four" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Direct Proof Example 4</title>
+<title>Demostración directa: ejemplo 4</title>
 <introduction>
-<p>Now let's see an example that is <em>not</em> even nor odd.</p>
-<p><alert>Prove:</alert> <m>\forall x,y\in\Z</m> if <m>5|x</m> and <m>5|y</m> then <m>5|(x-2y)</m></p>
+<p>Ahora veamos un ejemplo que <em>no</em> es de pares ni de impares.</p>
+<p><alert>Demuestra:</alert> <m>\forall x,y\in\Z</m>, si <m>5|x</m> y <m>5|y</m>, entonces <m>5|(x-2y)</m>.</p>
     
   
 
 <p></p>
-<p>Before we begin any proof we sing our song (play-along):</p>
-    <p>"What's the <m>{\color{red}{P}}</m>?"</p> 
+<p>Antes de comenzar cualquier demostración, cantamos nuestra canción (¡canta conmigo!):</p>
+    <p>“¿Cuál es la <m>{\color{red}{P}}</m>?”</p> 
     <answer>
-    <p><m>5|x</m> and <m>5|y</m></p>
+    <p><m>5|x</m> y <m>5|y</m></p>
     </answer>
-    <p>"What's the <m>{\color{blue}{Q}}</m>?"</p> 
+    <p>“¿Cuál es la <m>{\color{blue}{Q}}</m>?”</p> 
     <answer>
     <p><m>5|(x-2y)</m></p>
     </answer>
-    <p>"What're the definitions?" </p>
+    <p>“¿Cuáles son las definiciones?” </p>
     <answer>
-    <p>divides (<xref ref="defn-divides"/>)</p>
+    <p>Divisibilidad (<xref ref="defn-divides"/>)</p>
     </answer>
-    <p>"Now, what to do?"</p> 
+    <p>“Y ahora, ¿qué haces tú?”</p> 
     <answer>
-    <p>A direct proof! (it is the only method we know so far)</p>
+    <p>¡Una demostración directa! (es el único método que conocemos hasta ahora)</p>
     </answer>
     
     
     <p></p>
-    <p>The Breakdown:</p>
+    <p>El desglose:</p>
     <p>
         <me>
-           {\color{orange}{\forall x,y\in\Z}}\text{ }  {\color{red}{5|x \text{ and } 5|y}} \implies {\color{blue}{5|(x-2y)}}
+           {\color{orange}{\forall x,y\in\Z}}\text{ }  {\color{red}{5|x \text{ y } 5|y}} \implies {\color{blue}{5|(x-2y)}}
         </me>
         
     </p>
     <p></p>
 </introduction>
 <subsection xml:id="sec-4-4-3-dir-example-four-begin" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title><m>{\color{red}{\text{The Beginning}}}</m></title>
+    <title><m>{\color{red}{\text{El comienzo}}}</m></title>
     <p>
-        This proof is the same as we have been doing at the beginning, as it starts with our <m>{\color{orange}{\text{beginning quantifier}}}</m>. 
-        As usual we take care of that using:
+        Al principio, esta demostración es igual a las que hemos venido haciendo, pues empieza con nuestro <m>{\color{orange}{\text{cuantificador inicial}}}</m>. 
+        Como de costumbre, nos ocupamos de él así:
     </p>
     <p>
-        "Let <m>x</m> and <m>y</m> be integers."
+        “Sean <m>x</m> e <m>y</m> enteros”.
     </p>
     <p>
-        As we are still doing a direct proof, our first step involving this is <m>{\color{red}{\text{Assume the }P}}</m>, and for 
-        this example it is:
+        Como seguimos haciendo una demostración directa, en nuestro primer paso <m>{\color{red}{\text{suponemos la }P}}</m>, que en 
+        este ejemplo es:
     </p>
     <p>
-        "Assume that both <m>5|x</m> and <m>5|y</m>."
+        “Supongamos que <m>5|x</m> y que <m>5|y</m>”.
     </p>
 </subsection>
 
 <subsection xml:id="sec-4-4-3-dir-example-four-muddle" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title><m>{\color{green}{\text{The Muddle}}}</m></title>
+    <title><m>{\color{green}{\text{El enredo}}}</m></title>
     <p>
-        In this example we go to our definitions again (being careful for the quantifier <xref ref="how-to-quantifiers"/>), specifically
-        for <m>5|x</m> we use the definition of divides (<xref ref="defn-divides"/>) as follows:
+        En este ejemplo acudimos de nuevo a nuestras definiciones (teniendo cuidado con el cuantificador; ver la <xref ref="how-to-quantifiers"/>); específicamente,
+        para <m>5|x</m> usamos la definición de divisibilidad (<xref ref="defn-divides"/>) de la siguiente manera:
     </p>
     <p>
-        "By definition of divides we can find an <m>a\in\Z</m> so that <m>x=5a</m>."
+        “Por la definición de divisibilidad, podemos encontrar un <m>a\in\Z</m> tal que <m>x=5a</m>”.
     </p>
     <p>
-        For <m>5|y</m> we apply the definition of divides (<xref ref="defn-divides"/>) as:
+        Para <m>5|y</m> aplicamos la definición de divisibilidad (<xref ref="defn-divides"/>) así:
     </p>
     <p>
-        "By definition of divides we can find a <m>b\in\Z</m> so that <m>y=5b</m>."
+        “Por la definición de divisibilidad, podemos encontrar un <m>b\in\Z</m> tal que <m>y=5b</m>”.
     </p>
     <p>
-        Something I have seen students do here is write "exists an integer <m>b</m>." You are using the existential quantifier to produce 
-        a specific integer (<xref ref="how-to-quantifiers"/>), by saying exists you are just telling me that you could theoretically find 
-        one, not telling that you are producing one to use.
+        Algo que he visto hacer a los estudiantes aquí es escribir “existe un entero <m>b</m>”. Tú estás usando el cuantificador existencial para producir 
+        un entero específico (<xref ref="how-to-quantifiers"/>); al decir “existe”, solo me estás diciendo que en teoría podrías encontrar 
+        uno, no que estás produciendo uno para usarlo.
     </p>
     <p>
-        So now that we have something we can use, like usual we can calculate:
+        Así que, ahora que tenemos algo que podemos usar, calculamos como de costumbre:
     </p>
     <md>
         <mrow>{\color{blue}{(x-2y)}}\amp=(5a)-(2\cdot(5b))</mrow>
@@ -86,39 +86,39 @@
 </subsection>
 
 <subsection xml:id="sec-4-4-3-dir-example-four-end" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title><m>{\color{blue}{\text{The End}}}</m></title>
+    <title><m>{\color{blue}{\text{El final}}}</m></title>
     <p>
-        From the<m>{\color{green}{\text{ muddle }}}</m>we have
+        Del <m>{\color{green}{\text{enredo}}}</m> tenemos
         <me>
             x-2y=5{\color{purple}{(a-2b)}}
         </me>
-        and then we can reference a couple of our assumptions from <xref ref="sec-4-1-1-what-we-assume"/>, and say:
+        y luego podemos mencionar un par de nuestras suposiciones de la <xref ref="sec-4-1-1-what-we-assume"/> y decir:
     </p>
     <p>
-        "Since <m>2b</m> is an integer a <m>{\color{purple}{a-2b}}</m> is an integer by the definition of divides
-        5 divides <m>x-2y</m>."
+        “Como <m>2b</m> es un entero, <m>{\color{purple}{a-2b}}</m> es un entero; por la definición de divisibilidad,
+        5 divide a <m>x-2y</m>”.
     </p>
     <p>
-        Now let's see everything written together in a single spot, with an appropriate wrap-up.
+        Ahora veamos todo escrito en un solo lugar, con una oración de cierre apropiada.
     </p>
     <example>
        
         
-        <p><alert>Prove:</alert> <m>\forall x,y\in\Z</m> if <m>5|x</m> and <m>5|y</m> then <m>5|(x-2y)</m></p>
+        <p><alert>Demuestra:</alert> <m>\forall x,y\in\Z</m>, si <m>5|x</m> y <m>5|y</m>, entonces <m>5|(x-2y)</m>.</p>
 
         <p>
-            Let <m>x</m> and <m>y</m> be integers. Assume that 5 divides both <m>x</m> and <m>y</m>. Next, we calculate:
+            Sean <m>x</m> e <m>y</m> enteros. Supongamos que 5 divide tanto a <m>x</m> como a <m>y</m>. Por la definición de divisibilidad, podemos encontrar enteros <m>a</m> y <m>b</m> tales que <m>x=5a</m> e <m>y=5b</m>. Luego calculamos:
         </p>
         <md>
             <mrow>{\color{blue}{(x-2y)}}\amp=(5a)-(2\cdot(5b))</mrow>
             <mrow>\amp=5(a-2b)</mrow>
         </md>
         <p>
-            Since <m>2b</m> is an integer it follows that <m>a-2b</m> is an integer, thus by the definition of divides, 5 divides <m>x-2y</m>. 
+            Como <m>2b</m> es un entero, se sigue que <m>a-2b</m> es un entero; por lo tanto, por la definición de divisibilidad, 5 divide a <m>x-2y</m>. 
         </p>
         <p>
-            To summarize, since we chose arbitrary integers <m>x</m> and <m>y</m> and assume that 5 divides both of them, and have shown that <m>5|(x-2y)</m>,
-             by direct proof we have shown that for any integers <m>x</m> and <m>y</m>, if <m>5|x</m> and <m>5|y</m> then <m>5|(x-2y)</m>.<m>\square</m>
+            En resumen, como escogimos enteros arbitrarios <m>x</m> e <m>y</m>, supusimos que 5 divide a ambos y mostramos que <m>5|(x-2y)</m>,
+             por demostración directa hemos mostrado que, para cualesquiera enteros <m>x</m> e <m>y</m>, si <m>5|x</m> y <m>5|y</m>, entonces <m>5|(x-2y)</m>. <m>\square</m>
         </p>
     </example>
 </subsection>

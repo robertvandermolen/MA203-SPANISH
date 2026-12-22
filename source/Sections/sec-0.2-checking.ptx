@@ -1,40 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-1-2-checking" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Just Check a Bunch</title>
+<title>Solo verifica un montón</title>
 <p>
-    Students are probably most familiar with the natural and social sciences, where theories are tested by comparing what 
-    happens in experiments to what was predicted, and checking that the results stay the same when the experiment is repeated. 
-    In math, the goal is often to figure out whether a statement is always true. Even if a statement works for a lot of 
-    examples, there's still the chance that one example we haven't tested could show it's false. For example, 
-    you might notice that the expression
+    Los estudiantes probablemente están más familiarizados con las ciencias naturales y sociales, en las que las teorías se ponen a prueba comparando lo que 
+    ocurre en los experimentos con lo que se había predicho, y verificando que los resultados se mantengan cuando se repite el experimento. 
+    En matemáticas, el objetivo muchas veces es averiguar si un enunciado es siempre verdadero. Aunque un enunciado funcione con muchos 
+    ejemplos, siempre existe la posibilidad de que un ejemplo que no hemos probado muestre que es falso. Por ejemplo, 
+    quizás notes que la expresión
 </p>
 <historical>
     <p>
-        This example is inspired by an example that I absolutely fell in love with. I first 
-        came across the inspirational example in
-        Smith, Douglas, Maurice Eggen, and Richard St Andre. "A transition to advanced mathematics." (1983).
+        Este ejemplo está inspirado en otro del que me enamoré por completo. Me topé por primera 
+        vez con ese ejemplo inspirador en
+        Smith, Douglas, Maurice Eggen y Richard St Andre, “A transition to advanced mathematics” (1983).
     </p>
 </historical>
 <p> 
 <me>x^2-7x+53</me>
 </p>
 <p>
-produces a prime number for <em>many</em> values of <m>x</m>. The diligent student will check that for the first 10, 20, 30 
-or even 40 positive integers, when we substitute our number for <m>x</m>, we arrive at a prime number such as
+produce un número primo para <em>muchos</em> valores de <m>x</m>. El estudiante diligente verificará que, con los primeros 10, 20, 30 
+o incluso 40 enteros positivos, al sustituir <m>x</m> por nuestro número llegamos a un número primo, como
 </p>
 <p>
     <me>(4)^2-7(4)+53=41</me>
 </p>
 <p> 
-which is prime! If this hard working student were to check with other numbers like 41, 42, and 43 they would also
-discover prime numbers as the solution. 
+¡que es primo! Si este estudiante tan trabajador probara con otros números, como 41, 42 y 43, también
+descubriría que el resultado es un número primo. 
 </p>
 <p>
-However, this is not a conclusive proof, as it fails for <m>x = 44</m>, where the result is 1681, 
-which is actually a square, that is it factors as <m>41\times 41</m>. </p>
-<p>I know for almost all of you, at least at one time in your life, it is enticing to just try specific examples. 
-    As well, it is undeniable that exploring these examples can, at times, offer valuable insights into 
-mathematical concepts and relationships, it is not sufficient as a proof unless every possible case can be examined.
+Sin embargo, esto no es una demostración concluyente, ya que falla para <m>x = 44</m>, donde el resultado es 1681, 
+que en realidad es un cuadrado; es decir, se factoriza como <m>41\times 41</m>. </p>
+<p>Sé que a casi todos ustedes, al menos alguna vez en la vida, les ha resultado tentador probar solo con ejemplos específicos. 
+    Y aunque es innegable que explorar esos ejemplos puede, a veces, ofrecer ideas valiosas sobre los
+conceptos y las relaciones de las matemáticas, eso no basta como demostración, a menos que se puedan examinar todos los casos posibles.
 </p>
 </section>

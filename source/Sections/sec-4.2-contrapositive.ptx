@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-4-2-contrapositive" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Contrapositive</title>
+<title>Contrapositiva</title>
 <introduction>
     <p>
-        This first example of an indirect proof is quite close to the direct proof. It takes some of
-        our ingenuity from <xref ref="subsec-2-4-2-important-equiv"/> and puts it to work.
+        Este primer ejemplo de demostración indirecta se parece bastante a la demostración directa. Toma parte de
+        nuestro ingenio de la <xref ref="subsec-2-4-2-important-equiv"/> y lo pone a trabajar.
     </p>
 </introduction>
 

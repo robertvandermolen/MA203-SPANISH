@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <!-- we first include a file which contains the docinfo element: -->
+<pretext xml:lang="es-ES" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- primero incluimos un archivo que contiene el elemento docinfo: -->
   <xi:include href="./docinfo.ptx" />
 
   <book xml:id="my-great-book">
-    <title>A Beginning, a Muddle, and an End</title>
-    <subtitle>Proof Anyone can Prove</subtitle>
+    <title>Un comienzo, un enredo y un final</title>
+    <subtitle>La prueba de que cualquiera puede demostrar</subtitle>
 
-    <!-- Include frontmatter -->
+    <!-- Incluir las páginas preliminares -->
     <xi:include href="./frontmatter.ptx" />
 
 
 
 
-    <!-- Include chapters -->
+    <!-- Incluir los capítulos -->
     <xi:include href="./Chapters/ch-00-what-is-a-proof.ptx" />
     <xi:include href="./Chapters/ch-01-intro-to-logic.ptx" />
     <xi:include href="./Chapters/ch-02-how-to-argue.ptx" />
@@ -24,11 +24,11 @@
     <xi:include href="./Chapters/ch-06-pmi.ptx" />
     <xi:include href="./Chapters/ch-07-relations.ptx" />
     
-    <!-- Include index of terms -->
+    <!-- Incluir el índice de términos -->
 
-    <!-- Include appendix of definitions -->
+    <!-- Incluir el apéndice de definiciones -->
 
-    <!-- Include backmatter -->
+    <!-- Incluir las páginas finales -->
     <xi:include href="./backmatter.ptx" />
 
   </book>

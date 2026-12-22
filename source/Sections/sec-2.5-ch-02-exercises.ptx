@@ -1,69 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-3-5-ch-03-exercises" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Exercises</title>
+<title>Ejercicios</title>
     <ol>
     
         <li>
-            <p>Assume that the truth value assignments for each statement are correct.
+            <p>Supón que los valores de verdad asignados a cada enunciado son correctos.
                 <ul>
-                    <li>All math students are smart. (True)</li>
-                    <li>All smart people are goofy. (True)</li>
-                    <li>All smart people are math students. (False)</li>
-                    <li>All math students are silly. (True)</li>
+                    <li>Todos los estudiantes de matemáticas son inteligentes. (Verdadero)</li>
+                    <li>Todas las personas inteligentes son bromistas. (Verdadero)</li>
+                    <li>Todas las personas inteligentes son estudiantes de matemáticas. (Falso)</li>
+                    <li>Todos los estudiantes de matemáticas son bromistas. (Verdadero)</li>
                 </ul>
-                Given these assigned truth values, determine the validity and soundness of each of the following arguments:
+                Con estos valores de verdad asignados, determina la validez y la solidez de cada uno de los siguientes argumentos:
             </p>
             <ol>
                 <li>    
                     <tabular halign="left">
                         <row>
-                            <cell>All math students are smart.</cell>
+                            <cell>Todos los estudiantes de matemáticas son inteligentes.</cell>
                         </row>
                         <row bottom="medium">
-                            <cell>All smart people are silly.</cell>
+                            <cell>Todas las personas inteligentes son bromistas.</cell>
                         </row>
                         <row>
-                            <cell><m>\therefore </m> All math students are silly.</cell>
+                            <cell><m>\therefore </m> Todos los estudiantes de matemáticas son bromistas.</cell>
                         </row>
                   </tabular>
                 </li>
                 <li>    
                     <tabular halign="left">
                         <row>
-                            <cell>All math students are silly.</cell>
+                            <cell>Todos los estudiantes de matemáticas son bromistas.</cell>
                         </row>
                         <row bottom="medium">
-                            <cell>All smart people are silly.</cell>
+                            <cell>Todas las personas inteligentes son bromistas.</cell>
                         </row>
                         <row>
-                            <cell><m>\therefore </m> All math students are smart.</cell>
+                            <cell><m>\therefore </m> Todos los estudiantes de matemáticas son inteligentes.</cell>
                         </row>
                   </tabular>
                 </li>
                 <li>    
                     <tabular halign="left">
                         <row>
-                            <cell>All smart people are math students.</cell>
+                            <cell>Todas las personas inteligentes son estudiantes de matemáticas.</cell>
                         </row>
                         <row bottom="medium">
-                            <cell>All math students are silly.</cell>
+                            <cell>Todos los estudiantes de matemáticas son bromistas.</cell>
                         </row>
                         <row>
-                            <cell><m>\therefore </m> All smart people are silly.</cell>
+                            <cell><m>\therefore </m> Todas las personas inteligentes son bromistas.</cell>
                         </row>
                   </tabular>
                 </li>
                 <li>    
                     <tabular halign="left">
                         <row>
-                            <cell>All smart people are silly.</cell>
+                            <cell>Todas las personas inteligentes son bromistas.</cell>
                         </row>
                         <row bottom="medium">
-                            <cell>All math students are silly.</cell>
+                            <cell>Todos los estudiantes de matemáticas son bromistas.</cell>
                         </row>
                         <row>
-                            <cell><m>\therefore </m> All math students are silly.</cell>
+                            <cell><m>\therefore </m> Todos los estudiantes de matemáticas son bromistas.</cell>
                         </row>
                   </tabular>
                 </li>
@@ -71,75 +71,75 @@
         </li>
         <li>
             <p>
-                Using truth tables show that the remaining arguments are valid in <xref ref="argument-types"/>
+                Usando tablas de verdad, muestra que los argumentos restantes de la <xref ref="argument-types"/> son válidos.
             </p>
         </li>
         <li>
             <p>
-                Use the following as premises
+                Usa lo siguiente como premisas:
             </p>
             <ul>
                 <li>
                     <p>
-                        Consider the following propositions.
+                        Considera las siguientes proposiciones.
                     </p>
                     <ul>
                         <li>
                             <p>
-                                <m>P:\text{ Today is Sunday}</m>
+                                <m>P:\text{ Hoy es domingo}</m>
                             </p>
                         </li>
                         <li>
                             <p>
-                                <m>Q:\text{ I go shopping}</m>
+                                <m>Q:\text{ Voy de compras}</m>
                             </p>
                         </li>
                         <li>
                             <p>
-                                <m>R:\text{ I go shopping at the mall}</m>
+                                <m>R:\text{ Voy de compras al centro comercial}</m>
                             </p>
                         </li>
                         <li>
                             <p>
-                                <m>S:\text{ I go shopping at Micro Center}</m>
+                                <m>S:\text{ Voy de compras a Micro Center}</m>
                             </p>
                         </li>
                         <li>
                             <p>
-                                <m>W:\text{ I will buy a gaming computer}</m>
+                                <m>W:\text{ Compraré una computadora para videojuegos}</m>
                             </p>
                         </li>
                     </ul>
                 </li>
             </ul>
             <p>
-                Next, we will make the following assumptions:
+                Ahora haremos las siguientes suposiciones:
             </p>
             <ol marker="(A)">
                 <li>
                     <p>
-                        I'll go shopping if it is Sunday.
+                        Iré de compras si es domingo.
                     </p>
                 </li>
                 <li>
                     <p>
-                        If I don't go to Micro Center then I will go to the mall.
+                        Si no voy a Micro Center, entonces iré al centro comercial.
                     </p>
                 </li>
                 <li>
                     <p>
-                        I am not going to the mall.
+                        No voy a ir al centro comercial.
                     </p>
                 </li>
                 <li>
                     <p>
-                        I buy a gaming computer whenever I go to Micro Center.
+                        Compro una computadora para videojuegos siempre que voy a Micro Center.
                     </p>
                 </li>
                 </ol>
                 <p>
-                    Using the arguments (and naming when you use them) in <xref ref="argument-types"/>
-                    conclude <m>W</m>.
+                    Usando los argumentos de la <xref ref="argument-types"/> (y nombrándolos cuando los uses),
+                    concluye <m>W</m>.
                 </p>
         </li>
     </ol>

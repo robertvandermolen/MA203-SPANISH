@@ -1,40 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="subsec-4-2-1-what-is-a-direct-proof" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>What is a Direct Proof?</title>
+    <title>¿Qué es una demostración directa?</title>
     
     
 
-    <p>Now without further ado - the direct proof.</p>
+    <p>Ahora, sin más preámbulos: la demostración directa.</p>
 
     <assemblage>
-        <title>Direct Proof of <m>P\implies Q</m></title>
-      <idx><h>direct proof</h><h>steps</h></idx>
+        <title>Demostración directa de <m>P\implies Q</m></title>
+      <idx><h>demostración directa</h><h>pasos</h></idx>
         <p>
-          Assume <m>P</m>
+          Suponemos <m>P</m>
         </p>
         <p>
             <m>\vdots</m>
         </p>
         <p>
-            Therefore <m>Q</m>
+            Por lo tanto, <m>Q</m>
         </p>
         <p>
-            Thus <m>P\implies Q</m>
+            Así, <m>P\implies Q</m>
         </p>
       </assemblage>
     
       <p>
-        Here is where the title of the text becomes clear:
+        Aquí es donde queda claro el título del libro:
       </p>
       <p>
-        <m>{\color{red}{\text{Beginning}}}</m> -- Assume <m>P</m>
+        <m>{\color{red}{\text{Comienzo}}}</m> <mdash/> Suponemos <m>P</m>
       </p>
       <p>
-        <m>{\color{green}{\text{Muddle}}}</m> -- ...
+        <m>{\color{green}{\text{Enredo}}}</m> <mdash/> ...
       </p>
       <p>
-        <m>{\color{blue}{\text{End}}}</m>  -- Therefore <m>Q</m>
+        <m>{\color{blue}{\text{Final}}}</m> <mdash/> Por lo tanto, <m>Q</m>
       </p>
 
 </subsection>

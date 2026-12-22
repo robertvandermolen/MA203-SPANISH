@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-7-8-ch08-exercies" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Exercises</title>
+  <title>Ejercicios</title>
   <p>
     <ol marker="1)">
         <li>
@@ -11,7 +11,7 @@
         </li>
         <li>
             <p>
-                <m>I_B\circ R - R</m> and <m>R\circ I_A = R</m>
+                <m>I_B\circ R = R</m> y <m>R\circ I_A = R</m>
             </p>
         </li>
         <li>
@@ -21,48 +21,43 @@
         </li>
         <li>
             <p>
-                <m>R</m> is a reflexive relation on <m>A</m> if and only if <m>I_A \subset R</m>.
+                <m>R</m> es una relación reflexiva en <m>A</m> si y solo si <m>I_A \subseteq R</m>.
             </p>
         </li>
         <li>
             <p>
-                <m>R</m> is symmetric if and only if <m>R=R^{-1}</m>.
+                <m>R</m> es simétrica si y solo si <m>R=R^{-1}</m>.
             </p>
         </li>
         <li>
             <p>
-                Suppose that <m>R</m> and <m>S</m> are equivalence relations on a set <m>A</m>. Prove that <m>R\cap S</m> is an equivalence relation on <m>A</m>.
+                Demuestra que, si <m>R</m> es una relación simétrica y transitiva en <m>A</m> y el dominio de <m>R</m> es <m>A</m>, entonces <m>R</m> es reflexiva en <m>A</m>.
             </p>
         </li>
         <li>
             <p>
-                Prove that if <m>R</m> is a symmetric, transitive relation on <m>A</m>, and the domain of <m>R</m> is <m>A</m>, then <m>R</m> is reflexive on <m>A</m>.
+                Sea <m>R</m> una relación en el conjunto <m>A</m>. Demuestra que <m>R\cup R^{-1}</m> es simétrica. 
             </p>
         </li>
         <li>
             <p>
-                Let <m>R</m> be a relation on the set <m>A</m>. Prove that <m>R\cup R^{-1}</m> is symmetric. 
+                Si <m>f: A\rightarrow B</m> es sobre <m>B</m> y <m>g: B\rightarrow C</m> es sobre <m>C</m>, entonces <m>g\circ f</m> es sobre <m>C</m>.
             </p>
         </li>
         <li>
             <p>
-                If <m>f: A\rightarrow B</m> is onto <m>B</m> and <m>g: B\rightarrow C</m> is onto <m>C</m>, then <m>g\circ f</m> is onto <m>C</m>.
+                Sean <m>f: A\rightarrow B</m> y <m>g: B\rightarrow C</m>. Si <m>g\circ f</m> es uno a uno, entonces <m>f</m> es uno a uno.
             </p>
         </li>
         <li>
             <p>
-                Let <m>f: A\rightarrow B</m> and <m>g: B\rightarrow C</m>. If <m>g\circ f</m> is one-to-one, then <m>f</m> is one-to-one.
+                Sean <m>F: A\rightarrow B</m> y <m>G: B\rightarrow A</m>. Si <m>F</m> es uno a uno y sobre <m>B</m>, entonces <m>G=F^{-1}</m> si y solo si
+                <m>G\circ F = I_A</m> o <m>F\circ G = I_B</m>.
             </p>
         </li>
         <li>
             <p>
-                Let <m>F: A\rightarrow B</m> and <m>G: B\rightarrow A</m>. If <m>F</m> is one-to-one and onto <m>B</m>, then <m>G=F^{_1}</m> if and only if
-                <m>G\circ F = I_A</m> or <m>F\circ G = I_B</m>.
-            </p>
-        </li>
-        <li>
-            <p>
-                <m>f(C\cup D) - f(C)\cup f(D)</m>
+                <m>f(C\cup D) = f(C)\cup f(D)</m>
             </p>
         </li>
         <li>
@@ -77,7 +72,7 @@
         </li>
         <li>
             <p>
-                Prove that <m>f(a,b)=5a+3b</m> defines a surjective function from <m>\Z\times\Z</m> to <m>\Z</m> but not injective.
+                Demuestra que <m>f(a,b)=5a+3b</m> define una función de <m>\Z\times\Z</m> en <m>\Z</m> que es sobreyectiva, pero no inyectiva.
             </p>
         </li>
     </ol>

@@ -1,54 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-5-1-what-is-a-set" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>What is a Set?</title>
+<title>¿Qué es un conjunto?</title>
 <introduction>
 <p>
-    While set theory has been rigorously defined axiomatically, in this course we choose to only skim the surface using a whole lot 
-    of intuition and the propositional logic that we developed in <xref ref="ch-02-logic"/>. The main object of study in set theory 
-    is the <em>set</em>. Intuitively, a set is a magic bag filled with stuff... or nothing... Georg Cantor, the Russian mathematician 
-    credited as the father of set theory, first defined the set as:
+    Aunque la teoría de conjuntos se ha definido rigurosamente de manera axiomática, en este curso optamos por apenas rozar la superficie, usando muchísima 
+    intuición y la lógica proposicional que desarrollamos en el <xref ref="ch-02-logic"/>. El principal objeto de estudio de la teoría de conjuntos 
+    es el <em>conjunto</em>. Intuitivamente, un conjunto es una bolsa mágica llena de cosas... o de nada... Georg Cantor, el matemático alemán 
+    considerado el padre de la teoría de conjuntos, fue el primero en definir el conjunto, de esta manera:
 </p>
 <p>
-     "A set is a gathering together into a whole of definite, distinct objects of our perception or of our thought—which are called elements of the set."
+     “Un conjunto es la reunión en un todo de objetos definidos y distintos de nuestra percepción o de nuestro pensamiento, los cuales se llaman elementos del conjunto”.
 </p>
 
 <p>
-    We include a much more boring description.
+    Incluimos una descripción mucho más aburrida.
 </p>
 <definition xml:id="def-naive-set">
-    <title>Set</title>
-    <idx><h>set</h></idx>
+    <title>Conjunto</title>
+    <idx><h>conjunto</h></idx>
     <statement>
         <p>
-            A <term>set</term> is a well defined collection of objects. 
+            Un <term>conjunto</term> es una colección bien definida de objetos. 
         </p>
     </statement>
 </definition>
 <definition xml:id="def-element-of-a-set">
-    <title>Element</title>
+    <title>Elemento</title>
     
-    <idx><h>element</h></idx>
-    <idx><h>set</h><h>element</h></idx>
-    <idx><h>member</h></idx>
-    <idx><h>set</h><h>member</h></idx>
+    <idx><h>elemento</h></idx>
+    <idx><h>conjunto</h><h>elemento</h></idx>
+    <idx><h>miembro</h></idx>
+    <idx><h>conjunto</h><h>miembro</h></idx>
     <statement>
         <p>
-            The objects in a set are called <term>elements</term> or <em>members</em>.
+            Los objetos de un conjunto se llaman <term>elementos</term> o <em>miembros</em>.
         </p>
     </statement>
 </definition>
 <p>
-    We will most often denote sets with capital letters like: <m>A</m>, <m>B</m>, <m>C</m>, etc. Furthermore we will denote elements with lowercase letters like <m>a</m>, <m>b</m>, <m>x</m>, etc.
+    La mayoría de las veces denotaremos los conjuntos con letras mayúsculas como <m>A</m>, <m>B</m>, <m>C</m>, etc. Además, denotaremos los elementos con letras minúsculas como <m>a</m>, <m>b</m>, <m>x</m>, etc.
 </p>
 <assemblage>
-    <title><m>\in</m> Notation</title>
+    <title>La notación <m>\in</m></title>
     <p>
-      To indicate that <m>x</m> is an element of a set <m>A</m> we will write:
+      Para indicar que <m>x</m> es un elemento de un conjunto <m>A</m>, escribiremos:
       <me>
         x\in A
       </me>
-      To indicate that <m>x</m> is not an element of a set <m>A</m> we will write:
+      Para indicar que <m>x</m> no es un elemento de un conjunto <m>A</m>, escribiremos:
       <me>
         x\not\in A
       </me>
@@ -56,67 +56,67 @@
     </p>
   </assemblage>
   <p>
-    Membership of a set is a <alert>proposition</alert>, as it is either true or false. 
+    La pertenencia a un conjunto es una <alert>proposición</alert>, pues es verdadera o falsa. 
   </p>
   <p>
-    To define a specific set we can simply list all of its elements. To do so, we encompass the elements we wish to include between braces: <m>\{</m> and <m>\}</m> and separate the elements with a comma.
+    Para definir un conjunto específico, podemos simplemente enumerar todos sus elementos. Para hacerlo, encerramos entre llaves, <m>\{</m> y <m>\}</m>, los elementos que queremos incluir y los separamos con comas.
   </p>
   <example>
     <p>
-        Consider the following set <m>A</m>
+        Considera el siguiente conjunto <m>A</m>
     </p>
     <image source="/images/first_set.jpeg" width="100%"/>
     <p>
-        and note the following example of the membership notation.
+        y observa el siguiente ejemplo de la notación de pertenencia.
     </p>
     <image source="/images/robot.jpeg" width="37%"/>
     <p>
-        You can also indicate the negation of membership
+        También puedes indicar la negación de la pertenencia.
     </p>
     <image source="/images/bob_not_in.jpeg" width="37%"/>
   </example>
   <note>
     <p>
-        A set has no order, and you cannot repeat elements.
+        Un conjunto no tiene orden, y sus elementos no se pueden repetir.
     </p>
   </note>
   <definition xml:id="def-cardinality">
-  <title>Cardinality</title>
+  <title>Cardinalidad</title>
   
   
     <statement>
       <p>
-        For a set <m>A</m> the <term>cardinality</term> or <term>order</term> of <m>A</m> is the number of elements in the set <m>A</m>, denoted as
+        Para un conjunto <m>A</m>, la <term>cardinalidad</term> o el <term>orden</term> de <m>A</m> es el número de elementos del conjunto <m>A</m>, y se denota como
         <me>
           |A|
-        </me>
+        </me>.
       </p>
     </statement>
   </definition>
   <p>
-    In this course we will only mention this concept when the sets are finite, when sets are infinite the cardinality of a set furnishes a beautiful theory, one which we will not dive into in this text but that is quite amazing.
+    En este curso solo mencionaremos este concepto cuando los conjuntos sean finitos. Cuando los conjuntos son infinitos, la cardinalidad da pie a una hermosa teoría en la que no nos adentraremos en este texto, pero que es realmente asombrosa.
   </p>
   <example>
     <p>
-      Consider the following set
+      Considera el siguiente conjunto.
     </p>
     <image source="/images/first_set.jpeg" width="90%"/>
     <p>
-      We see that the number of elements in the set <m>A</m> is 4. Hence, <m>|A|=4</m>.
+      Vemos que el número de elementos del conjunto <m>A</m> es 4. Así, <m>|A|=4</m>.
     </p>
 
     
   </example>
   <p>
-    Sets come in many different shapes and flavors, and throughout your mathematical career you will need to become extremely comfortable with sets. Depending on the discipline, you will either love or hate the following set, but you will never deny that it is perhaps one of the most important sets. 
+    Los conjuntos vienen en muchas formas y sabores distintos y, a lo largo de tu carrera matemática, necesitarás aprender a manejarlos con total soltura. Según la disciplina, amarás u odiarás el siguiente conjunto, pero nunca negarás que es quizás uno de los conjuntos más importantes. 
   </p>
   <definition xml:id="def-empty-set">
-    <title>Empty Set</title>
+    <title>Conjunto vacío</title>
     
-    <idx><h>emptyset</h></idx>
+    <idx><h>conjunto vacío</h></idx>
     <statement>
         <p>
-            We will call the set containing no elements the <term>empty set</term>. We denote the empty set as <m>\emptyset</m>. That is 
+            Al conjunto que no contiene elementos lo llamaremos el <term>conjunto vacío</term>. Denotamos el conjunto vacío como <m>\emptyset</m>. Es decir, 
             <me>
                 \emptyset=\{\}
             </me>
@@ -125,22 +125,22 @@
     </statement>
   </definition>
   <p>
-    There are no elements in <m>\emptyset</m>, therefore <m>|\emptyset|=0</m>. Also, to the the disjoy of all combinatorists, the statement <m>x\in\emptyset</m> is a contradiction (that is, always false).
+    No hay elementos en <m>\emptyset</m>; por lo tanto, <m>|\emptyset|=0</m>. Además, para desdicha de todos los que se dedican a la combinatoria, el enunciado <m>x\in\emptyset</m> es una contradicción (es decir, siempre es falso).
   </p>
   </introduction>
   <subsection xml:id="sec-5-1-1-set-builder" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Set Builder Notation</title>
-<idx><h>set builder notation</h></idx>
+<title>Notación por comprensión</title>
+<idx><h>notación por comprensión</h></idx>
   <p>
-    Membership is the defining characteristic of a set, thus it is helpful to define a set by conditions for membership. One way to do that we call <term>set-builder notation</term>.
+    La pertenencia es la característica que define a un conjunto; por eso, es útil definir un conjunto mediante condiciones de pertenencia. A una manera de hacerlo la llamamos <term>notación por comprensión</term>.
   </p>
   <image source="/images/set-build-p.jpeg" width="100%"/>
   <p>
-    This is our way of defining membership. <m>a\in\{x\text{ }|\text{ }P(x)\}</m> if and only if <m>P(a)</m> is true.
+    Esta es nuestra manera de definir la pertenencia: <m>a\in\{x\text{ }|\text{ }P(x)\}</m> si y solo si <m>P(a)</m> es verdadera.
   </p>
   <example xml:id="ex-set-builder">
     <p>
-        We include some sets defined with set-builder notation.
+        Incluimos algunos conjuntos definidos con la notación por comprensión.
         <ol marker="(A)">
             <li>
                 <p>
@@ -151,7 +151,7 @@
             </li>
             <li>
                 <p>
-                    <m>\{y\in\Z\text{ }|\text{ }y=3a+1 \text{ for some }a\in\Z\}</m>
+                    <m>\{y\in\Z\text{ }|\text{ }y=3a+1 \text{ para algún }a\in\Z\}</m>
                 </p>
             </li>
             <li>
@@ -165,18 +165,18 @@
   </example>
 
     <p>
-      In <xref ref="ex-set-builder"/> (B), we defined the condition with a quantifier, specifically <m>\exists a\in\Z</m>. This is an extremely common use-case in mathematics. I bring this up here to <m>{\color{red}{\text{warn}}}</m> the student that this is perhaps the most common quantifier to be <em>hidden</em>. That is, we would most likely see it presented as:
+      En el <xref ref="ex-set-builder"/> (B), definimos la condición con un cuantificador, específicamente <m>\exists a\in\Z</m>. Este uso es sumamente común en las matemáticas. Lo menciono aquí para <m>{\color{red}{\text{advertirle}}}</m> al estudiante que este es quizás el cuantificador que más a menudo se <em>oculta</em>. Es decir, lo más probable es que lo veamos presentado así:
       <me>
         \{y\in\Z\text{ }|\text{ }y=3a+1,\text{ }a\in\Z\}
       </me>
-      To defend the mathematician who chooses to present it in this manner, we mostly study objects with a well defined and unique multiplication. That is, there is only one unique integer <m>a</m> that satisfies <m>y=3a+1</m> for a given <m>y</m>.
+      En defensa del matemático que opta por presentarlo de esta manera, casi siempre estudiamos objetos con una multiplicación bien definida y única. Es decir, hay un único entero <m>a</m> que satisface <m>y=3a+1</m> para un <m>y</m> dado.
     </p>
     <p>
-      Adding to the possible confusion, yet important to understand, for this <em>same</em> set it is true that 
+      Para aumentar la posible confusión (aunque es importante entenderlo), para este <em>mismo</em> conjunto es cierto que 
       <me>
         \forall k\in\Z\text{ }(3k+1)\in\{y\in\Z\text{ }|\text{ }y=3a+1,\text{ }a\in\Z\}
       </me>
-      that is, by defining a set with an existential condition we are actually defining a universal relationship. To top it off, we often do not even mention the universal relationship and <em>hide</em> the existential one, all for the sake of brevity and the word <em>obvious</em>.
+      Es decir, al definir un conjunto con una condición existencial, en realidad estamos definiendo una relación universal. Para colmo, a menudo ni siquiera mencionamos la relación universal y <em>ocultamos</em> la existencial, todo en aras de la brevedad y de la palabra <em>obvio</em>.
     </p>
     </subsection>
 </section>

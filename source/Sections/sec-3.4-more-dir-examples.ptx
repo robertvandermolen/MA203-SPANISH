@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-4-4-more-dir-examples" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>More Direct Proof Examples</title>
+<title>Más ejemplos de demostraciones directas</title>
 
 <introduction>
 <p>
-    We will give each of these examples a subsection, then further subdivide the sections for their in-depth
-    explanations. 
+    Le daremos a cada uno de estos ejemplos su propia subsección, que luego subdividiremos para dar explicaciones
+    a fondo. 
 </p>
 </introduction>
 
 
-<!--the examples-->
+<!--los ejemplos-->
 <xi:include href="./subsections/subsec-3.4.1-dir-example-two.ptx" />
 <xi:include href="./subsections/subsec-3.4.2-dir-example-three.ptx" />
 <xi:include href="./subsections/subsec-3.4.3-dir-example-four.ptx" />

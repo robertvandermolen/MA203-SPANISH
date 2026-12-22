@@ -1,49 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-6-2-intro-to-pmi" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Introduction to Induction</title>
+  <title>Introducción a la inducción</title>
 <introduction>
-  <p>We begin with a couple of definitions that are fundamental, yet this technique we are building to is so algorithmic I believe students can become extremely proficient at applying mathematical induction with little found here.</p>
+  <p>Comenzamos con un par de definiciones fundamentales; sin embargo, la técnica hacia la que nos encaminamos es tan algorítmica que creo que los estudiantes pueden llegar a dominar por completo la aplicación de la inducción matemática con apenas un poco de lo que se encuentra aquí.</p>
     <definition xml:id="def-successor">
-    <title>Successor</title>
-    <idx><h>successor</h></idx>
+    <title>Sucesor</title>
+    <idx><h>sucesor</h></idx>
       <statement>
         <p>
-          Let <m>n\in\N</m> we call <m>(n+1)\in\N</m> the successor of <m>n</m>.
+          Sea <m>n\in\N</m>. Llamamos a <m>(n+1)\in\N</m> el sucesor de <m>n</m>.
         </p>
       </statement>
     </definition>
 
     <p>
-      In the late 1800's an Italian mathematician Giuseppe Peano developed five axioms which can create all of the basic ordering and arithmetic properties we all know and love of the natural numbers, using an undefined term of <em>successor</em>, our definition of course captures the heart of his construction. Let it be said, Peano did not consider 0 a natural number, but we will forgive him. It is through these axioms which one verifies induction, this is out side the scope of this text but, such a fun exercise for the dedicated reader!
+      A finales del siglo XIX, el matemático italiano Giuseppe Peano desarrolló cinco axiomas a partir de los cuales se pueden crear todas las propiedades básicas de orden y de aritmética de los números naturales que todos conocemos y amamos, usando un término no definido, <em>sucesor</em>; nuestra definición, por supuesto, capta la esencia de su construcción. Que conste que Peano no consideraba que el 0 fuera un número natural, pero se lo perdonaremos. Por medio de estos axiomas se verifica la inducción; esto queda fuera del alcance de este texto, pero ¡qué ejercicio tan divertido para el lector dedicado!
     </p>
     <definition xml:id="def-indcutive-set">
-    <title>Inductive Set</title>
-    <idx><h>inductive set</h></idx>
+    <title>Conjunto inductivo</title>
+    <idx><h>conjunto inductivo</h></idx>
       <statement>
         <p>
-          Let <m>S\subseteq\N</m>, we call <m>S</m> an <term>inductive set</term> if and only if <m>S</m> has the property
+          Sea <m>S\subseteq\N</m>. Llamamos a <m>S</m> un <term>conjunto inductivo</term> si y solo si <m>S</m> tiene la propiedad
           <me>
             n\in S\implies (n+1)\in S
-          </me>
+          </me>.
         </p>
       </statement>
     </definition>
     <p>
-      This says that a set <m>S</m> is an inductive set whenever it contains all of its successors. 
+      Esto dice que un conjunto <m>S</m> es un conjunto inductivo siempre que contenga a todos sus sucesores. 
     </p>
     <p>
-      It is inductive sets that are the underpinning of mathematical induction.
+      Los conjuntos inductivos son el fundamento de la inducción matemática.
     </p>
       <definition xml:id="def-pmi">
-    <title>Principle of Mathematical Induction</title>
-    <idx><h>pmi</h></idx>
-    <idx><h>induction</h></idx>
-    <idx><h>principle of mathematical induction</h></idx>
+    <title>Principio de inducción matemática</title>
+    <idx><h>PIM</h></idx>
+    <idx><h>inducción</h></idx>
+    <idx><h>principio de inducción matemática</h></idx>
     <statement>
   
     <p>
-      Let <m>k\in\N</m>, and let <m>S\subseteq\N</m> with the following properties:
+      Sea <m>k\in\N</m> y sea <m>S\subseteq\N</m> con las siguientes propiedades:
       <ol marker="(i)">
         <li>
           <p>
@@ -52,158 +52,158 @@
         </li>
         <li>
           <p>
-             <m>S</m> is an inductive set
+             <m>S</m> es un conjunto inductivo
           </p>
         </li>
       </ol>
-      Then <m>S</m> contains all natural numbers greater than or equal to <m>k</m>, that is
+      Entonces, <m>S</m> contiene a todos los números naturales mayores o iguales que <m>k</m>, es decir,
       <me>
-        S=\{n\in\N\text{ }|\text{ }n\geq k\}
-      </me>
+        \{n\in\N\text{ }|\text{ }n\geq k\}\subseteq S
+      </me>.
     </p>
     </statement>
   </definition>
   <p>
-    In some texts this is referred to as a <em>generalized</em> version of induction, those people also usually follow in the footsteps of Peano and naively assume 0 is not a natural number, we instead give the following example. 
+    En algunos textos, esto se conoce como una versión <em>generalizada</em> de la inducción; esa gente también suele seguir los pasos de Peano y suponer, ingenuamente, que el 0 no es un número natural. Nosotros, en cambio, damos el siguiente ejemplo. 
   </p>
   <example>
     <p>
-      Let <m>S\subseteq\N</m> and assume that both <m>0\in S</m> and <m>S</m> is an inductive set. By the Principle of Mathematical Induction (PMI) we can conclude that <m>S=\N</m>.
+      Sea <m>S\subseteq\N</m> y supongamos tanto que <m>0\in S</m> como que <m>S</m> es un conjunto inductivo. Por el principio de inducción matemática (PIM), podemos concluir que <m>S=\N</m>.
     </p>
   </example>
   <p>
-    It has now been my experience that students have clocked out at this point in the lecture, no matter how much I have promised them that their algorithmic tendencies will be returning. So let's let the rubber hit the road and actual do some proofs!
+    Según mi experiencia, a estas alturas de la clase los estudiantes ya se han desconectado, por más que les haya prometido que pronto volverán a sus tendencias algorítmicas. Así que ¡manos a la obra: hagamos por fin algunas demostraciones!
   </p>
   <p>
-    The basic idea of PMI is to prove that the truth set, <m>S\subset\N</m>, of a predicate <m>P(x)</m> is equal to an inductive set. Or to hopefully make this sound less like a riddle, 
+    La idea básica del PIM es demostrar que el conjunto de verdad, <m>S\subseteq\N</m>, de un predicado <m>P(x)</m> es igual a un conjunto inductivo. O, con la esperanza de que esto suene menos a adivinanza: 
   </p>
   <assemblage>
-    <title>Proof of <m>\forall m\geq k</m> <m>P(m)</m> Using PMI</title>
-    <idx><h>induction</h><h>proof</h></idx>
-    <idx><h>pmi</h><h>proof</h></idx>
-    <idx><h>principle of mathematical induction</h><h>proof</h></idx>
+    <title>Demostración de <m>\forall m\geq k</m> <m>P(m)</m> usando el PIM</title>
+    <idx><h>inducción</h><h>demostración</h></idx>
+    <idx><h>PIM</h><h>demostración</h></idx>
+    <idx><h>principio de inducción matemática</h><h>demostración</h></idx>
     <p>
-      Proof:
+      Demostración:
       <ol marker="(i)">
         <li>
           <p>
-            <alert>(Base Step)</alert> Show that <m>P(k)</m> is true
+            <alert>(Paso base)</alert> Mostramos que <m>P(k)</m> es verdadera
           </p>
         </li>
         <li>
           <p>
-            <alert>(Induction Assumption)</alert> Assume we can find an <m>n\in\N</m> such that <m>P(n)</m> is true 
+            <alert>(Hipótesis de inducción)</alert> Sea <m>n\in\N</m> arbitrario, con <m>n\geq k</m>, y supongamos que <m>P(n)</m> es verdadera 
           </p>
         </li>
         <li>
           <p>
-            <alert><m>\mathbf{\left(\text{Prove: }P(n+1)\right)}</m></alert> ... thus <m>P(n+1)</m> is true
+            <alert><m>\mathbf{\left(\text{Demostrar: }P(n+1)\right)}</m></alert> ... así, <m>P(n+1)</m> es verdadera
           </p>
         </li>
       </ol>
-      Therefore <m>\forall m\in\N</m> such that <m>m\geq k</m> then <m>P(m)</m> is true.
+      Por lo tanto, <m>\forall m\in\N</m> tal que <m>m\geq k</m>, <m>P(m)</m> es verdadera.
     </p>
   </assemblage>
   <p>
-    Hopefully you can at least start to see the algorithm forming, there are 3 steps, and we take these steps every time!
+    Espero que al menos puedas empezar a ver cómo se va formando el algoritmo: hay 3 pasos, ¡y damos estos pasos todas las veces!
   </p>
   </introduction>
   <subsection xml:id="sec-6-2-3-intro-to-pmi-first-proof" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>First Proof with Induction</title>
+  <title>Primera demostración por inducción</title>
   <introduction>
   <p>
-    For our first example of induction we will use a summation (<xref ref="subsec-6-1-1-sum"/>)
+    En nuestro primer ejemplo de inducción usaremos una sumatoria (<xref ref="subsec-6-1-1-sum"/>).
   </p>
   <p>
-    <alert>Prove:</alert> For any <m>m\in\N</m> with <m>m\geq 1</m>
+    <alert>Demuestra:</alert> Para cualquier <m>m\in\N</m> con <m>m\geq 1</m>,
     <me>
       \sum_{i=1}^m (2i-1)=m^2
-    </me>
+    </me>.
     
   </p>
-  <p>Before we begin this proof we sing a slightly different song for induction (play-along):</p>
-    <p>"What's the <m>{\color{red}{\text{Base Case}}}</m>?"</p> 
+  <p>Antes de comenzar esta demostración, cantamos una canción ligeramente distinta para la inducción (¡canta conmigo!):</p>
+    <p>“¿Cuál es el <m>{\color{red}{\text{caso base}}}</m>?”</p> 
     <answer>
     <p><m>m=1</m></p>
     </answer>
-    <p>"What's the <m>{\color{blue}{P(m)}}</m>?"</p> 
+    <p>“¿Cuál es la <m>{\color{blue}{P(m)}}</m>?”</p> 
     <answer>
     <p><me>
       P(m):\sum_{i=1}^m (2i-1)=m^2
     </me></p>
     </answer>
-    <p>"What're the definitions?" </p>
+    <p>“¿Cuáles son las definiciones?” </p>
     <answer>
-    <p>summation (<xref ref="subsec-6-1-1-sum"/>)!</p>
+    <p>¡La sumatoria (<xref ref="subsec-6-1-1-sum"/>)!</p>
     </answer>
-    <p>"Now, what to do?"</p> 
+    <p>“Y ahora, ¿qué haces tú?”</p> 
     <answer>
-    <p>Principle of Mathematical Induction! (it is the point of the chapter, also we usually just call it <em>induction</em>)</p>
+    <p>¡El principio de inducción matemática! (ese es el punto del capítulo; además, por lo general lo llamamos simplemente <em>inducción</em>)</p>
     </answer>
     
     
     <p></p>
 </introduction>
   <subsection xml:id="sec-6-2-3-1-begin" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title><m>{\color{red}{\text{The Beginning}}}</m></title>
+<title><m>{\color{red}{\text{El comienzo}}}</m></title>
 <p>
-  In <em>Induction</em> we always begin with showing the <m>{\color{red}{\text{base case}}}</m>, in our song we identified the base case as <m>m=1</m>, so for our first step we need to show that <m>P(1)</m> is true
+  En la <em>inducción</em> siempre comenzamos mostrando el <m>{\color{red}{\text{caso base}}}</m>. En nuestra canción identificamos el caso base como <m>m=1</m>, así que, como primer paso, necesitamos mostrar que <m>P(1)</m> es verdadera.
 </p>
 <p>
-  <alert>(i) (Base Case):</alert> 
+  <alert>(i) (Caso base):</alert> 
   <md>
     <mrow>\sum_{i=1}^1(2i-1) \amp=2\cdot(1)-1 </mrow>
     <mrow>\amp = 1 </mrow>
     <mrow> \amp =1^2</mrow>
   </md>
-  hence <m>P(1):\sum_{i=1}^1(2i-1)=1^2</m>,that is we have shown the base case 
+  Así, <m>P(1):\sum_{i=1}^1(2i-1)=1^2</m>; es decir, hemos mostrado el caso base. 
 </p>
 <p>
-  After our base case step we use our most crucial step of them all the induction assumption, this is where we just assume it works for some arbitrary number that is at least the size of our base case. For this example I will name that <em>arbitrary</em> number <m>n</m>.
+  Después del caso base, damos el paso más crucial de todos: la hipótesis de inducción. Aquí es donde simplemente suponemos que funciona para algún número arbitrario que es, por lo menos, tan grande como nuestro caso base. En este ejemplo, a ese número <em>arbitrario</em> lo llamaré <m>n</m>.
 </p>
 <p>
-  <alert>(ii) (Induction Assumption):</alert>
+  <alert>(ii) (Hipótesis de inducción):</alert>
 </p>
 <p>
-  Assume we can find an <m>n\in\N</m> such that 
+  Sea <m>n\in\N</m> arbitrario, con <m>n\geq 1</m>, y supongamos que 
   <me>
     \sum_{i=1}^n (2i-1)=n^2
-  </me>
+  </me>.
   
 </p>
 </subsection>
 
 <subsection xml:id="sec-6-2-3-2-muddle" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title><m>{\color{green}{\text{The Muddle}}}</m></title>
+<title><m>{\color{green}{\text{El enredo}}}</m></title>
 <p>
-  The muddle for an induction always has the same purpose an often is done with a calculation. The purpose of the muddle is to satisfy the last part of an induction proof, the <m>n+1</m> case.
+  El enredo de una inducción siempre tiene el mismo propósito y a menudo se hace con un cálculo. El propósito del enredo es satisfacer la última parte de una demostración por inducción, el caso <m>n+1</m>.
 </p>
 <p>
-  <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n+1)\right)}</m></alert>
+  <alert>(iii) <m>\mathbf{\left(\text{Demostrar: }P(n+1)\right)}</m></alert>
 </p>
 <p>
-  Now we (use the student's favorite word...) <em>calculate</em>
+  Ahora (usemos la palabra favorita del estudiante...) <em>calculamos</em>:
   <md>
-    <mrow>\sum_{i=1}^{n+1} (2i-1)\amp=\left(\sum_{i=1}^{n}(2i-1)\right)+(2(n+1)-1) \amp\text{(peel off)}</mrow>
-    <mrow> \amp =n^2+(2(n+1)-1) \amp \text{(induction assumption!)}</mrow>
+    <mrow>\sum_{i=1}^{n+1} (2i-1)\amp=\left(\sum_{i=1}^{n}(2i-1)\right)+(2(n+1)-1) \amp\text{(desprendemos)}</mrow>
+    <mrow> \amp =n^2+(2(n+1)-1) \amp \text{(¡hipótesis de inducción!)}</mrow>
     <mrow> \amp = n^2+2n+2-1\amp</mrow>
     <mrow> \amp =n^2+2n+1\amp </mrow>
-    <mrow> \amp =(n+1)^2\amp\text{(factoring)}</mrow>
+    <mrow> \amp =(n+1)^2\amp\text{(factorizamos)}</mrow>
   </md>
 </p>
 </subsection>
 
 <subsection xml:id="sec-6-2-3-3-end" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title><m>{\color{blue}{\text{The End}}}</m></title>
+<title><m>{\color{blue}{\text{El final}}}</m></title>
 <p>
-  Using <em>Induction</em> the muddle should have always endend with a calculation which showed our desired result. In this example we have shown
+  Al usar <em>inducción</em>, el enredo siempre debe haber terminado con un cálculo que muestre el resultado deseado. En este ejemplo hemos mostrado
   <me>
     P(n+1): \sum_{i=1}^{n+1} (2i-1)=(n+1)^2
-  </me>
-  therefore by proof by induction we have shown for any <m>m\in\N</m> with <m>n\geq 1</m> that
+  </me>.
+  Por lo tanto, mediante una demostración por inducción, hemos mostrado que, para cualquier <m>m\in\N</m> con <m>m\geq 1</m>,
   <me>
     \sum_{i=1}^{m} (2i-1)=m^2
-  </me>
+  </me>.
   
 </p>
 <p>

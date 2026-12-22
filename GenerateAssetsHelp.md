@@ -1,7 +1,7 @@
-# Help for LaTeX-based builds (PDF) and Generating Assets in PreTeXt-Codespace
+# Ayuda para generar el PDF (con LaTeX) y los recursos en PreTeXt-Codespace
 
-There are three docker images available trading off between size and functionality.  If you find that the default "small" image leads to compilation errors when building LaTeX or when generating some assets, switch to the "full" tag.  If you only build web targets and don't have any latex-image assets to generate, you can use the "lite" tag to save more space.
+Hay tres imágenes de Docker disponibles, según prefieras un tamaño menor o más funciones.  Si ves que la imagen predeterminada, "small", causa errores de compilación al procesar LaTeX o al generar algunos recursos, cambia a la etiqueta "full".  Si solo generas la versión web y no tienes recursos de tipo latex-image, puedes usar la etiqueta "lite" para ahorrar más espacio.
 
-To change the docker image, open the file `.devcontainer/devcontainer.json`, comment out the line starting with `"image":` and uncomment the appropriate alternative line below that.
+Para cambiar la imagen de Docker, abre el archivo `.devcontainer/devcontainer.json`, convierte en comentario la línea que comienza con `"image":` y quítale la marca de comentario a la línea alternativa que corresponda, más abajo.
 
-Once you save the `devcontainer.json` file, VS Code should offer to rebuild your container.  You can also force a rebuild using the command pallet or clicking the "Codespaces" button in the bottom status bar.
+Una vez que guardes el archivo `devcontainer.json`, VS Code debería ofrecerte reconstruir tu contenedor.  También puedes forzar la reconstrucción desde la paleta de comandos o haciendo clic en el botón "Codespaces" de la barra de estado inferior.

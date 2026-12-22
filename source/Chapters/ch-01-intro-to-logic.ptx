@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <chapter xml:id="ch-02-logic" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Introduction to Logic</title>
+  <title>Introducción a la lógica</title>
 
   <introduction>
-    <p>In this chapter we will see the foundation of proofs, namely propositional logic. Logic has become so
-      prevalent in an invisible way as it is the underlying language of the technology that has began running our lives. 
+    <p>En este capítulo veremos el fundamento de las demostraciones: la lógica proposicional. La lógica se ha vuelto
+      omnipresente de una manera invisible, pues es el lenguaje que subyace a la tecnología que ha comenzado a dirigir nuestras vidas. 
     </p>
     <p>
-      In more of a historical context logic was the primary tool for the original philosophers and debaters. The study
-      of propositional logic teaches you how to argue! It is in simpliest terms the study of truth.
+      En un contexto más histórico, la lógica fue la herramienta principal de los primeros filósofos y polemistas. ¡El estudio
+      de la lógica proposicional te enseña a argumentar! Es, en los términos más sencillos, el estudio de la verdad.
     </p>
     <p>
-      With that said, in propositional logic we have only 2 options: 
+      Dicho esto, en la lógica proposicional solo tenemos 2 opciones: 
     </p>
     <p>
-      <alert>True</alert> or <alert>False</alert> 
+      <alert>Verdadero</alert> o <alert>Falso</alert> 
     </p>
     <p>
-      The quintessential <alert>1</alert> or <alert>0</alert> of computers.
+      El clásico <alert>1</alert> o <alert>0</alert> de las computadoras.
     </p>
   <note>
     <p>
-      This chapter is quite verbose and the student has time early on in the course to find great algrorithms like truth tables, but these quick and low hanging algorithms have the danger of distracting the student from actually learning this bedrock portion of proofs, and treating this like their calculus class where they only <em>listen</em> when an example of algorithm is put on the jukebox. 
+      Este capítulo es bastante extenso y, como es el principio del curso, el estudiante tiene tiempo para encontrar algoritmos estupendos, como las tablas de verdad. Pero estos algoritmos rápidos y fáciles de alcanzar tienen un peligro: pueden distraerlo de aprender de verdad esta parte, que es la base de las demostraciones, y llevarlo a tratarla como su clase de cálculo, en la que solo <em>escucha</em> cuando en la rocola ponen un ejemplo de algoritmo. 
     </p>
   </note>
   </introduction>
 
   
 
-  <!-- include sections -->
+  <!-- incluir las secciones -->
   <xi:include href="../Sections/sec-1.1-propositons-and-connectives.ptx" />
   <xi:include href="../Sections/sec-1.2-conditionals.ptx"/>
   <xi:include href="../Sections/sec-1.3-truth-tables.ptx" />

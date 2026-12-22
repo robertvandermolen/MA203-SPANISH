@@ -1,44 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-7-7-bijections" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Bijections</title>
+  <title>Biyecciones</title>
   <p>
-    The concept of something being the same as something else is ubiquitous in mathematics. In this course we have already seen that equals is not as easy as it may of first seemed when dealing with sets. The bijection is how we go about in our combinatorics, algebra, and many other classes to show two objects we are studying are the <em>same</em>.
+    La idea de que algo sea lo mismo que otra cosa es omnipresente en las matemáticas. En este curso ya hemos visto que la igualdad no es tan sencilla como pudo parecer al principio cuando se trata de conjuntos. La biyección es la herramienta que usamos en combinatoria, en álgebra y en muchas otras clases para mostrar que dos objetos que estamos estudiando son <em>lo mismo</em>.
   </p>
   <definition xml:id="def-surjection">
-    <title>Surjection</title>
-    <idx><h>surjecction</h></idx>
-    <idx><h>function</h><h>surjection</h></idx>
-    <idx><h>onto</h></idx>
-    <idx><h>function</h><h>onto</h></idx>
+    <title>Sobreyección</title>
+    <idx><h>sobreyección</h></idx>
+    <idx><h>función</h><h>sobreyección</h></idx>
+    <idx><h>sobre</h></idx>
+    <idx><h>función</h><h>sobre</h></idx>
     <statement>
       <p>
-        A function <m>f:A \rightarrow B</m> is <term>onto</term> <m>B</m>, or is a <term>surjection</term> means
-        <me>\text{Rng}(f)=B</me>. When <m>f</m> is a surjection, we write <me>f:A \twoheadrightarrow B</me> or 
-        <me>f: A \overset{\text{onto}}{\rightarrow} B</me>.
+        Que una función <m>f:A \rightarrow B</m> sea <term>sobre</term> <m>B</m>, o que sea una <term>sobreyección</term>, significa que
+        <me>\text{Rng}(f)=B</me>. Cuando <m>f</m> es una sobreyección, escribimos <me>f:A \twoheadrightarrow B</me> o 
+        <me>f: A \overset{\text{sobre}}{\rightarrow} B</me>.
       </p>
     </statement>
   </definition>
   <note>
     <p>
-      To actually prove using this definition it is helpful to eliminate the need to reference the definition of range. Thus we will most often use the definition that a function <m>f:A\rightarrow B</m> is a surjection <em>means</em>
+      Para hacer demostraciones con esta definición, conviene eliminar la necesidad de recurrir a la definición de rango. Por eso, la mayoría de las veces usaremos la siguiente definición: que una función <m>f:A\rightarrow B</m> sea una sobreyección <em>significa</em> que
       <me>
-        \forall b\in B\text{ }\exists a\in A\text{ so that }f(a)=b
+        \forall b\in B\text{ }\exists a\in A\text{ tal que }f(a)=b
       </me>
       
     </p>
   </note>
   <example>
     <p>
-      A function that is surjective just needs to hit every element in the codomain. Consider the two sets 
+      Una función sobreyectiva solo tiene que alcanzar todos los elementos del codominio. Considera los dos conjuntos 
       <me>
         A=\{1,2,3,4,5\}
       </me>
-      and 
+      y 
       <me>
-        B=\{a,b,c,d,e\}
+        B=\{a,b,c,d\}
       </me>
-     and consider the function <m>f:A\rightarrow B</m> defined as
+     y considera la función <m>f:A\rightarrow B</m> definida como
     </p>
     <image source="/images/surj_egg.jpeg" width="75%"/>
 
@@ -46,73 +46,73 @@
  
   <example xml:id="ex-surj-numbers">
     <p>
-      Consider the function <m>f:\Z\times\Z\rightarrow\Z</m> from <xref ref="ex-is-a-function"/> defined as 
+      Considera la función <m>f:\Z\times\Z\rightarrow\Z</m> del <xref ref="ex-is-a-function"/>, definida como 
       <me>
         f(a,b)=3a+2b
       </me>
-      <alert>Prove:</alert> <m>f</m> is surjective
+      <alert>Demuestra:</alert> <m>f</m> es sobreyectiva.
     </p>
     <p>
       <proof>
         <p>
-          The definition of surjective involves an equality of sets, so we break our proof into two parts.
+          La definición de función sobreyectiva conlleva una igualdad de conjuntos, así que dividimos nuestra demostración en dos partes.
         </p>
         <p>
-          <m>\mathbf{\text{Proof of }\text{Rng}(f)\subseteq\Z}</m>
+          <m>\mathbf{\text{Demostración de }\text{Rng}(f)\subseteq\Z}</m>
         </p>
         <p>
-          Let <m>c\in\text{Rng}(f)</m> by definition of range we can find an <m>(a,b)\in\Z\times\Z</m> such that <m>f(a,b)=c</m>, yet by definition of <m>f</m> we have that <m>f(a,b)=3a+2b</m>, since both <m>a</m> and <m>b</m> are integers we can conclude that <m>3a+2b</m> is an integer and thus <m>c\in\Z</m> as desired.
+          Sea <m>c\in\text{Rng}(f)</m>. Por la definición de rango, podemos encontrar un <m>(a,b)\in\Z\times\Z</m> tal que <m>f(a,b)=c</m>; pero, por la definición de <m>f</m>, tenemos que <m>f(a,b)=3a+2b</m>. Como tanto <m>a</m> como <m>b</m> son enteros, podemos concluir que <m>3a+2b</m> es un entero y, así, <m>c\in\Z</m>, como queríamos.
         </p>
         <p>
-          <m>\mathbf{\text{Proof of }\text{Rng}(f)\supseteq\Z}</m>
+          <m>\mathbf{\text{Demostración de }\text{Rng}(f)\supseteq\Z}</m>
         </p>
         <p>
-          Let <m>z\in\Z</m>, by <xref ref="prop-div-algo"/> we can find two integers <m>q</m> and <m>r</m> such that <m>0\leq r\lt 3</m> such that <m>q=3z+r</m>. Since <m>0\leq r\lt 3</m> we have that <m>r=0</m> or <m>r=1</m> or <m>r=2</m>, splitting our proof into 3 cases
+          Sea <m>z\in\Z</m>. Por la <xref ref="prop-div-algo"/>, podemos encontrar dos enteros <m>q</m> y <m>r</m>, con <m>0\leq r\lt 3</m>, tales que <m>z=3q+r</m>. Como <m>0\leq r\lt 3</m>, tenemos que <m>r=0</m>, <m>r=1</m> o <m>r=2</m>, lo cual divide nuestra demostración en 3 casos.
         </p>
         <p>
-          <alert>Case 1:</alert> Assume <m>r=0</m>
+          <alert>Caso 1:</alert> Supongamos que <m>r=0</m>.
         </p>
         <p>
-          In this case since <m>q\in\Z</m> and 0 is also an integer we have that <m>z=3q+2\cdot0</m> hence <m>f(q,0)=z</m> and thus <m>z\in\text{Rng}(f)</m> as desired.
+          En este caso, como <m>q\in\Z</m> y 0 también es un entero, tenemos que <m>z=3q+2\cdot0</m>; así, <m>f(q,0)=z</m> y, por lo tanto, <m>z\in\text{Rng}(f)</m>, como queríamos.
         </p>
         <p>
-          <alert>Case 2:</alert> Assume <m>r=1</m>
+          <alert>Caso 2:</alert> Supongamos que <m>r=1</m>.
         </p>
         <p>
-          For this case note that <m>r=1=3-2</m> hence <m>q+1</m> and -1 are integers we have that <m>z=3q+3-2=3(q+1)+(-1)\cdot 2</m> hence <m>f(q+1,-1)=z</m> thus <m>z\in\text{Rng}(f)</m> as desired.
+          Para este caso, observa que <m>r=1=3-2</m>. Como <m>q+1</m> y -1 son enteros, tenemos que <m>z=3q+3-2=3(q+1)+(-1)\cdot 2</m>; así, <m>f(q+1,-1)=z</m> y, por lo tanto, <m>z\in\text{Rng}(f)</m>, como queríamos.
         </p>
         <p>
-          <alert>Case 3:</alert> Assume <m>r=2</m>
+          <alert>Caso 3:</alert> Supongamos que <m>r=2</m>.
         </p>
         <p>
-          In this case since <m>q</m> and 1 are integers we have that <m>z=3q+2</m> hence <m>f(q,1)=z</m>, therefore <m>z\in\text{Rng}(f)</m> as desired.
+          En este caso, como <m>q</m> y 1 son enteros, tenemos que <m>z=3q+2</m>; así, <m>f(q,1)=z</m> y, por lo tanto, <m>z\in\text{Rng}(f)</m>, como queríamos.
         </p>
         <p>
-          Because we have shown no matter what <m>r</m> is that <m>z\in\text{Rng}(f)</m> we can conclude that <m>z\in\text{Rng}(f)</m>
+          Como hemos mostrado que, sin importar cuál sea <m>r</m>, <m>z\in\text{Rng}(f)</m>, podemos concluir que <m>z\in\text{Rng}(f)</m>.
         </p>
         <p>
-          Since we have shown both <m>\text{Rng}(f)\subseteq\Z</m> and <m>\text{Rng}(f)\supseteq\Z</m> we can conclude <m>\text{Rng}(f)=\Z</m>, therefore we have shown that <m>f</m> is surjective.
+          Como hemos mostrado tanto que <m>\text{Rng}(f)\subseteq\Z</m> como que <m>\text{Rng}(f)\supseteq\Z</m>, podemos concluir que <m>\text{Rng}(f)=\Z</m>; por lo tanto, hemos mostrado que <m>f</m> es sobreyectiva.
         </p>
       </proof>
     </p>
   </example>
   <p>
-    Before we jump into our next example, lets shed a little light on composing functions.
+    Antes de pasar a nuestro próximo ejemplo, arrojemos un poco de luz sobre la composición de funciones.
   </p>
   <assemblage>
-    <title>Composing Functions</title>
+    <title>Composición de funciones</title>
     <p>
-      Once again functions are just relations, thus we have already defined how to compose them. 
+      Una vez más, las funciones son simplemente relaciones, así que ya hemos definido cómo componerlas. 
     </p> 
     <p> 
-      For example considering three sets <m>A</m>, <m>B</m>, and <m>C</m> and two functions <m>f:A\rightarrow B</m> and <m>g:B\rightarrow C</m> we can then consider the composition <me>g\circ f:A\rightarrow C</me>. 
+      Por ejemplo, si consideramos tres conjuntos <m>A</m>, <m>B</m> y <m>C</m> y dos funciones <m>f:A\rightarrow B</m> y <m>g:B\rightarrow C</m>, podemos entonces considerar la composición <me>g\circ f:A\rightarrow C</me>. 
       </p>
       <p>
-      When we were dealing with relations we would have taken a pair <m>(a,c)\in g\circ f</m> to only be a member of <m>g\circ f</m> when we could find an element <m>b\in B</m> such that <m>(a,b)\in f</m> and <m>(b,c)\in g</m>, with a function this element is self evident, it is <m>f(a)</m> since <me>(a,b)\in f</me> means <me>f(a)=b</me>. 
-      Furthermore, since <m>\text{Dom}(f)=A</m> we know we have such a <m>b</m> (another reason that the notation <m>f(a)</m> even makes sense). 
+      Cuando trabajábamos con relaciones, un par <m>(a,c)\in g\circ f</m> solo podía ser miembro de <m>g\circ f</m> cuando podíamos encontrar un elemento <m>b\in B</m> tal que <m>(a,b)\in f</m> y <m>(b,c)\in g</m>. Con una función, este elemento es evidente: es <m>f(a)</m>, pues <me>(a,b)\in f</me> significa <me>f(a)=b</me>. 
+      Además, como <m>\text{Dom}(f)=A</m>, sabemos que existe tal <m>b</m> (otra razón por la que la notación <m>f(a)</m> tiene sentido). 
       </p>
       <p>
-      That is we interpret the composition of functions as 
+      Es decir, interpretamos la composición de funciones como 
       <me>
         g\circ f(x)=g(f(x))
       </me>
@@ -121,109 +121,109 @@
   </assemblage>
   <example>
     <p>
-      Let <m>f:A\rightarrow B</m> and <m>g:B\rightarrow C</m> be functions. 
+      Sean <m>f:A\rightarrow B</m> y <m>g:B\rightarrow C</m> funciones. 
     </p>
     <p>
-      <alert>Prove:</alert> If <m>g\circ f</m> is surjective then <m>g</m> is surjective
+      <alert>Demuestra:</alert> Si <m>g\circ f</m> es sobreyectiva, entonces <m>g</m> es sobreyectiva.
     </p>
     <p>
       <proof>
         <p>
-          Assume that <m>g\circ f</m> is surjective. To prove that <m>g</m> is surjective we need to show an equality of sets, so break it into the usual parts.
+          Supongamos que <m>g\circ f</m> es sobreyectiva. Para demostrar que <m>g</m> es sobreyectiva, necesitamos mostrar una igualdad de conjuntos, así que la dividimos en las partes de costumbre.
         </p>
         <p>
-          <m>\mathbf{\text{Proof of }\text{Rng}(g)\subseteq C}</m>
+          <m>\mathbf{\text{Demostración de }\text{Rng}(g)\subseteq C}</m>
         </p>
         <p>
-          Let <m>y\in\text{Rng}(g)</m> by definition of range we can find an <m>x\in B</m> such that <m>g(x)=y</m> hence by definition of <m>g</m> we have that <m>g(x)\in C</m> as desired. 
+          Sea <m>y\in\text{Rng}(g)</m>. Por la definición de rango, podemos encontrar un <m>x\in B</m> tal que <m>g(x)=y</m>; así, por la definición de <m>g</m>, tenemos que <m>g(x)\in C</m>, como queríamos. 
         </p>
         <p>
-          <m>\mathbf{\text{Proof of }\text{Rng}(g)\supseteq C}</m>
+          <m>\mathbf{\text{Demostración de }\text{Rng}(g)\supseteq C}</m>
         </p>
         <p>
-          Let <m>c\in C</m>, since we have assumed that <m>g\circ f</m> is surjective, in particular <m>C\subseteq\text{Rng}(g\circ f)</m> we have that <m>c\in\text{Rng}(g\circ f)</m> thus by definition of range we can find a <m>a\in A</m> such that <m>g\circ f(a)=c</m>, that is <m>g(f(a))=c</m>, and by definition of <m>f</m> we have that <m>f(a)\in B</m>, hence we have that <m>c\in\text{Rng}(g)</m>. 
+          Sea <m>c\in C</m>. Como hemos supuesto que <m>g\circ f</m> es sobreyectiva, en particular <m>C\subseteq\text{Rng}(g\circ f)</m>, por lo que tenemos que <m>c\in\text{Rng}(g\circ f)</m>. Así, por la definición de rango, podemos encontrar un <m>a\in A</m> tal que <m>g\circ f(a)=c</m>, es decir, <m>g(f(a))=c</m>. Por la definición de <m>f</m>, tenemos que <m>f(a)\in B</m>; por lo tanto, tenemos que <m>c\in\text{Rng}(g)</m>. 
         </p>
         <p>
-          Since we have shown both <m>\text{Rng}(g)\subseteq C</m> and <m>\text{Rng}(g)\supseteq C</m> we can conclude that <m>\text{Rng}(g)= C</m>, hence we have shown that <m>g</m> is surjective.
+          Como hemos mostrado tanto que <m>\text{Rng}(g)\subseteq C</m> como que <m>\text{Rng}(g)\supseteq C</m>, podemos concluir que <m>\text{Rng}(g)= C</m>; así, hemos mostrado que <m>g</m> es sobreyectiva.
         </p>
       </proof>
     </p>
   </example>
 
   <definition xml:id="def-injection">
-    <title>Injection</title>
-    <idx><h>injection</h></idx>
-    <idx><h>function</h><h>injection</h></idx>
-    <idx><h>function</h><h>one-to-one</h></idx>
-    <idx><h>one-to-one</h></idx>
+    <title>Inyección</title>
+    <idx><h>inyección</h></idx>
+    <idx><h>función</h><h>inyección</h></idx>
+    <idx><h>función</h><h>uno a uno</h></idx>
+    <idx><h>uno a uno</h></idx>
     <statement>
       <p>
-        A function <m>f:A \rightarrow B</m> is <term>one-to-one</term>, or is an <term>injection</term>, means
+        Que una función <m>f:A \rightarrow B</m> sea <term>uno a uno</term>, o que sea una <term>inyección</term>, significa que,
        </p>
        <p> 
-        whenever <m>f(x)=f(y)</m>
-        then <m>x=y</m>. 
+        siempre que <m>f(x)=f(y)</m>,
+        se cumple que <m>x=y</m>. 
       </p>
       <p>
-        We write this as <me>f:A \hookrightarrow B</me>, or <me>f: A \overset{\text{1-1}}{\rightarrow} B</me>.
+        Esto lo escribimos como <me>f:A \hookrightarrow B</me> o <me>f: A \overset{\text{1-1}}{\rightarrow} B</me>.
       </p>
     </statement>
   </definition>
   <example>
     <p>
-      A function that is injective just needs that no two inputs hit the same output. Consider, again, the two sets 
+      Una función inyectiva solo necesita que no haya dos entradas distintas que lleguen a la misma salida. Considera, de nuevo, los dos conjuntos 
       <me>
         A=\{1,2,3,4\}
       </me>
-      and 
+      y 
       <me>
         B=\{a,b,c,d,e\}
       </me>
-     and consider this time the function <m>f:A\rightarrow B</m> defined as
+     y considera esta vez la función <m>f:A\rightarrow B</m> definida como
     </p>
     <image source="/images/inj_egg_new.jpeg" width="75%"/>
 
   </example>
   <example>
     <p>
-      Consider the function <m>f:\Z\rightarrow\Z</m> defined for any <m>a\in\Z</m> as 
+      Considera la función <m>f:\Z\rightarrow\Z</m> definida, para cualquier <m>a\in\Z</m>, como 
       <me>
         f(a)=a+5
       </me>
-      <alert>Prove:</alert> <m>f</m> is an injective function.
+      <alert>Demuestra:</alert> <m>f</m> es una función inyectiva.
     </p>
      <p>
     <proof>
       <p>
-        We leave the task of proving that <m>f</m> is indeed a function to the reader, and we prove that <m>f</m> is injective.
+        Dejamos al lector la tarea de demostrar que <m>f</m> es, en efecto, una función, y demostramos que <m>f</m> es inyectiva.
       </p>
       <p>
-        Let <m>x\in\Z</m> and <m>y\in\Z</m> such that <m>f(x)=f(y)</m> by definition of <m>f</m> this means <m>x+5=y+5</m>, subtracting five on both sides of the equation gives us <m>x=y</m> as desired.
+        Sean <m>x\in\Z</m> e <m>y\in\Z</m> tales que <m>f(x)=f(y)</m>. Por la definición de <m>f</m>, esto significa que <m>x+5=y+5</m>. Al restar cinco en ambos lados de la ecuación, obtenemos <m>x=y</m>, como queríamos.
       </p>
     </proof>
   </p>
   </example>
 
  <p>
-  Notice that the function from <xref ref="ex-surj-numbers"/> is <alert>not</alert> one-to-one since <m>6=f(2,0)=f(0,3)</m> yet <m>(2,0)\neq(0,3)</m>.
+  Observa que la función del <xref ref="ex-surj-numbers"/> <alert>no</alert> es uno a uno, pues <m>6=f(2,0)=f(0,3)</m>, pero <m>(2,0)\neq(0,3)</m>.
  </p>
   
   <example>
     <p>
-    <alert>Prove:</alert> If <m>f: A \rightarrow B</m> is one-to-one and <m>g: B \rightarrow C</m> is one-to-one, then 
-    <m>g\circ f</m> is one-to-one.
+    <alert>Demuestra:</alert> Si <m>f: A \rightarrow B</m> es uno a uno y <m>g: B \rightarrow C</m> es uno a uno, entonces 
+    <m>g\circ f</m> es uno a uno.
   </p>
 
   <proof>
     <p>
-      Assume <m>f: A \hookrightarrow B</m> and <m>g: B \hookrightarrow C</m>. Let <m>x\in A</m> and <m>y\in A</m> such that 
+      Supongamos que <m>f: A \hookrightarrow B</m> y <m>g: B \hookrightarrow C</m>. Sean <m>x\in A</m> e <m>y\in A</m> tales que 
       <m>g\circ f(x) = g\circ f(y)</m>.
     </p>
     <p>
-      By definition of function we can have that <m>f(x)\in B</m> <m>f(y)\in B</m>.
+      Por la definición de función, tenemos que <m>f(x)\in B</m> y <m>f(y)\in B</m>.
     </p>
     <p>
-      By assumption that <m>g\circ f(x) = g\circ f(y)</m>, that is <m>g(f(x)) = g(f(y))</m>. By our assumption that <m>g</m> is one-to-one, <m>f(x)=f(y)</m>. Thus, by our assumption that <m>f</m> is one-to-one, <m>x=y</m>. Hence <m>f\circ g</m> is one-to-one
+      Por nuestra suposición, <m>g\circ f(x) = g\circ f(y)</m>, es decir, <m>g(f(x)) = g(f(y))</m>. Como supusimos que <m>g</m> es uno a uno, <m>f(x)=f(y)</m>. Entonces, como supusimos que <m>f</m> es uno a uno, <m>x=y</m>. Por lo tanto, <m>g\circ f</m> es uno a uno.
     </p>
   </proof>
   </example>
@@ -231,126 +231,126 @@
   <proposition xml:id="prop-inverse">
     <statement>
       <p>
-        <m>f^{-1}</m> is a function from Rng(<m>f</m>) to <m>A</m> if and only if <m>f</m> is one-to-one.
+        Sea <m>f: A \rightarrow B</m> una función. Entonces, <m>f^{-1}</m> es una función de Rng(<m>f</m>) en <m>A</m> si y solo si <m>f</m> es uno a uno.
       </p>
     </statement>
   </proposition>
 
   <proof>
-    <title>Proof of <xref ref="prop-inverse"/></title>
+    <title>Demostración de la <xref ref="prop-inverse"/></title>
     <p>
-      As we are to prove a biconditional we will split the proof into two parts.
+      Como vamos a demostrar un bicondicional, dividiremos la demostración en dos partes.
     </p>
     
     <p>
-     <m>\mathbf{\text{Proof of }f \text{ is one-to-one } \implies f^{-1}: \text{Rng}(f)\rightarrow A}</m>
+     <m>\mathbf{\text{Demostración de }f \text{ es uno a uno } \implies f^{-1}: \text{Rng}(f)\rightarrow A}</m>
     </p>
     <p>
-      Assume <m>f</m> is one-to-one. We have defined the inverse of a relation in <xref ref="def-inverse"/>, so what we want to show is that <m>f^{-1}</m> is a function. To show a relation is a function we need to show that it satisfies both conditions to being a function.
+      Supongamos que <m>f</m> es uno a uno. Ya definimos la inversa de una relación en la <xref ref="def-inverse"/>, así que lo que queremos mostrar es que <m>f^{-1}</m> es una función. Para mostrar que una relación es una función, necesitamos mostrar que satisface las dos condiciones para ser una función.
     </p> 
     <p>
-      <alert>Proof of Condition (i):</alert>
+      <alert>Demostración de la condición (i):</alert>
     </p>
     <p>
-      This first condition <xref ref="def-function"/> is the equality of sets, namely <m>\text{Dom}(f^{-1})=\text{Rng}(f)</m> this was proven in <xref ref="prop-dom-inverse"/>.
+      Esta primera condición (<xref ref="def-function"/>) es una igualdad de conjuntos, a saber, <m>\text{Dom}(f^{-1})=\text{Rng}(f)</m>, la cual se demostró en la <xref ref="prop-dom-inverse"/>.
     </p>
     <p>
-      <alert>Proof of Condition (ii)</alert>
+      <alert>Demostración de la condición (ii):</alert>
     </p>
     <p>
-      Let <m>x \in B</m>, <m>y\in A</m> and <m>z \in A</m> such that <m>f^{-1}(x)=y</m> and <m>f^{-1}(x)=z</m>. By definition of inverse, <m>f(y)=x</m>
-      and <m>f(z)=x</m>. Thus, by our assumption, <m>y=z</m> as desired.
+      Sean <m>x \in B</m>, <m>y\in A</m> y <m>z \in A</m> tales que <m>f^{-1}(x)=y</m> y <m>f^{-1}(x)=z</m>. Por la definición de inversa, <m>f(y)=x</m>
+      y <m>f(z)=x</m>. Así, por nuestra suposición, <m>y=z</m>, como queríamos.
     </p>
     
     <p>
-     <m>\mathbf{\text{Proof of } f^{-1}: \text{Rng}(f)\rightarrow A\implies f \text{ is one-to-one }}</m>
+     <m>\mathbf{\text{Demostración de } f^{-1}: \text{Rng}(f)\rightarrow A\implies f \text{ es uno a uno }}</m>
     </p>
     <p>
-      Let <m>x\in A</m> and <m>y \in A</m> such that <m>f(x)=f(y)</m>. Name this element <m>w=f(x)=f(y)</m>. By definition of inverse, <m>f^{-1}(w)=x</m>
-      and <m>f^{-1}(w)=y</m>. Thus, by our assumption that <m>f^{-1}</m> is a function by condition (i) of being a function we have, <m>x=y</m> as desired.
+      Sean <m>x\in A</m> e <m>y \in A</m> tales que <m>f(x)=f(y)</m>. Llamemos a este elemento <m>w=f(x)=f(y)</m>. Por la definición de inversa, <m>f^{-1}(w)=x</m>
+      y <m>f^{-1}(w)=y</m>. Así, por nuestra suposición de que <m>f^{-1}</m> es una función, por la condición (ii) para ser una función, tenemos que <m>x=y</m>, como queríamos.
     </p>
   </proof>
   <p>
-    Now we have set up all the pieces we need to define a bijection.
+    Ya tenemos todas las piezas que necesitamos para definir una biyección.
   </p>
 
   <definition xml:id="def-bijection">
-    <title>Bijection</title>
-    <idx><h>bijection</h></idx>
-    <idx><h>function</h><h>bijection</h></idx>
-    <idx><h>function</h><h>one-to-one correspondence</h></idx>
-    <idx><h>one-to-one correspondence</h></idx>
+    <title>Biyección</title>
+    <idx><h>biyección</h></idx>
+    <idx><h>función</h><h>biyección</h></idx>
+    <idx><h>función</h><h>correspondencia uno a uno</h></idx>
+    <idx><h>correspondencia uno a uno</h></idx>
     <statement>
       <p>
-        A function <m>f:A \rightarrow B</m> is a <term>one-to-one correspondence</term>, or a <term>bijection</term> means
+        Que una función <m>f:A \rightarrow B</m> sea una <term>correspondencia uno a uno</term>, o una <term>biyección</term>, significa que
       </p>
       <p>
          <m>f</m>
-        is one-to-one and onto <m>B</m>. 
+        es uno a uno y sobre <m>B</m>. 
         </p>
         <p>
-        We write this as <me>f: A \overset{\sim}{\rightarrow} B</me>
+        Esto lo escribimos como <me>f: A \overset{\sim}{\rightarrow} B</me>.
       </p>
     </statement>
   </definition>
  
   <example>
     <p>
-      A function that is bijective  needs that no two inputs hit the same output, as well as to reach every element of the codomain. Consider, again, the two sets 
+      Una función biyectiva necesita que no haya dos entradas distintas que lleguen a la misma salida y, además, tiene que alcanzar todos los elementos del codominio. Considera, de nuevo, los dos conjuntos 
       <me>
         A=\{1,2,3,4,5\}
       </me>
-      and 
+      y 
       <me>
         B=\{a,b,c,d,e\}
       </me>
-     and consider this time the function <m>f:A\rightarrow B</m> defined as
+     y considera esta vez la función <m>f:A\rightarrow B</m> definida como
     </p>
     <image source="/images/inj_egg.jpeg" width="75%"/>
 
   </example>
   <example>
     <p>
-      Consider the function <m>g:\Z\rightarrow\Z</m> defined for any <m>a\in\Z</m> as 
+      Considera la función <m>g:\Z\rightarrow\Z</m> definida, para cualquier <m>a\in\Z</m>, como 
       <me>
         g(a)=a-2
       </me>
-      <alert>Prove:</alert> <m>g</m> is a bijection.
+      <alert>Demuestra:</alert> <m>g</m> es una biyección.
     </p>
     <p>
       <proof>
         <p>
-          To show this function is a bijection we will need to show it is injective and surjective.
+          Para mostrar que esta función es una biyección, tendremos que mostrar que es inyectiva y sobreyectiva.
         </p>
         <p>
-          <alert>Proof of one-to-one:</alert>
+          <alert>Demostración de que es uno a uno:</alert>
         </p>
         <p>
-          Let <m>x</m> and <m>y</m> be two arbitrary integers, such that <m>g(x)=g(y)</m> by definition of <m>g</m> we have that <m>g(x)=x-2</m> and <m>g(y)=y-2</m> therefore <m>x-2=y-2</m>, adding two to both sides of the equations leaves us with <m>x=y</m> as desired.
+          Sean <m>x</m> e <m>y</m> dos enteros arbitrarios tales que <m>g(x)=g(y)</m>. Por la definición de <m>g</m>, tenemos que <m>g(x)=x-2</m> y <m>g(y)=y-2</m>; por lo tanto, <m>x-2=y-2</m>. Al sumar dos en ambos lados de la ecuación, nos queda <m>x=y</m>, como queríamos.
         </p>
         <p>
-          <alert>Proof of onto:</alert>
+          <alert>Demostración de que es sobre:</alert>
         </p>
         <p>
-          To show our desired equality of sets we split into two parts.
+          Para mostrar la igualdad de conjuntos que queremos, la dividimos en dos partes.
         </p>
         <p>
-          <m>\mathbf{\text{Proof of }\text{Rng}(g)\subseteq\Z}</m>
+          <m>\mathbf{\text{Demostración de }\text{Rng}(g)\subseteq\Z}</m>
         </p>
         <p>
-          Let <m>b\in\text{Rng}(g)</m>, by definition of range we can find an integer <m>a</m> such that <m>g(a)=b</m> by the definition of <m>g</m> we have that <m>g(a)=a-2</m>, since both <m>a</m> and 2 are integers we have that <m>a-2</m> is an integer and hence <m>b\in\Z</m> as desired.
+          Sea <m>b\in\text{Rng}(g)</m>. Por la definición de rango, podemos encontrar un entero <m>a</m> tal que <m>g(a)=b</m>. Por la definición de <m>g</m>, tenemos que <m>g(a)=a-2</m>. Como tanto <m>a</m> como 2 son enteros, tenemos que <m>a-2</m> es un entero y, así, <m>b\in\Z</m>, como queríamos.
         </p>
         <p>
-          <m>\mathbf{\text{Proof of }\text{Rng}(g)\supseteq\Z}</m>
+          <m>\mathbf{\text{Demostración de }\text{Rng}(g)\supseteq\Z}</m>
         </p>
         <p>
-          Let <m>m\in\Z</m>, note to show that we have membership of <m>\text{Rng}(g)</m> we need to produce an integer so that <m>g</m> maps this new integer to <m>m</m>. This is an existential, and the way we produce this element in unimportant to the proof. Notice that since <m>m</m> and 2 are integers we have that <m>m+2</m> is an integer, and notice that <m>g(m+2)=m+2-2=m</m> and hence by definition of range we have that <m>m\in\text{Rng}(g)</m> as desired.
+          Sea <m>m\in\Z</m>. Observa que, para mostrar la pertenencia a <m>\text{Rng}(g)</m>, necesitamos encontrar un entero tal que <m>g</m> envíe este nuevo entero a <m>m</m>. Este es un enunciado existencial, y la manera en que encontramos este elemento no tiene importancia para la demostración. Observa que, como <m>m</m> y 2 son enteros, tenemos que <m>m+2</m> es un entero, y observa que <m>g(m+2)=m+2-2=m</m>; así, por la definición de rango, tenemos que <m>m\in\text{Rng}(g)</m>, como queríamos.
         </p>
         <p>
-          Because we have shown that <m>\text{Rng}(g)\subseteq\Z</m> and <m>\text{Rng}(g)\supseteq\Z</m> we can conclude that <m>\text{Rng}(g)=\Z</m>, therefore we have that <m>g</m> is onto as desired.
+          Como hemos mostrado que <m>\text{Rng}(g)\subseteq\Z</m> y que <m>\text{Rng}(g)\supseteq\Z</m>, podemos concluir que <m>\text{Rng}(g)=\Z</m>; por lo tanto, tenemos que <m>g</m> es sobre, como queríamos.
         </p>
         <p>
-          Since we have shown that <m>g</m> is both one-to-one and onto we have that <m>g</m> is a bijection.
+          Como hemos mostrado que <m>g</m> es tanto uno a uno como sobre, tenemos que <m>g</m> es una biyección.
         </p>
       </proof>
     </p>
@@ -360,55 +360,55 @@
   <proposition xml:id="prop-bij-comp">
     <statement>
       <p>
-        If <m>f: A\rightarrow B</m> is a bijection, and <m>g: B\rightarrow C</m> is a bijection, then <m>g\circ f: A\rightarrow C</m>
-        is a bijection.
+        Si <m>f: A\rightarrow B</m> es una biyección y <m>g: B\rightarrow C</m> es una biyección, entonces <m>g\circ f: A\rightarrow C</m>
+        es una biyección.
       </p>
     </statement>
   </proposition>
 
   <proof>
-    <title>Proof of <xref ref="prop-bij-comp"/></title>
+    <title>Demostración de la <xref ref="prop-bij-comp"/></title>
     
     
     <p>
-      Assume <m>f</m> is a bijection from <m>A</m> to <m>B</m> and <m>g</m> is a bijection from <m>B</m> to <m>C</m>.
+      Supongamos que <m>f</m> es una biyección de <m>A</m> en <m>B</m> y que <m>g</m> es una biyección de <m>B</m> en <m>C</m>.
     </p>
     <p>
-      <alert>[Proof of one-to-one]</alert>
+      <alert>[Demostración de que es uno a uno]</alert>
     </p>
     <p>
-      Let <m>x\in A</m> and <m>y\in A</m> such that <m>g\circ f(x) = g\circ f(y)</m>, hence <m>g(f(x))=g(f(y))</m>
+      Sean <m>x\in A</m> e <m>y\in A</m> tales que <m>g\circ f(x) = g\circ f(y)</m>; así, <m>g(f(x))=g(f(y))</m>.
     </p>
     <p>
-      By our assumption <m>g</m> is a bijection, in particular one-to-one, this implies <m>f(x)=f(y)</m>. Since <m>f</m> is a bijection, in particular one-to-one, <m>x=y</m>, therefore <m>g\circ f</m> is one-to-one as desired.
+      Por nuestra suposición, <m>g</m> es una biyección y, en particular, es uno a uno, lo cual implica que <m>f(x)=f(y)</m>. Como <m>f</m> es una biyección y, en particular, es uno a uno, <m>x=y</m>; por lo tanto, <m>g\circ f</m> es uno a uno, como queríamos.
     </p>
     <p>
-      <alert>[Proof of Onto]</alert> 
+      <alert>[Demostración de que es sobre]</alert> 
     </p>
     <p>
-      <m>\mathbf{\text{Proof of }\text{Rng}(g\circ f)\subseteq C}</m>
+      <m>\mathbf{\text{Demostración de }\text{Rng}(g\circ f)\subseteq C}</m>
     </p>
     <p>
-      Let <m>y\in \text{ Rng}(g\circ f)</m>. By definition of range, <m>y\in C</m>. Thus, Rng<m>(g\circ f) \subseteq C</m>.
+      Sea <m>y\in \text{ Rng}(g\circ f)</m>. Por la definición de rango, <m>y\in C</m>. Por lo tanto, Rng<m>(g\circ f) \subseteq C</m>.
     </p>
     <p>
-      <m>\mathbf{\text{Proof of }\text{Rng}(g\circ f)\supseteq C}</m>
+      <m>\mathbf{\text{Demostración de }\text{Rng}(g\circ f)\supseteq C}</m>
     </p>
     <p>
-      Let <m>y\in C</m>. Thus by our assumption that <m>g</m> is a bijection, specifically surjective, we can find <m>w\in B</m>
-      such that <m>g(w) = y</m>, and since <m>f</m> is a bijection, specifically surjective.
+      Sea <m>y\in C</m>. Entonces, por nuestra suposición de que <m>g</m> es una biyección, específicamente sobreyectiva, podemos encontrar <m>w\in B</m>
+      tal que <m>g(w) = y</m>.
     </p>
     <p>
-      Thus by assumption that <m>f</m> is a bijection, specifically surjective, we can find <m>x\in A</m> such that <m>f(x) = w</m>.
-      Thus by definition of composition, <m>g\circ f(x) =  y</m>. Hence, <m>y\in \text{ Rng}(g\circ f)</m>. Thus
-      <m>C \subset \text{ Rng}(g\circ f)</m>.
+      Entonces, por la suposición de que <m>f</m> es una biyección, específicamente sobreyectiva, podemos encontrar <m>x\in A</m> tal que <m>f(x) = w</m>.
+      Así, por la definición de composición, <m>g\circ f(x) =  y</m>, por lo que <m>y\in \text{ Rng}(g\circ f)</m>. Por lo tanto,
+      <m>C \subseteq \text{ Rng}(g\circ f)</m>.
     </p>
     <p>
-      Since we have shown that both <m>\text{Rng}(g\circ f)\subseteq C</m> and <m>\text{Rng}(g\circ f)\supseteq C</m> we can conclude <m>\text{Rng}(g\circ f)= C</m> so that we can conclude that <m>g\circ f</m> is onto as desired.
+      Como hemos mostrado tanto que <m>\text{Rng}(g\circ f)\subseteq C</m> como que <m>\text{Rng}(g\circ f)\supseteq C</m>, podemos concluir que <m>\text{Rng}(g\circ f)= C</m>, de modo que podemos concluir que <m>g\circ f</m> es sobre, como queríamos.
     </p>
    
     <p>
-      Thus, <m>g\circ f: A \rightarrow C</m> is a bijection. 
+      Por lo tanto, <m>g\circ f: A \rightarrow C</m> es una biyección. 
     </p>
   </proof>
   

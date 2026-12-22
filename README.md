@@ -1,7 +1,6 @@
-#  A Beginning A Muddle, and An End (SPANISH VERSION)
+# Un comienzo, un enredo y un final
 
-This is the textbook in-progress for an introduction to proofs class. This course is really the shaping course for any math major.
+Este es el libro de texto, todavía en preparación, de una clase de introducción a las demostraciones. Este curso es, en realidad, el que forma a cualquier estudiante de la carrera de matemáticas.
 
-A hard working and dilligent student named Ariana Cruz is helping me translate it into spanish
-
-
+Puedes ver el libro en:
+[Sitio web del libro](https://robertvandermolen.github.io/muddle.html)

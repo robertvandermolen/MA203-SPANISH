@@ -1,75 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-6-3-basic-pmi-examples" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Basic Induciton Examples</title>
+  <title>Ejemplos básicos de inducción</title>
   <p>
-    In this section we will give some basic examples of induction using the tools from <xref ref="sec-6-1-what-we-assume"/>
+    En esta sección daremos algunos ejemplos básicos de inducción usando las herramientas de la <xref ref="sec-6-1-what-we-assume"/>.
   </p>
   <example>
     <p>
-        <alert>Prove:</alert> For any <m>m\in\N</m> with <m>m\geq 1</m> 
+        <alert>Demuestra:</alert> Para cualquier <m>m\in\N</m> con <m>m\geq 1</m>,
         <me>
             \sum_{i=1}^m (8i-5)=4m^2-m
         </me>
     </p>
     <proof>
         <p>
-            <alert>(i) (Base Case):</alert> 
+            <alert>(i) (Caso base):</alert> 
         </p>
         <p>
-            Note that as we are tasked to show our result holds for any <m>m\geq 1</m>, our base case is 1!
+            Observa que, como nuestra tarea es mostrar que el resultado se cumple para cualquier <m>m\geq 1</m>, ¡nuestro caso base es 1!
             <md>
                 <mrow>\sum_{i=1}^1 (8i-5) \amp =(8\cdot(1)-5)</mrow>
                 <mrow> \amp =3</mrow>
                 <mrow> \amp =4\cdot(1)^2-(1)</mrow>
             </md>
-            thus we have shown
+            Así, hemos mostrado:
             <me>
                 P(1):\sum_{i=1}^1 (8i-5)=4\cdot(1)^2-(1)
             </me>
         </p>
         <p>
-            <alert>(ii) (Induction Assumption):</alert>
+            <alert>(ii) (Hipótesis de inducción):</alert>
         </p>
         <p>
-            Assume we can find an <m>n\in\N</m> such that 
+            Sea <m>n\in\N</m> arbitrario, con <m>n\geq 1</m>, y supongamos que 
             <me>
                 \sum_{i=1}^n (8i-5)=4n^2-n
             </me>
             
         </p>
         <p>
-            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n+1)\right)}</m></alert>
+            <alert>(iii) <m>\mathbf{\left(\text{Demostrar: }P(n+1)\right)}</m></alert>
         </p>
         <p>
-            Calculate:
+            Calculamos:
             <md>
-                <mrow> \sum_{i=1}^{n+1} (8i-5)\amp =\left(\sum_{i=1}^n(8i-5)\right)+(8(n+1)-5)\amp\text{ (peel off)}</mrow>
-                <mrow>\amp = (4n^2-n)+(8n+3)\amp\text{ (induction assumption)} </mrow>
+                <mrow> \sum_{i=1}^{n+1} (8i-5)\amp =\left(\sum_{i=1}^n(8i-5)\right)+(8(n+1)-5)\amp\text{ (desprendemos)}</mrow>
+                <mrow>\amp = (4n^2-n)+(8n+3)\amp\hspace{-3em}\text{(hipótesis de inducción)} </mrow>
                 <mrow>\amp =4n^2+7n+3 \amp </mrow>
             </md>
-            For this example I find it easiest to also work <em>backwards</em>
+            En este ejemplo me parece más fácil trabajar también <em>hacia atrás</em>:
             <md>
                 <mrow>4(n+1)^2-(n+1) \amp =4(n^2+2n+1)-(n+1) </mrow>
                 <mrow>\amp = 4n^2+8n+4-n-1 </mrow>
                 <mrow> \amp =4n^2+7n+3 </mrow>
             </md>
         </p>
-        <p>Thus, we have shown <m>\sum_{i=1}^{n+1} (8i-5)=4(n+1)^2-(n+1)</m>.</p>
-            <p>Hence, by proof by principle of mathematical induction, <m>\sum_{i=1}^m (8i-5)=4m^2-m</m> for any <m>m\in\N</m> with <m>m\geq 1</m>. <m>\square</m></p>
+        <p>Así, hemos mostrado que <m>\sum_{i=1}^{n+1} (8i-5)=4(n+1)^2-(n+1)</m>.</p>
+            <p>Por lo tanto, mediante una demostración por el principio de inducción matemática, <m>\sum_{i=1}^m (8i-5)=4m^2-m</m> para cualquier <m>m\in\N</m> con <m>m\geq 1</m>. <m>\square</m></p>
     </proof>
   </example>
 
   <example>
     <p>
-        <alert>Prove: </alert> For any <m>m\in\N</m> with <m>m\geq 1</m> 
+        <alert>Demuestra: </alert> Para cualquier <m>m\in\N</m> con <m>m\geq 1</m>,
         <me>
             \sum_{i=1}^{m} (3i-2) = \frac{m}{2}(3m-1)
         </me>
     </p>
     <proof>
         <p>
-            <alert>(i) (Base Case):</alert> 
+            <alert>(i) (Caso base):</alert> 
         </p>
         <p>
             <md>
@@ -77,7 +77,7 @@
                 <mrow> \amp =1</mrow>
                 <mrow> \amp =\frac{1}{2}(3(1)-1)</mrow>
             </md>
-            hence we have established:
+            Así, hemos establecido:
             <me>
                 P(1):\sum_{i=1}^{1} (3i-2)=\frac{1}{2}(3(1)-1)
             </me>
@@ -85,10 +85,10 @@
         </p>
         
         <p>
-            <alert>(ii) (Induction Assumption):</alert>
+            <alert>(ii) (Hipótesis de inducción):</alert>
         </p>
         <p>
-            Assume we can find an <m>n\in\N</m> such that 
+            Sea <m>n\in\N</m> arbitrario, con <m>n\geq 1</m>, y supongamos que 
             <me>
                 \sum_{i=1}^{n} (3i-2) = \frac{n}{2}(3n-1)
             </me>
@@ -96,13 +96,13 @@
         </p>
         
         <p>
-            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n+1)\right)}</m></alert>
+            <alert>(iii) <m>\mathbf{\left(\text{Demostrar: }P(n+1)\right)}</m></alert>
         </p>
         <p>
-            Calculate:
+            Calculamos:
         <md>
             <mrow>\sum_{i=1}^{n+1} (3i-2) \amp= (\sum_{i=1}^{n} (3i-2))+(3(n+1)-2)\amp</mrow>
-            <mrow> \amp=\frac{n}{2}(3n-1)+(3(n+1)-2)\amp\text{ (induction assumption) }</mrow>
+            <mrow> \amp=\frac{n}{2}(3n-1)+(3(n+1)-2)\amp\hspace{-1.5em}\text{(hipótesis de inducción)}</mrow>
             <mrow> \amp=\frac{n}{2}(3n-1)+(3n+1)\amp</mrow>
             <mrow> \amp=\frac{n}{2}(3n-1)+\frac{2}{2}(3n+1)\amp</mrow>
             <mrow> \amp=\frac{n(3n-1)+2(3n+1)}{2}\amp</mrow>
@@ -112,41 +112,41 @@
             <mrow> \amp=\frac{(n+1)(3(n+1)-1)}{2}\amp</mrow>
         </md>
         </p>
-        <p>Thus, we have shown <m>\sum_{i=1}^{n+1} (3i-2) = \frac{(n+1)}{2}(3(n+1)-1)</m>.</p>
-            <p>Hence, by proof by principle of mathematical induction, <m>\sum_{i=1}^{m} (3i-2) = \frac{m}{2}(3m-1)</m> for any <m>m\in\N</m> with <m>m\geq 1</m>. <m>\square</m></p>
+        <p>Así, hemos mostrado que <m>\sum_{i=1}^{n+1} (3i-2) = \frac{(n+1)}{2}(3(n+1)-1)</m>.</p>
+            <p>Por lo tanto, mediante una demostración por el principio de inducción matemática, <m>\sum_{i=1}^{m} (3i-2) = \frac{m}{2}(3m-1)</m> para cualquier <m>m\in\N</m> con <m>m\geq 1</m>. <m>\square</m></p>
     </proof>
 
   </example>
   
   <example>
     <p>
-        <alert>Prove:</alert> For any <m>m\in\N</m> with <m>m\geq 1</m> 
+        <alert>Demuestra:</alert> Para cualquier <m>m\in\N</m> con <m>m\geq 1</m>,
         <me>
             \sum_{i=1}^m \frac{1}{i(i+1)}=\frac{m}{m+1}
         </me>
     </p>
     <proof>
         <p>
-            <alert>(i) (Base Case):</alert> 
+            <alert>(i) (Caso base):</alert> 
         </p>
         <p>
-             Note that as we are tasked to show our result holds for any <m>m\geq 1</m>, our base case is again 1!
+             Observa que, como nuestra tarea es mostrar que el resultado se cumple para cualquier <m>m\geq 1</m>, ¡nuestro caso base es, de nuevo, 1!
              <md>
                 <mrow> \sum_{i=1}^1 \frac{1}{i(i+1)}\amp =\frac{1}{(1)\cdot((1)+1)}</mrow>
                 <mrow> \amp =\frac{1}{2} </mrow>
                 <mrow> \amp =\frac{(1)}{((1)+1)} </mrow>
              </md>
-             hence we have established
+             Así, hemos establecido:
              <me>
                 P(1):  \sum_{i=1}^1 \frac{1}{i(i+1)}=\frac{(1)}{((1)+1)}
              </me>
              
         </p>
         <p>
-            <alert>(ii) (Induction Assumption):</alert>
+            <alert>(ii) (Hipótesis de inducción):</alert>
         </p>
         <p>
-            Assume we can find an <m>n\in\N</m> such that 
+            Sea <m>n\in\N</m> arbitrario, con <m>n\geq 1</m>, y supongamos que 
             <me>
             \sum_{i=1}^n \frac{1}{i(i+1)}=\frac{n}{n+1}
             </me>
@@ -154,56 +154,56 @@
         </p>
  
         <p>
-            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n+1)\right)}</m></alert>
+            <alert>(iii) <m>\mathbf{\left(\text{Demostrar: }P(n+1)\right)}</m></alert>
         </p>
         <p>
-            Calculate:
+            Calculamos:
             <md>
-                <mrow>  \sum_{i=1}^{n+1} \frac{1}{i(i+1)}\amp =\left(\sum_{i=1}^n \frac{1}{i(i+1)}\right)+\frac{1}{(n+1)((n+1)+1)}\amp\text{ (peel off)} </mrow>
-                <mrow> \amp =\frac{n}{n+1}+\frac{1}{(n+1)(n+2)} \amp\text{ (Induction Assumption)}</mrow>
-                <mrow>\amp = \frac{n(n+2)+1}{(n+1)(n+2)}\amp\text{ (common denominator)} </mrow>
+                <mrow>  \sum_{i=1}^{n+1} \frac{1}{i(i+1)}\amp =\left(\sum_{i=1}^n \frac{1}{i(i+1)}\right)+\frac{1}{(n+1)((n+1)+1)}\amp\text{ (desprendemos)} </mrow>
+                <mrow> \amp =\frac{n}{n+1}+\frac{1}{(n+1)(n+2)} \amp\hspace{-3em}\text{(hipótesis de inducción)}</mrow>
+                <mrow>\amp = \frac{n(n+2)+1}{(n+1)(n+2)}\amp\hspace{-3em}\text{(común denominador)} </mrow>
                 <mrow>\amp =\frac{n^2+2n+1}{(n+1)(n+2)} \amp </mrow>
-                <mrow>\amp =\frac{(n+1)^2}{(n+1)(n+2)} \amp\text{ (factoring)} </mrow>
+                <mrow>\amp =\frac{(n+1)^2}{(n+1)(n+2)} \amp\text{ (factorizamos)} </mrow>
                 <mrow>\amp =\frac{n+1}{(n+1)+1} \amp </mrow>
             </md>
         </p>
-        <p>Thus, we have shown <m>\sum_{i=1}^{n+1} \frac{1}{i(i+1)}=\frac{n+1}{(n+1)+1}</m>.</p>
-            <p>Hence, by proof by principle of mathematical induction, <m>\sum_{i=1}^m \frac{1}{i(i+1)}=\frac{m}{m+1}</m> for any <m>m\in\N</m> with <m>m\geq 1</m>. <m>\square</m></p>
+        <p>Así, hemos mostrado que <m>\sum_{i=1}^{n+1} \frac{1}{i(i+1)}=\frac{n+1}{(n+1)+1}</m>.</p>
+            <p>Por lo tanto, mediante una demostración por el principio de inducción matemática, <m>\sum_{i=1}^m \frac{1}{i(i+1)}=\frac{m}{m+1}</m> para cualquier <m>m\in\N</m> con <m>m\geq 1</m>. <m>\square</m></p>
     </proof>
   </example>
   <p>
-    Now let's see some examples using the product <xref ref="sec-6-1-what-we-assume"/>
+    Ahora veamos algunos ejemplos que usan el producto (<xref ref="sec-6-1-what-we-assume"/>).
   </p>
   <example>
     <p>
-        <alert>Prove:</alert> For any <m>m\in\N</m> with <m>m\geq 1</m> 
+        <alert>Demuestra:</alert> Para cualquier <m>m\in\N</m> con <m>m\geq 1</m>,
         <me>
             \prod_{i=1}^m \left(1-\frac{1}{i+1}\right)=\frac{1}{m+1}
         </me>
     </p>
     <proof>
         <p>
-            <alert>(i) (Base Case):</alert> 
+            <alert>(i) (Caso base):</alert> 
         </p>
         <p>
-             Note that as we are tasked to show our result holds for any <m>m\geq 1</m>, our base case is again 1!
+             Observa que, como nuestra tarea es mostrar que el resultado se cumple para cualquier <m>m\geq 1</m>, ¡nuestro caso base es, de nuevo, 1!
              <md>
                 <mrow> \prod_{i=1}^1 \left(1-\frac{1}{i+1}\right) \amp =1-\frac{1}{(1)+1}</mrow>
                 <mrow> \amp=1-\frac{1}{2} </mrow>
                 <mrow> \amp=\frac{2-1}{2} </mrow>
                 <mrow> \amp=\frac{1}{(1)+1} </mrow>
              </md>
-             hence we have established our based case, that is:
+             Así, hemos establecido nuestro caso base, es decir:
              <me>
                 P(1): \prod_{i=1}^1 \left(1-\frac{1}{i+1}\right)=\frac{1}{(1)+1} 
              </me>
              
         </p>
         <p>
-            <alert>(ii) (Induction Assumption):</alert>
+            <alert>(ii) (Hipótesis de inducción):</alert>
         </p>
         <p>
-            Assume we can find an <m>n\in\N</m> such that 
+            Sea <m>n\in\N</m> arbitrario, con <m>n\geq 1</m>, y supongamos que 
             <me>
             \prod_{i=1}^n \left(1-\frac{1}{i+1}\right)=\frac{1}{n+1}
             </me>
@@ -211,84 +211,84 @@
         </p>
 
         <p>
-            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n+1)\right)}</m></alert>
+            <alert>(iii) <m>\mathbf{\left(\text{Demostrar: }P(n+1)\right)}</m></alert>
         </p>
         <p>
-            Calculate:
+            Calculamos:
             <md>
-                <mrow>\prod_{i=1}^{n+1} \left(1-\frac{1}{i+1}\right) \amp =\left(\prod_{i=1}^n \left(1-\frac{1}{i+1}\right)\right)\cdot\left(1-\frac{1}{(n+1)+1}\right)\amp\text{ (peel off)} </mrow>
-                <mrow>\amp=\left(\frac{1}{n+1}\right)\cdot\left(1-\frac{1}{n+2}\right) \amp\text{ (induction assumption)} </mrow>
+                <mrow>\prod_{i=1}^{n+1} \left(1-\frac{1}{i+1}\right) \amp =\left(\prod_{i=1}^n \left(1-\frac{1}{i+1}\right)\right)\cdot\left(1-\frac{1}{(n+1)+1}\right)\amp\text{ (desprendemos)} </mrow>
+                <mrow>\amp=\left(\frac{1}{n+1}\right)\cdot\left(1-\frac{1}{n+2}\right) \amp\hspace{-3em}\text{(hipótesis de inducción)} </mrow>
                 <mrow>\amp=\frac{1}{n+1}-\frac{1}{n+1}\cdot\frac{1}{n+2} \amp </mrow>
-                <mrow>\amp=\frac{(n+2)-1}{(n+1)(n+2)} \amp \text{ (common denominator)}</mrow>
+                <mrow>\amp=\frac{(n+2)-1}{(n+1)(n+2)} \amp\hspace{-3em}\text{(común denominador)}</mrow>
                 <mrow>\amp=\frac{n+1}{(n+1)(n+2)} \amp </mrow>
                 <mrow>\amp=\frac{1}{(n+1)+1} \amp </mrow>
             </md>
         </p>
-        <p>Thus, we have shown <m>\prod_{i=1}^{n+1} \left(1-\frac{1}{i+1}\right)=\frac{1}{(n+1)+1}</m>.</p>
-            <p>Hence, by proof by principle of mathematical induction, <m>\prod_{i=1}^m \left(1-\frac{1}{i+1}\right)=\frac{1}{m+1}</m> for any <m>m\in\N</m> with <m>m\geq 1</m>. <m>\square</m></p>
+        <p>Así, hemos mostrado que <m>\prod_{i=1}^{n+1} \left(1-\frac{1}{i+1}\right)=\frac{1}{(n+1)+1}</m>.</p>
+            <p>Por lo tanto, mediante una demostración por el principio de inducción matemática, <m>\prod_{i=1}^m \left(1-\frac{1}{i+1}\right)=\frac{1}{m+1}</m> para cualquier <m>m\in\N</m> con <m>m\geq 1</m>. <m>\square</m></p>
     </proof>
   </example>
 <p>
-    Next, we explore an example with a base case not 1.
+    A continuación, exploramos un ejemplo cuyo caso base no es 1.
 </p>
   <example>
     <p>
-        <alert>Prove:</alert> For any <m>m\in\N</m> with <m>m\geq 2</m> 
+        <alert>Demuestra:</alert> Para cualquier <m>m\in\N</m> con <m>m\geq 2</m>,
         <me>
             \prod_{i=2}^m \frac{i^2-1}{i^2}=\frac{m+1}{2m}
         </me>
     </p>
     <proof>
         <p>
-            <alert>(i) (Base Case):</alert> 
+            <alert>(i) (Caso base):</alert> 
         </p>
         <p>
-            For this example as we are asked to prove this for all <m>m\geq2</m>, our base case is 2.
+            En este ejemplo, como se nos pide demostrarlo para todo <m>m\geq2</m>, nuestro caso base es 2.
             <md>
                 <mrow>\prod_{i=2}^2 \frac{i^2-1}{i^2} \amp =\frac{(2)^2-1}{(2)^2}</mrow>
                 <mrow> \amp =\frac{4-1}{4} </mrow>
                 <mrow> \amp =\frac{3}{4}</mrow>
                 <mrow> \amp =\frac{(2)+1}{2\cdot(2)}</mrow>
             </md>
-            hence we have established:
+            Así, hemos establecido:
             <me>
                 P(2): \prod_{i=2}^2 \frac{i^2-1}{i^2}=\frac{(2)+1}{2\cdot(2)}
             </me>
         </p>
         <p>
-            <alert>(ii) (Induction Assumption):</alert>
+            <alert>(ii) (Hipótesis de inducción):</alert>
         </p>
         <p>
-            Assume we can find an <m>n\in\N</m> such that 
+            Sea <m>n\in\N</m> arbitrario, con <m>n\geq 2</m>, y supongamos que 
             <me>
-                \prod_{i=1}^n \frac{i^2-1}{i^2}=\frac{n+1}{2n}
+                \prod_{i=2}^n \frac{i^2-1}{i^2}=\frac{n+1}{2n}
             </me>
             
         </p>
         <p>
-            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n+1)\right)}</m></alert>
+            <alert>(iii) <m>\mathbf{\left(\text{Demostrar: }P(n+1)\right)}</m></alert>
         </p>
         <p>
-            Calculate:
+            Calculamos:
             <md>
-                <mrow>\prod_{i=2}^{n+1} \frac{i^2-1}{i^2} \amp =\left(\prod_{i=1}^n \frac{i^2-1}{i^2}\right)\cdot\frac{(n+1)^2-1}{(n+1)^2)}()\amp\text{ (peel off)}</mrow>
-                <mrow> \amp =\left(\frac{n+1}{2n}\right)\cdot\frac{(n+1)^2-1}{(n+1)^2)}\amp\text{ (induction assumption)}</mrow>
-                <mrow>\frac{(n+1)(n^2+2n+1-1)}{(2n)(n+1)^2} \amp </mrow>
+                <mrow>\prod_{i=2}^{n+1} \frac{i^2-1}{i^2} \amp =\left(\prod_{i=2}^n \frac{i^2-1}{i^2}\right)\cdot\frac{(n+1)^2-1}{(n+1)^2}\amp\text{ (desprendemos)}</mrow>
+                <mrow> \amp =\left(\frac{n+1}{2n}\right)\cdot\frac{(n+1)^2-1}{(n+1)^2}\amp\hspace{-2em}\text{(hipótesis de inducción)}</mrow>
+                <mrow>\amp=\frac{(n+1)(n^2+2n+1-1)}{(2n)(n+1)^2} \amp </mrow>
                 <mrow>\amp=\frac{n^2+2n}{2n(n+1)} \amp </mrow>
                 <mrow>\amp=\frac{n(n+2)}{2n(n+1)} \amp </mrow>
                 <mrow>\amp=\frac{(n+1)+1}{2(n+1)} \amp </mrow>
             </md>
         </p>
-        <p>Thus, we have shown <m>\prod_{i=2}^{n+1} \frac{i^2-1}{i^2}=\frac{(n+1)+1}{2(n+1)}</m>.</p>
-            <p>Hence, by proof by principle of mathematical induction, <m>\prod_{i=2}^m \frac{i^2-1}{i^2}=\frac{m+1}{2m}</m> for any <m>m\in\N</m> with <m>m\geq 2</m>. <m>\square</m></p>
+        <p>Así, hemos mostrado que <m>\prod_{i=2}^{n+1} \frac{i^2-1}{i^2}=\frac{(n+1)+1}{2(n+1)}</m>.</p>
+            <p>Por lo tanto, mediante una demostración por el principio de inducción matemática, <m>\prod_{i=2}^m \frac{i^2-1}{i^2}=\frac{m+1}{2m}</m> para cualquier <m>m\in\N</m> con <m>m\geq 2</m>. <m>\square</m></p>
     </proof>
   </example>
   <p>
-    Next, lets see some examples with the factorial <xref ref="sec-6-1-what-we-assume"/>
+    Ahora veamos algunos ejemplos con el factorial (<xref ref="sec-6-1-what-we-assume"/>).
   </p>
   <example>
     <p>
-        <alert>Prove:</alert> For any <m>m\in\N</m> with <m>m\geq 1</m> 
+        <alert>Demuestra:</alert> Para cualquier <m>m\in\N</m> con <m>m\geq 1</m>,
         <me>
             \prod_{i=1}^m (4i-2)=\frac{(2m)!}{(m!)}
         </me>
@@ -296,37 +296,37 @@
     <proof>
            
             <p>
-            <alert>(i) (Base Case):</alert> 
+            <alert>(i) (Caso base):</alert> 
         </p>
-            <p>Let <m>n=1</m>. Calculate <m>\prod_{i=1}^{1} (4i-2) = \frac{2(1)!}{(1)!}</m> :</p>
-            <me>4(1)-2=2</me>
+            <p>Sea <m>m=1</m>. Calculamos <m>\prod_{i=1}^{1} (4i-2) = \frac{(2\cdot(1))!}{(1)!}</m>:</p>
+            <me>4(1)-2=2=\frac{(2\cdot(1))!}{1!}</me>
             <p>
-            <alert>(ii) (Induction Assumption):</alert>
+            <alert>(ii) (Hipótesis de inducción):</alert>
         </p>
         <p>
-            Assume we can find an <m>n\in\N</m> such that 
+            Sea <m>n\in\N</m> arbitrario, con <m>n\geq 1</m>, y supongamos que 
             <me>
                 \prod_{i=1}^n (4i-2)=\frac{(2n)!}{(n!)}
             </me>
             
         </p>
             <p>
-            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n+1)\right)}</m></alert>
+            <alert>(iii) <m>\mathbf{\left(\text{Demostrar: }P(n+1)\right)}</m></alert>
         </p>
-            <p>Calculate:</p>
+            <p>Calculamos:</p>
             <md>
-                <mrow>\prod_{i=1}^{n+1} (4i-2) = \frac{2(n+1)!}{(n+1)!} \amp= (\prod_{i=1}^{n} (4i-2))((4(n+1)-2)</mrow>
-                <mrow>\amp=\frac{2n!}{n!}((4(n+1)-2)\amp \text{ (induction assumption) }</mrow>
-                <mrow>\amp=(\frac{2n!}{n!})(4n+2)\amp</mrow>
-                <mrow>\amp=(\frac{2n!}{n!})(2(2n+1))\amp</mrow>
+                <mrow>\prod_{i=1}^{n+1} (4i-2)  \amp= (\prod_{i=1}^{n} (4i-2))(4(n+1)-2)</mrow>
+                <mrow>\amp=\frac{(2n)!}{n!}(4(n+1)-2)\amp \text{ (hipótesis de inducción) }</mrow>
+                <mrow>\amp=(\frac{(2n)!}{n!})(4n+2)\amp</mrow>
+                <mrow>\amp=(\frac{(2n)!}{n!})(2(2n+1))\amp</mrow>
                 <mrow>\amp=(2)\frac{(2n+1)((2n)!)}{n!}\amp</mrow>
                 <mrow>\amp=\frac{(2n+1)!}{n!}(2)\amp</mrow>
                 <mrow>\amp=\frac{(2n+2)!}{\frac{1}{2}(2n+2)n!}\amp</mrow>
                 <mrow>\amp=\frac{(2n+2)!}{(n+1)n!}\amp</mrow>
                 <mrow>\amp=\frac{(2n+2)!}{(n+1)!}\amp</mrow>
             </md>
-            <p>Thus, we have shown <m>\prod_{i=1}^{n+1} (4i-2) = \frac{2(n+1)!}{(n+1)!}</m>.</p>
-            <p>Hence, by proof by principle of mathematical induction, <m>\prod_{i=1}^{m} (4i-2) = \frac{(2m)!}{m!}</m> for any <m>m\in\N</m> with <m>m\geq 1</m>. <m>\square</m></p>
+            <p>Así, hemos mostrado que <m>\prod_{i=1}^{n+1} (4i-2) = \frac{(2(n+1))!}{(n+1)!}</m>.</p>
+            <p>Por lo tanto, mediante una demostración por el principio de inducción matemática, <m>\prod_{i=1}^{m} (4i-2) = \frac{(2m)!}{m!}</m> para cualquier <m>m\in\N</m> con <m>m\geq 1</m>. <m>\square</m></p>
 
 
         </proof>
@@ -334,93 +334,93 @@
 
   <example>
     <p>
-        <alert>Prove:</alert> For any <m>m\in\N</m> with <m>m\geq 1</m> 
+        <alert>Demuestra:</alert> Para cualquier <m>m\in\N</m> con <m>m\geq 1</m>,
         <me>
             \sum_{i=1}^m \frac{i}{(i+1)!}=1-\frac{1}{(m+1)!}
         </me>
     </p>
     <proof>
         <p>
-            <alert>(i) (Base Case):</alert> 
+            <alert>(i) (Caso base):</alert> 
         </p>
         <p>
-            Note that as we are tasked to show our result holds for any <m>m\geq 1</m>, our base case is again 1!
+            Observa que, como nuestra tarea es mostrar que el resultado se cumple para cualquier <m>m\geq 1</m>, ¡nuestro caso base es, de nuevo, 1!
             <md>
-                <mrow> \sum_{i=1}^1 \frac{i}{(i+1)!}\amp =\frac{(1)}{(1)+1} </mrow>
+                <mrow> \sum_{i=1}^1 \frac{i}{(i+1)!}\amp =\frac{(1)}{((1)+1)!}=1-\frac{1}{(1+1)!} </mrow>
             </md>
-            hence we have verified the condition <m>P(1)</m>
+            Así, hemos verificado la condición <m>P(1)</m>.
         </p>
         <p>
-            <alert>(ii) (Induction Assumption):</alert>
+            <alert>(ii) (Hipótesis de inducción):</alert>
         </p>
         <p>
-            Assume we can find an <m>n\in\N</m> such that 
+            Sea <m>n\in\N</m> arbitrario, con <m>n\geq 1</m>, y supongamos que 
             <me>
                 \sum_{i=1}^n \frac{i}{(i+1)!}=1-\frac{1}{(n+1)!}
             </me>
             
         </p>
         <p>
-            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n+1)\right)}</m></alert>
+            <alert>(iii) <m>\mathbf{\left(\text{Demostrar: }P(n+1)\right)}</m></alert>
         </p>
         <p>
-            Calculate:
+            Calculamos:
             <md>
-                <mrow>\sum_{i=1}^{n+1} \frac{i}{(i+1)!}\amp = \left(\sum_{i=1}^{n} \frac{i}{(i+1)!}\right)+\frac{(n+1)}{[(n+1)+1]!}\amp\text{ (peel off)} </mrow>
-                <mrow>\amp =\left(1-\frac{1}{(n+1)!}\right)+\frac{n+1}{(n+2)!} \amp\text{ (induction assumption)} </mrow>
-                <mrow>\amp=1+\frac{-(n+2)+(n+1)}{(n+2)!} \amp \text{ (common denominator)}</mrow>
+                <mrow>\sum_{i=1}^{n+1} \frac{i}{(i+1)!}\amp = \left(\sum_{i=1}^{n} \frac{i}{(i+1)!}\right)+\frac{(n+1)}{[(n+1)+1]!}\amp\text{ (desprendemos)} </mrow>
+                <mrow>\amp =\left(1-\frac{1}{(n+1)!}\right)+\frac{n+1}{(n+2)!} \amp\hspace{-3em}\text{(hipótesis de inducción)} </mrow>
+                <mrow>\amp=1+\frac{-(n+2)+(n+1)}{(n+2)!} \amp\hspace{-3em}\text{(común denominador)}</mrow>
                 <mrow>\amp =1-\frac{1}{((n+1)+1)!} \amp </mrow>
             </md>
         </p>
-        <p>Thus, we have shown <m>\sum_{i=1}^{n+1} \frac{i}{(i+1)!}=1-\frac{1}{((n+1)+1)!}</m>.</p>
-            <p>Hence, by proof by principle of mathematical induction, <m>\sum_{i=1}^m \frac{i}{(i+1)!}=1-\frac{1}{(m+1)!}</m> for any <m>m\in\N</m> with <m>m\geq 1</m>. <m>\square</m></p>
+        <p>Así, hemos mostrado que <m>\sum_{i=1}^{n+1} \frac{i}{(i+1)!}=1-\frac{1}{((n+1)+1)!}</m>.</p>
+            <p>Por lo tanto, mediante una demostración por el principio de inducción matemática, <m>\sum_{i=1}^m \frac{i}{(i+1)!}=1-\frac{1}{(m+1)!}</m> para cualquier <m>m\in\N</m> con <m>m\geq 1</m>. <m>\square</m></p>
     </proof>
   </example>
   <p>
-    I really like this next example as it exemplifies how induction is often used in your future algebra courses, namely the union is defined as something between two sets, so to do it to multiple sets we need do two at a time. This <em>two at a time</em> is an example of <em>peeling off</em>, just as the previous examples.
+    Me gusta mucho el próximo ejemplo porque ilustra cómo se usará a menudo la inducción en tus futuros cursos de álgebra: la unión se define como algo entre dos conjuntos, así que, para hacerla con varios conjuntos, tenemos que ir de dos en dos. Este <em>de dos en dos</em> es un ejemplo de <em>desprender</em>, igual que en los ejemplos anteriores.
   </p>
   <example>
     <p>
-        <alert>Prove:</alert> Let <m>\mathscr{A}=\{A_i\text{ }|\text{ }i\in\Delta\}</m> be an indexed family of sets, and For any <m>m\in\N</m> with <m>m\geq 1</m> such that <m>\Delta=\{1,2,...,m\}</m>
+        <alert>Demuestra:</alert> Sea <m>\mathscr{A}=\{A_i\text{ }|\text{ }i\in\Delta\}</m> una familia indexada de conjuntos; entonces, para cualquier <m>m\in\N</m> con <m>m\geq 1</m> tal que <m>\Delta=\{1,2,...,m\}</m>,
         <me>
             \left(\bigcap_{i=1}^m A_i\right)^c=\bigcup_{i=1}^m A_i^c
         </me>
     </p>
     <proof>
         <p>
-            <alert>(i) (Base Case):</alert> 
+            <alert>(i) (Caso base):</alert> 
         </p>
         <p>
-            Note that as we are tasked to show our result holds for any <m>m\geq 1</m>, our base case is again 1!
+            Observa que, como nuestra tarea es mostrar que el resultado se cumple para cualquier <m>m\geq 1</m>, ¡nuestro caso base es, de nuevo, 1!
             <md>
-                <mrow> \left(\bigcap_{i=1}^1 A_i\right)^c\amp =(A_1)^c </mrow>
+                <mrow> \left(\bigcap_{i=1}^1 A_i\right)^c\amp =(A_1)^c =\bigcup_{i=1}^1 A_i^c</mrow>
             </md>
-            hence we have established the base case <m>P(1)</m>
+            Así, hemos establecido el caso base, <m>P(1)</m>.
         </p>
         <p>
-            <alert>(ii) (Induction Assumption):</alert>
+            <alert>(ii) (Hipótesis de inducción):</alert>
         </p>
         <p>
-            Assume we can find an <m>n\in\N</m> such that 
+            Sea <m>n\in\N</m> arbitrario, con <m>n\geq 1</m>, y supongamos que 
             <me>
                 \left(\bigcap_{i=1}^n A_i\right)^c=\bigcup_{i=1}^n A_i^c
             </me>
             
         </p>
         <p>
-            <alert>(iii) <m>\mathbf{\left(\text{Prove: }P(n+1)\right)}</m></alert>
+            <alert>(iii) <m>\mathbf{\left(\text{Demostrar: }P(n+1)\right)}</m></alert>
         </p>
         <p>
-            Calculate:
+            Calculamos:
             <md>
-                <mrow>\left(\bigcap_{i=1}^{n+1} A_i\right)^c\amp =\left(\left(\bigcap_{i=1}^{n} A_i \right)\cap A_{n+1}\right) \amp \text{ (peel off)}</mrow>
-                <mrow>\amp = \left(\bigcap_{i=1}^{n} A_i \right)^c\cup A_{n+1}^c\amp\text{ (DeMogran's Law)} </mrow>
-                <mrow>\amp = \left(\bigcup_{i=1}^n A_i^c\right)\cup A_{n+1}^c\amp\text{ (induction assumption)} </mrow>
+                <mrow>\left(\bigcap_{i=1}^{n+1} A_i\right)^c\amp =\left(\left(\bigcap_{i=1}^{n} A_i \right)\cap A_{n+1}\right)^c \amp \text{ (desprendemos)}</mrow>
+                <mrow>\amp = \left(\bigcap_{i=1}^{n} A_i \right)^c\cup A_{n+1}^c\amp\text{ (ley de De Morgan)} </mrow>
+                <mrow>\amp = \left(\bigcup_{i=1}^n A_i^c\right)\cup A_{n+1}^c\amp\text{ (hipótesis de inducción)} </mrow>
                 <mrow>\amp= \bigcup_{i=1}^{n+1} A_i^c\amp </mrow>
             </md>
         </p>
-        <p>Thus, we have shown <m>\left(\bigcap_{i=1}^{n+1} A_i\right)^c=\bigcup_{i=1}^{n+1} A_i^c</m>.</p>
-            <p>Hence, by proof by principle of mathematical induction, <m>\left(\bigcap_{i=1}^m A_i\right)^c=\bigcup_{i=1}^m A_i^c</m> for any <m>m\in\N</m> with <m>m\geq 1</m>. <m>\square</m></p>
+        <p>Así, hemos mostrado que <m>\left(\bigcap_{i=1}^{n+1} A_i\right)^c=\bigcup_{i=1}^{n+1} A_i^c</m>.</p>
+            <p>Por lo tanto, mediante una demostración por el principio de inducción matemática, <m>\left(\bigcap_{i=1}^m A_i\right)^c=\bigcup_{i=1}^m A_i^c</m> para cualquier <m>m\in\N</m> con <m>m\geq 1</m>. <m>\square</m></p>
     </proof>
 </example>
 </section> 

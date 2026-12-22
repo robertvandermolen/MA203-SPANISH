@@ -1,101 +1,101 @@
 <subsection xml:id="sec-4-1-1-what-we-assume" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>What We Can Assume</title>
+    <title>Lo que podemos suponer</title>
 
     <p>
-        As this is the first chapter of actual proving we will begin 
-    with a detailed list!
+        Como este es el primer capítulo en el que de verdad vamos a demostrar, ¡comenzaremos 
+    con una lista detallada!
     </p>
 <p>
-    <alert>Things you can assume without mentioning:</alert>
+    <alert>Cosas que puedes suponer sin mencionarlas:</alert>
 </p>
 <ol>
     <li>
         <p>
-            That adding/subtraction/multiplication of integers works like you think. For example
+            Que la suma, la resta y la multiplicación de enteros funcionan como crees. Por ejemplo,
             <me>2-3=-3+2</me>
         </p>
         <p>
-            <em>(Notice I did not say division! DO NOT use division in this chapter!)</em>
+            <em>(¡Fíjate en que no mencioné la división! ¡NO uses la división en este capítulo!)</em>
         </p>
     </li>
     <li>
         <p>
-            Basic college algebra like: <me>x^2-3x=x(x-3)</me>
+            Álgebra universitaria básica, como: <me>x^2-3x=x(x-3)</me>
         </p>
     </li>
     <li>
         <p>
-            Basic ordering properties of the integers such as: 
-            <me>1\lt2\text{ or }12\geq7\text{, etc.}</me>
+            Propiedades básicas del orden de los enteros, como: 
+            <me>1\lt2\text{ o }12\geq7\text{, etc.}</me>
         </p>
     </li>
 </ol>
 <p>
-    <alert>Things you can assume but MUST mention:</alert>
+    <alert>Cosas que puedes suponer, pero que DEBES mencionar:</alert>
 </p>
 <ol>
     <li>
-        <idx><h>closure of addition</h></idx>
+        <idx><h>clausura de la suma</h></idx>
         <p>
-            Closure of addition in the Integers:
+            Clausura de la suma en los enteros:
         </p>
         <p>
-            If <m>x\in\Z</m> and <m>y\in\Z</m> then <m>(x+y)\in\Z</m>
+            Si <m>x\in\Z</m> e <m>y\in\Z</m>, entonces <m>(x+y)\in\Z</m>
         </p>
         <p>
-            "when you add two integers you get an integer..."
-        </p>
-    </li>
-    <li>
-        <p>
-            Closure of subtraction in the Integers:
-        </p>
-        <p>
-            If <m>x\in\Z</m> and <m>y\in\Z</m> then <m>(x-y)\in\Z</m>
-        </p>
-        <p>
-            "when you subtract two integers you get an integer..."
+            “cuando sumas dos enteros, obtienes un entero...”
         </p>
     </li>
     <li>
-        <idx><h>closure of multiplication</h></idx>
         <p>
-            Closure of multiplication in the Integers:
+            Clausura de la resta en los enteros:
         </p>
         <p>
-            If <m>x\in\Z</m> and <m>y\in\Z</m> then <m>(x\cdot y)\in\Z</m>
+            Si <m>x\in\Z</m> e <m>y\in\Z</m>, entonces <m>(x-y)\in\Z</m>
         </p>
         <p>
-            "when you multiply two integers you get an integer..."
+            “cuando restas dos enteros, obtienes un entero...”
+        </p>
+    </li>
+    <li>
+        <idx><h>clausura de la multiplicación</h></idx>
+        <p>
+            Clausura de la multiplicación en los enteros:
+        </p>
+        <p>
+            Si <m>x\in\Z</m> e <m>y\in\Z</m>, entonces <m>(x\cdot y)\in\Z</m>
+        </p>
+        <p>
+            “cuando multiplicas dos enteros, obtienes un entero...”
         </p>
     </li>
     
     <li>
         <p>
-            Any Theorem/Lemma/Corollary given in this chapter, unless otherwise stated.
+            Cualquier teorema, lema o corolario dado en este capítulo, a menos que se indique lo contrario.
         </p>
     </li>
     <li>
-        <idx><h>division algorithm</h></idx>
+        <idx><h>algoritmo de la división</h></idx>
         <p>
-            <term>The Division Algorithm</term>
+            <term>El algoritmo de la división</term>
         </p>
         <p>
-            <m>\forall a,b\in\Z</m>, with <m>a\neq0</m>, <m>\exists! q,r\in\Z</m> such that
+            <m>\forall a,b\in\Z</m>, con <m>a\neq0</m>, <m>\exists! q,r\in\Z</m> tales que
             <me>
                 b=aq+r
-            </me>
-            where <m>0\leq r\lt |a|</m>. The <m>q</m> is called the <term>quotient</term> and the 
-            <m>r</m> is called the <term>remainder</term>.
+            </me>,
+            donde <m>0\leq r\lt |a|</m>. El <m>q</m> se llama <term>cociente</term> y el 
+            <m>r</m> se llama <term>residuo</term>.
             
         </p>
         <p>
-            (once we have enough tools we will prove this <xref ref="prop-div-algo"/> but for now we will assume it)
+            (cuando tengamos suficientes herramientas, lo demostraremos en la <xref ref="prop-div-algo"/>, pero por ahora lo supondremos)
         </p>
     </li>
 </ol>
 <p>
-    For anything else... just don't assume it! If you can't do a proof without making the assumption you
-    want just write that in your proof! We can work on it from there!
+    Cualquier otra cosa... ¡simplemente no la supongas! Si no puedes hacer una demostración sin hacer la suposición que
+    quieres, ¡escríbela en tu demostración! ¡A partir de ahí podemos trabajar!
 </p>
 </subsection>

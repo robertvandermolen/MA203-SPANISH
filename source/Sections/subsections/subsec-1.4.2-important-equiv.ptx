@@ -1,46 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="subsec-2-4-2-important-equiv" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Some Important Equivalences</title>
+    <title>Algunas equivalencias importantes</title>
     
     
-    <p>There are a number of logical equivalences that are <em>very</em> important to become familiar with. 
-        We will build some of these truth tables for you, and leave the rest for exercises.
+    <p>Hay varias equivalencias lógicas con las que es <em>muy</em> importante familiarizarse. 
+        Construiremos algunas de esas tablas de verdad y dejaremos el resto como ejercicio.
     </p>
     <historical>
         <image source="/images/De_Morgan_Augustus.jpg">
             <shortdescription>Augustus De Morgan</shortdescription>
         </image>
         <p>
-            Augustus De Morgan (27 June 1806 - 18 March 1871) was a British mathematician and logician. 
-            He is best known for De Morgan's laws, relating logical conjunction, disjunction, and negation, 
-            and for coining the term "mathematical induction", the underlying principles of which he formalized. 
-            De Morgan's contributions to logic are heavily used in many branches of mathematics, including set 
-            theory and probability theory, as well as other related fields such as computer science. 
+            Augustus De Morgan (27 de junio de 1806 - 18 de marzo de 1871) fue un matemático y lógico británico. 
+            Es conocido sobre todo por las leyes de De Morgan, que relacionan la conjunción, la disyunción y la negación lógicas, 
+            y por acuñar el término “inducción matemática”, cuyos principios fundamentales formalizó. 
+            Las contribuciones de De Morgan a la lógica se usan ampliamente en muchas ramas de las matemáticas, incluidas la teoría 
+            de conjuntos y la teoría de la probabilidad, así como en otros campos relacionados, como las ciencias de la computación. 
         </p>
         <p>
-            *information from Wikipedia*
+            *información tomada de Wikipedia*
         </p>
        </historical>
 <theorem xml:id="thm-logic-laws">
-    <idx><h>logic laws</h></idx>
-    <idx><h>logic laws</h><h>double negation</h></idx>
-    <idx><h>logic laws</h><h>commutativity</h></idx>
-    <idx><h>logic laws</h><h>distributive</h></idx>
-    <idx><h>logic laws</h><h>absorption</h></idx>
-    <idx><h>logic laws</h><h>DeMorgan's</h></idx>
-    <idx><h>logic laws</h><h>associativity</h></idx>
-    <idx><h>logic laws</h><h>contrapositive</h></idx>
-    <idx><h>logic laws</h><h>Rob's Law</h></idx>
-    <idx><h>double negation</h></idx>
-    <idx><h>commutativity</h></idx>
-    <idx><h>distributive</h></idx>
-    <idx><h>absorption</h></idx>
-    <idx><h>DeMorgan's</h></idx>
-    <idx><h>associativity</h></idx>
-    <idx><h>contrapositive</h></idx>
-    <idx><h>Rob's Law</h></idx>
-    <title>Logic Laws</title>
+    <idx><h>leyes de la lógica</h></idx>
+    <idx><h>leyes de la lógica</h><h>doble negación</h></idx>
+    <idx><h>leyes de la lógica</h><h>conmutativas</h></idx>
+    <idx><h>leyes de la lógica</h><h>distributivas</h></idx>
+    <idx><h>leyes de la lógica</h><h>idempotencia</h></idx>
+    <idx><h>leyes de la lógica</h><h>De Morgan</h></idx>
+    <idx><h>leyes de la lógica</h><h>asociativas</h></idx>
+    <idx><h>leyes de la lógica</h><h>contrapositiva</h></idx>
+    <idx><h>leyes de la lógica</h><h>ley de Rob</h></idx>
+    <idx><h>doble negación</h></idx>
+    <idx><h>conmutatividad</h></idx>
+    <idx><h>distributividad</h></idx>
+    <idx><h>idempotencia</h></idx>
+    <idx><h>De Morgan, leyes de</h></idx>
+    <idx><h>asociatividad</h></idx>
+    <idx><h>contrapositiva</h></idx>
+    <idx><h>ley de Rob</h></idx>
+    <title>Leyes de la lógica</title>
     
     
     <statement>
@@ -58,7 +58,7 @@
                     
                 </p>
                 <p>
-                    Double negation Law
+                    Ley de la doble negación
                 </p>
             </sidebyside>
             <sidebyside >
@@ -77,7 +77,7 @@
                     </ul>
                 </p>
                 <p>
-                    Commutativity Laws
+                    Leyes conmutativas
                 </p>
             </sidebyside>
             <sidebyside>
@@ -88,7 +88,7 @@
                     </ul>
                 </p>
                 <p>
-                    Distributivity Laws
+                    Leyes distributivas
                 </p>
             </sidebyside>
             <sidebyside>
@@ -99,7 +99,7 @@
                     </ul>
                 </p>
                 <p>
-                    Absorption Laws
+                    Leyes de idempotencia
                 </p>
             </sidebyside>
             <sidebyside>
@@ -110,7 +110,7 @@
                     </ul>
                 </p>
                 <p>
-                    DeMorgan's Law
+                    Leyes de De Morgan
                 </p>
             </sidebyside>
             <sidebyside>
@@ -121,7 +121,7 @@
                     </ul>
                 </p>
                 <p>
-                    Associativity Laws
+                    Leyes asociativas
                 </p>
             </sidebyside>
             <sidebyside>
@@ -135,7 +135,7 @@
                     </ul>
                 </p>
                 <p>
-                    Contrapositive
+                    Contrapositiva
                 </p>
             </sidebyside>
             <sidebyside>
@@ -149,7 +149,7 @@
                     </ul>
                 </p>
                 <p>
-                    Rob's Law
+                    Ley de Rob
                 </p>
             </sidebyside>
         </sbsgroup>
@@ -159,14 +159,14 @@
 
 <proof>
     <p>
-        We saw the double negation law in <xref ref="ex-double-negation"/>.
+        Ya vimos la ley de la doble negación en el <xref ref="ex-double-negation"/>.
     </p>
     <p>
-        Next we will build the truth tables for two important ones, namely Rob's Law and contrapositive, 
-        then leave the rest as an exercise.
+        A continuación construiremos las tablas de verdad de dos leyes importantes, la contrapositiva y la ley de Rob, 
+        y dejaremos el resto como ejercicio.
     </p>
     <figure>
-  <idx><h>contrapositive</h><h>truth table</h></idx>
+  <idx><h>contrapositiva</h><h>tabla de verdad</h></idx>
         <tabular halign="center">
           <row header="yes" bottom="minor" >
             <cell><m>P</m></cell>
@@ -177,41 +177,41 @@
             <cell><m>(\sim Q)\implies (\sim P)</m></cell>
           </row>
           <row>
-            <cell>T</cell>
-            <cell>T</cell>
-            <cell><em>T</em></cell>
+            <cell>V</cell>
+            <cell>V</cell>
+            <cell><em>V</em></cell>
             <cell>F</cell>
             <cell>F</cell>
-            <cell><em>T</em></cell>
+            <cell><em>V</em></cell>
           </row>
           <row>
-            <cell>T</cell>
+            <cell>V</cell>
             <cell>F</cell>
             <cell><em>F</em></cell>
             <cell>F</cell>
-            <cell>F</cell>
+            <cell>V</cell>
             <cell><em>F</em></cell>
           </row>
           <row>
             <cell>F</cell>
-            <cell>T</cell>
-            <cell><em>T</em></cell>
-            <cell>T</cell>
-            <cell>T</cell>
-            <cell><em>T</em></cell>
+            <cell>V</cell>
+            <cell><em>V</em></cell>
+            <cell>V</cell>
+            <cell>F</cell>
+            <cell><em>V</em></cell>
           </row>
           <row>
             <cell>F</cell>
             <cell>F</cell>
-            <cell><em>T</em></cell>
-            <cell>T</cell>
-            <cell>T</cell>
-            <cell><em>T</em></cell>
+            <cell><em>V</em></cell>
+            <cell>V</cell>
+            <cell>V</cell>
+            <cell><em>V</em></cell>
           </row>
         </tabular>
       </figure>
     <figure>
-    <idx><h>Rob's Law</h><h>truth table</h></idx>
+    <idx><h>ley de Rob</h><h>tabla de verdad</h></idx>
   <p></p>
         <tabular halign="center">
           <row header="yes" bottom="minor" >
@@ -222,14 +222,14 @@
             <cell><m>(\sim P)\vee Q</m></cell>
           </row>
           <row>
-            <cell>T</cell>
-            <cell>T</cell>
-            <cell><em>T</em></cell>
+            <cell>V</cell>
+            <cell>V</cell>
+            <cell><em>V</em></cell>
             <cell>F</cell>
-            <cell><em>T</em></cell>
+            <cell><em>V</em></cell>
           </row>
           <row>
-            <cell>T</cell>
+            <cell>V</cell>
             <cell>F</cell>
             <cell><em>F</em></cell>
             <cell>F</cell>
@@ -237,17 +237,17 @@
           </row>
           <row>
             <cell>F</cell>
-            <cell>T</cell>
-            <cell><em>T</em></cell>
-            <cell>T</cell>
-            <cell><em>T</em></cell>
+            <cell>V</cell>
+            <cell><em>V</em></cell>
+            <cell>V</cell>
+            <cell><em>V</em></cell>
           </row>
           <row>
             <cell>F</cell>
             <cell>F</cell>
-            <cell><em>T</em></cell>
-            <cell>T</cell>
-            <cell><em>T</em></cell>
+            <cell><em>V</em></cell>
+            <cell>V</cell>
+            <cell><em>V</em></cell>
           </row>
         </tabular>
       </figure>

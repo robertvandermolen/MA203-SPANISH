@@ -1,139 +1,139 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-2-1-propositions" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Propositions and Connectives</title>
+<title>Proposiciones y conectivos</title>
 <introduction>
     <p>
-        I have heard many students say things like "I'm a math major not an English major."
-        This sentiment becomes further and further from the truth as you continue your journey in 
-        the major of mathematics. For one, you begin to see mathematics as a language itself, with 
-        its own grammar and rules. And in particular in this course, you begin to only write paragraphs
-        in exchange for the string of symbols and numbers from your calculus courses. As we begin our journey into 
-        abstract mathematics we need to do the exact opposite of this sentiment, and instead examine 
-        how language works, specifically how language handles truth.</p>
+        He oído a muchos estudiantes decir cosas como “yo estudio matemáticas, no letras”.
+        Esa idea se aleja cada vez más de la verdad a medida que avanzas en tu viaje por 
+        la carrera de matemáticas. Para empezar, comienzas a ver las matemáticas como un lenguaje en sí mismo, con 
+        su propia gramática y sus propias reglas. Y, en este curso en particular, comienzas a escribir solo párrafos
+        en lugar de las cadenas de símbolos y números de tus cursos de cálculo. Al comenzar nuestro viaje hacia las 
+        matemáticas abstractas, tenemos que hacer exactamente lo contrario de lo que sugiere esa idea y examinar 
+        cómo funciona el lenguaje; específicamente, cómo maneja la verdad.</p>
         <p>
-        In English, as in many languages, there are many types of sentences - some more complicated than others. We will
-        now be concerning ourselves with the truth of a sentence. This is the hallmark of proving: only writing sentences
-        that are true, so that our conclusions are then true.  
+        En español, como en muchos idiomas, hay muchos tipos de oraciones, unas más complicadas que otras. Ahora
+        nos ocuparemos de la verdad de una oración. Este es el sello distintivo de demostrar: escribir solo oraciones
+        que sean verdaderas, para que nuestras conclusiones también lo sean.  
     </p>
     
 </introduction>
 
 <subsection  xml:id="sec-2-1-1-props-and-neg" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Propositions and Negation</title>
+    <title>Proposiciones y negación</title>
     
     <p>
-        Even though many statements/sentences can be true or can be false, it doesn't make sense to say that any sentence 
-        that you could write is true or not. For example there are <em>questions</em> 
-        such as <em>"Where is my phone?"</em> or <em>exclamations</em> like <em>"Oh no!"</em> Both of these examples are 
-        indeed complete sentences, as in, they express a complete thought, but are neither true nor false.
+        Aunque muchos enunciados u oraciones pueden ser verdaderos o falsos, no tiene sentido decir que cualquier oración 
+        que pudieras escribir es verdadera o falsa. Por ejemplo, hay <em>preguntas</em>, 
+        como <em>“¿Dónde está mi teléfono?”</em>, o <em>exclamaciones</em>, como <em>“¡Ay, no!”</em>. Ambos ejemplos son, 
+        en efecto, oraciones completas, pues expresan una idea completa, pero no son ni verdaderas ni falsas.
     </p>
 <definition>
-    <title>Proposition</title>
+    <title>Proposición</title>
     
-<idx>proposition</idx>
-<p>A <term>proposition</term> is a sentence that can take only one of two values: truth or false. 
+<idx>proposición</idx>
+<p>Una <term>proposición</term> es una oración que puede tomar solo uno de dos valores: verdadero o falso. 
     </p>
 </definition>
 <p>
     <example xml:id="prop-example">
-        <title>Some Examples of Propostions</title>
-        <idx>proposition</idx>
-        <p>The following are examples of propositions:</p>
+        <title>Algunos ejemplos de proposiciones</title>
+        <idx>proposición</idx>
+        <p>Los siguientes son ejemplos de proposiciones:</p>
         <ol marker="(A)">
             <li><m>2+5=4</m></li>
-            <li>The gazel will become the only living animal on earth by the year 2525.</li>
-            <li>Galileo Galilei had bacon on his eleventh birthday.</li>
+            <li>La gacela será el único animal vivo en la Tierra para el año 2525.</li>
+            <li>Galileo Galilei comió tocineta en su undécimo cumpleaños.</li>
         </ol>
     </example></p>
    <p>
-    Some propositions, like (A) in <xref ref="prop-example"/> have clear truth values, that is, we can easily
-    determine if the statement is either True or False (but not both). Perhaps, to untangle the last sentence, it
-    is clear that (A) in <xref ref="prop-example"/> is False.    
+    Algunas proposiciones, como la (A) del <xref ref="prop-example"/>, tienen valores de verdad claros; es decir, podemos determinar fácilmente
+    si el enunciado es verdadero o falso (pero no ambas cosas). Para desenredar la oración anterior:
+    está claro que la (A) del <xref ref="prop-example"/> es falsa.    
     </p>
     <p>
-        Yet, the remaining (B) and (C) in <xref ref="prop-example"/>, cannot be easily determined if they are True or False
-            (unless of course you are reading this after 2525) but nonetheless they are either True or False (and not both)
-            whether or not we can determine which one.
+        En cambio, no es fácil determinar si las restantes, (B) y (C) del <xref ref="prop-example"/>, son verdaderas o falsas
+            (a menos, claro, que estés leyendo esto después del año 2525). De todos modos, cada una es verdadera o falsa (y no ambas cosas),
+            podamos o no determinar cuál de las dos.
     </p>
     <p>
             <example xml:id="not-prop-example">
-                <title>Some Examples of Sentences that are not Propositions</title>
+                <title>Algunos ejemplos de oraciones que no son proposiciones</title>
                 
                 
-       <p> The following are sentences that are NOT propositions:</p>
+       <p> Las siguientes son oraciones que NO son proposiciones:</p>
        <ol marker="(A)">
-        <li>Stop!</li>    
-        <li>She has my phone.</li>
+        <li>¡Detente!</li>    
+        <li>Ella tiene mi teléfono.</li>
             <li><m>x+2=4</m></li>
-            <li>This sentence is false.</li>
+            <li>Esta oración es falsa.</li>
             </ol>
     </example>
 </p>
 <p>
-    <idx><h>paradox</h></idx>
-  For examples (B) and (C) in <xref ref="not-prop-example"/> are not propositions because (B) depends on who "She" is to
-  determine its truth value, while in (C) it depends on what "<m>x</m>" is, for example when <m>x</m> is 2 it is True, but when <m>x</m> 
-  is 3 it is False. Example (A) from <xref ref="not-prop-example"/> is an exclamation and is neither True nor False. Finally, (D) from 
-  <xref ref="not-prop-example"/> is known as a <term>paradox</term>. If the statement “This sentence is false” is true,
-  then by its meaning it must be false. On the other hand, if the given statement is false, then what it claims is false, 
-  so it must be true.
+    <idx><h>paradoja</h></idx>
+  Las oraciones (B) y (C) del <xref ref="not-prop-example"/> no son proposiciones porque el valor de verdad de (B) depende de quién es
+  “ella”, mientras que el de (C) depende de cuánto vale “<m>x</m>”; por ejemplo, cuando <m>x</m> es 2, es verdadera, pero cuando <m>x</m> 
+  es 3, es falsa. La oración (A) del <xref ref="not-prop-example"/> es una exclamación y no es ni verdadera ni falsa. Por último, la (D) del 
+  <xref ref="not-prop-example"/> se conoce como una <term>paradoja</term>. Si el enunciado “Esta oración es falsa” es verdadero,
+  entonces, por su significado, tiene que ser falso. Por otro lado, si el enunciado es falso, entonces lo que afirma es falso, 
+  así que tiene que ser verdadero.
 </p>
 
 <p>
-    In our journey of learning propositional logic we will often find it necessary to discuss arbitrary propositions.
-    To do so we will try and use capital letters such as: <m>P</m>, <m>Q</m>, <m>R</m>, <m>S</m>, and <m>T</m>. 
+    En nuestro viaje por la lógica proposicional, a menudo necesitaremos hablar de proposiciones arbitrarias.
+    Para eso trataremos de usar letras mayúsculas como <m>P</m>, <m>Q</m>, <m>R</m>, <m>S</m> y <m>T</m>. 
 </p>
 
 <p>
-    There are many ways to create new propositions from old ones. Our first tool to do just that is the logical <term>negation</term>.
+    Hay muchas maneras de crear proposiciones nuevas a partir de las que ya tenemos. Nuestra primera herramienta para hacerlo es la <term>negación</term> lógica.
 </p>
 
-<!--negation defintion-->
+<!--definición de negación-->
 <p>
 <definition xml:id="def-negation">
-    <title>Negation</title>
-    <idx>negation</idx>
+    <title>Negación</title>
+    <idx>negación</idx>
     
-    <p>Given a proposition <m>P</m>,</p>
+    <p>Dada una proposición <m>P</m>,</p>
     <statement>
         <p>
-            The <term>negation</term> of <m>P</m>, denoted <m>\sim P</m>, is the proposition
+            la <term>negación</term> de <m>P</m>, denotada <m>\sim P</m>, es la proposición
         </p>
         <p>
-            "<alert>not</alert> <m>P</m>"
+            “<alert>no</alert> <m>P</m>”.
         </p>
         <p>
-            <m>\sim P</m> is true exactly when <m>P</m> is false.
+            <m>\sim P</m> es verdadera exactamente cuando <m>P</m> es falsa.
         </p>
     </statement>
 </definition>
 </p>
 
 <p>
-    It is noteworthy that the symbol <m>\neg</m> can be found in many texts for the negation as well. The negation
-    is simply the opposite of the proposition.
+    Cabe señalar que en muchos textos también se usa el símbolo <m>\neg</m> para la negación. La negación
+    es simplemente lo opuesto de la proposición.
 </p>
 <p>
     <example xml:id="ex-negation">
-        <title>Some Negation Examples</title>
-        <idx>negation</idx>
+        <title>Algunos ejemplos de negación</title>
+        <idx>negación</idx>
         <p>
             <ol marker="(A)">
                 <li>
                     <p>
-                        <m>P</m>: The sky is purple.
+                        <m>P</m>: El cielo es morado.
                     </p>
                     <p>
-                        <m>\sim P</m>: The sky is not purple.
+                        <m>\sim P</m>: El cielo no es morado.
                     </p>
                 </li>
                 <li>
                     <p>
-                        <m>P</m>: It is raining right now at SMWC.
+                        <m>P</m>: En este momento está lloviendo en SMWC.
                     </p>
                     <p>
-                        <m>\sim P</m>: It is not raining right now at SMWC.
+                        <m>\sim P</m>: En este momento no está lloviendo en SMWC.
                     </p>
                 </li>
             </ol>
@@ -144,68 +144,68 @@
 
 </subsection>
 <subsection  xml:id="sec-2-1-2-connect" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Connectives and Compound Propositions</title>
+    <title>Conectivos y proposiciones compuestas</title>
 <p>
     <idx>simple</idx>
-    <idx><h>compound</h></idx>
-    <idx><h>atomic</h></idx>
-    In <xref ref="prop-example" /> the propositions are all <term>simple</term> or <term>atomic</term> in the sense
-    that they do not have any other propositions as components. <term>Compound</term> propositions can be formed by using connective words, 
-    connecting more than one proposition.
+    <idx><h>compuesta</h></idx>
+    <idx><h>atómica</h></idx>
+    En el <xref ref="prop-example" />, todas las proposiciones son <term>simples</term> o <term>atómicas</term>, en el sentido
+    de que no tienen otras proposiciones como componentes. Las proposiciones <term>compuestas</term> se forman usando palabras conectivas 
+    que unen más de una proposición.
 </p>
-<!--conjuncation defintion-->
+<!--definición de conjunción-->
 <definition xml:id="def-conjunction">
-    <title>Conjunction</title>
-    <idx>conjunction</idx>
-    <idx><h>and</h></idx>
-    <p>Given propositions <m>P</m> and <m>Q</m>,</p>
+    <title>Conjunción</title>
+    <idx>conjunción</idx>
+    <idx><h>y</h></idx>
+    <p>Dadas las proposiciones <m>P</m> y <m>Q</m>,</p>
     <statement>
         <p>
-        The <term>conjunction</term> of <m>P</m> and <m>Q</m>, denoted <m>P\wedge Q</m>,
-        is the proposition:
+        la <term>conjunción</term> de <m>P</m> y <m>Q</m>, denotada <m>P\wedge Q</m>,
+        es la proposición:
         </p>
-        <p>"<m>P</m> <alert>and</alert> <m>Q</m>"</p>
+        <p>“<m>P</m> <alert>y</alert> <m>Q</m>”.</p>
         <p>
-            <m>P\wedge Q</m> is true exactly when <em>both</em> <m>P</m> and <m>Q</m> are true!
+            ¡<m>P\wedge Q</m> es verdadera exactamente cuando <em>ambas</em>, <m>P</m> y <m>Q</m>, son verdaderas!
         </p>
     </statement>
 </definition>
-<p>We will see throughout this course that many different words in English can be used for our propositions
-    with the same meaning. For example, but, while, and although are usually translated symbolically
-    with the conjunction connective. An example of this, using the propositions 
-    from (A) in <xref ref="ex-conjunction"/> below, is we could 
-    write "It is not raining outside but I do  have my umbrella" symbolically as "<m>(\sim P)\wedge Q</m>."
+<p>A lo largo de este curso veremos que en español se pueden usar muchas palabras distintas en nuestras proposiciones
+    con el mismo significado. Por ejemplo, “pero”, “mientras que” y “aunque” suelen traducirse simbólicamente
+    con el conectivo de la conjunción. Un ejemplo de esto, usando las proposiciones 
+    de (A) en el <xref ref="ex-conjunction"/>, que aparece más abajo, es que podríamos 
+    escribir “No está lloviendo afuera, pero sí tengo un paraguas” simbólicamente como “<m>(\sim P)\wedge Q</m>”.
 </p>
 <p>
 <example xml:id="ex-conjunction">
-    <title>Some Conjunction Examples</title>
-    <idx>conjunction</idx>
-    <idx><h>and</h></idx>
+    <title>Algunos ejemplos de conjunción</title>
+    <idx>conjunción</idx>
+    <idx><h>y</h></idx>
     <ol marker="(A)">
-   <li> <p><m>P</m> : "It is raining outside."</p>
-                <p><m>Q</m> : "I have an umbrella."</p>
-                <p><m>P\wedge Q </m> : It is raining outside and I have an umbrella.</p>
+   <li> <p><m>P</m>: “Está lloviendo afuera”.</p>
+                <p><m>Q</m>: “Tengo un paraguas”.</p>
+                <p><m>P\wedge Q </m>: “Está lloviendo afuera y tengo un paraguas”.</p>
    </li>
    <li>
     <p>
-        <m>P</m>: "Leonardo di ser Piero da Vinci was born in Italy."
+        <m>P</m>: “Leonardo di ser Piero da Vinci nació en Italia”.
     </p>
     <p>
-        <m>Q</m>: "<m>\frac{\pi}{2}</m> is rational."
+        <m>Q</m>: “<m>\frac{\pi}{2}</m> es racional”.
     </p>
     <p>
-        <m>P\wedge Q</m>: "Leonardo di ser Piero da Vinci was born in Italy and <m>\frac{\pi}{2}</m> is rational."
+        <m>P\wedge Q</m>: “Leonardo di ser Piero da Vinci nació en Italia y <m>\frac{\pi}{2}</m> es racional”.
     </p>
    </li>
    <li>
     <p>
-        <m>P</m>: "DNA stores information about how to build cells"
+        <m>P</m>: “El ADN almacena información sobre cómo construir células”.
     </p>
     <p>
-        <m>Q</m>: "Archaea are prokaryotes"
+        <m>Q</m>: “Las arqueas son procariotas”.
     </p>
     <p>
-        <m>P\wedge Q</m>: "DNA stores information about how to build cells and Archaea are prokaryotes"
+        <m>P\wedge Q</m>: “El ADN almacena información sobre cómo construir células y las arqueas son procariotas”.
     </p>
    </li>
 </ol>
@@ -213,59 +213,59 @@
 </example>
 </p>
 
-<!--disjuncation defintion-->
+<!--definición de disyunción-->
 <definition xml:id="def-disjunction">
-    <title>Disjunction</title>
+    <title>Disyunción</title>
     
-    <idx><h>disjunction</h></idx>
-    <idx><h>or</h></idx>
-    <p>Given propositions <m>P</m> and <m>Q</m>,</p>
+    <idx><h>disyunción</h></idx>
+    <idx><h>o</h></idx>
+    <p>Dadas las proposiciones <m>P</m> y <m>Q</m>,</p>
 <statement>
-    <p>The <term>disjunction</term> of <m>P</m> and <m>Q</m>, denoted <m>P\vee Q</m>, 
-        is the proposition:</p>
-        <p>"<m>P</m> <alert>or</alert> <m>Q</m>"</p>
-        <p><m>P\vee Q</m> is true exactly 
-            when <em>at least one of</em> <m>P</m> or <m>Q</m> are true.</p>
+    <p>la <term>disyunción</term> de <m>P</m> y <m>Q</m>, denotada <m>P\vee Q</m>, 
+        es la proposición:</p>
+        <p>“<m>P</m> <alert>o</alert> <m>Q</m>”.</p>
+        <p><m>P\vee Q</m> es verdadera exactamente 
+            cuando <em>al menos una de las dos</em>, <m>P</m> o <m>Q</m>, es verdadera.</p>
         </statement> 
 </definition>
 
 <p>
-    <idx><h>inclusive or</h></idx>
-    <idx><h>exclusive or</h></idx>
-    The logical disjunction is often referred to as the <term>inclusive or</term>, as it is still true when both
-    propositions are true. In English we often assume the use of the <term>exclusive or</term>, that is, when we use
-    the word <em>or</em> we most often mean only one of two choices. For example "would you like chicken or steak." When someone says this to you, you know 
-    immediately they do not mean that you can have both chicken and steak, that is not the case for the logical 
-    disjunction.
+    <idx><h>o inclusivo</h></idx>
+    <idx><h>o exclusivo</h></idx>
+    A la disyunción lógica se le suele llamar el <term>o inclusivo</term>, pues sigue siendo verdadera cuando ambas
+    proposiciones son verdaderas. En español muchas veces suponemos que se trata del <term>o exclusivo</term>; es decir, cuando usamos
+    la palabra <em>o</em>, casi siempre nos referimos a solo una de dos opciones. Por ejemplo, “¿Quieres pollo o bistec?”. Cuando alguien te pregunta esto, sabes 
+    de inmediato que no quiere decir que puedes comer tanto pollo como bistec. Ese no es el caso de la 
+    disyunción lógica.
 </p>
 <p>
 <example xml:id="ex-or">
-    <title>Some Disjunction Examples</title>
-    <idx><h>disjunction</h></idx>
-    <idx><h>or</h></idx>
+    <title>Algunos ejemplos de disyunción</title>
+    <idx><h>disyunción</h></idx>
+    <idx><h>o</h></idx>
     <p>
         <ol marker="(A)">
             <li>
                 <p>
-                    <m>P</m>: 10 is a composite.
+                    <m>P</m>: 10 es compuesto.
                 </p>
                 <p>
-                    <m>Q</m>: 4 is a prime.
+                    <m>Q</m>: 4 es primo.
                 </p>
                 <p>
-                    <m>P\vee Q</m>: 10 is a composite or 4 is prime.
+                    <m>P\vee Q</m>: 10 es compuesto o 4 es primo.
                 </p>
             </li>
 
             <li>
-                <p><m>P</m> : "I will do my homework."</p>
-                <p><m>Q</m> : "I will watch Star Wars."</p>
-                <p><m>P\vee Q</m> : "I will do my homework or I will watch Star Wars."</p>
+                <p><m>P</m>: “Haré mi tarea”.</p>
+                <p><m>Q</m>: “Veré <em>La guerra de las galaxias</em>”.</p>
+                <p><m>P\vee Q</m>: “Haré mi tarea o veré <em>La guerra de las galaxias</em>”.</p>
             </li>
             <li>
-                <p><m>P</m> : "I will do the dishes tonight."</p>
-                <p><m>Q</m> : "I am cooking tonight."</p>
-                <p><m>P\vee Q</m> : "I will do the dishes tonight or I am cooking tonight."</p>
+                <p><m>P</m>: “Esta noche lavaré los platos”.</p>
+                <p><m>Q</m>: “Esta noche cocino yo”.</p>
+                <p><m>P\vee Q</m>: “Esta noche lavaré los platos o esta noche cocino yo”.</p>
             </li>
             
         </ol>

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-1-4" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Exercises</title>
+<title>Ejercicios</title>
 <ol> 
 <li>
-    <p>Write truth tables for the following:</p>
+    <p>Escribe las tablas de verdad de las siguientes formas proposicionales:</p>
     <ol>
         
         <li><m>P \iff Q</m></li>
@@ -20,11 +20,11 @@
 </li>
 <li>
     <p>
-        Show the remaining laws are from <xref ref="thm-logic-laws"/> are true, using truth tables.
+        Muestra, usando tablas de verdad, que las leyes restantes del <xref ref="thm-logic-laws"/> son verdaderas.
     </p>
 </li>
 <li>
-    <p>Use a truth table to show whether the following are or are not equivalent:</p>
+    <p>Usa una tabla de verdad para mostrar si los siguientes pares son o no son equivalentes:</p>
         <ol>
             <li><m>[P\implies ((\sim Q)\wedge R)]</m>, <m>[(P\implies (\sim Q))\vee (P\implies R)]</m></li>
             <li><m>[((\sim P)\vee Q)\implies R]</m>, <m>[((\sim R)\implies P)\wedge (Q\implies R)]</m></li>
@@ -33,7 +33,7 @@
         </ol>
     </li>
     <li>
-    <p>Turn the first statement into the second one. Show your steps and state which logic laws from <xref ref="thm-logic-laws"/> you used to get there.</p>
+    <p>Convierte el primer enunciado en el segundo. Muestra tus pasos e indica qué leyes de la lógica del <xref ref="thm-logic-laws"/> usaste para llegar ahí.</p>
         <ol>
             <li><m>[P\implies ((\sim Q)\wedge R)]\equiv [(P\implies (\sim Q))\wedge (P\implies R)]</m></li>
             <li><m>[((\sim P)\vee Q)\implies R]\equiv [((\sim R)\implies P)\wedge (Q\implies R)]</m></li>
@@ -43,61 +43,61 @@
     </li>
     <li>
         <p>
-            Consider the statement <me>\exists x \in \mathbb{R} \text{ such that } x^3 = 3.</me> 
-            Which of the following are also ways of saying 
-            this statement? (identify all that apply)
+            Considera el enunciado <me>\exists x \in \mathbb{R} \text{ tal que } x^3 = 3.</me> 
+            ¿Cuáles de las siguientes también son maneras de expresar 
+            este enunciado? (identifica todas las que correspondan)
             <ol>
-                <li>There is at least one real number whose cube is 3.</li>
-                <li>The cube of each real number is 3.</li>
-                <li>Some real numbers have cube 3.</li>
-                <li>The number <m>x</m> has cube 3, for some real number <m>x</m>.</li>
-                <li>If <m>x</m> is a real number, then <m>x^3=3</m>.</li>
-                <li>All real numbers have cube 3.</li>
+                <li>Hay al menos un número real cuyo cubo es 3.</li>
+                <li>El cubo de cada número real es 3.</li>
+                <li>El cubo de algunos números reales es 3.</li>
+                <li>El cubo del número <m>x</m> es 3, para algún número real <m>x</m>.</li>
+                <li>Si <m>x</m> es un número real, entonces <m>x^3=3</m>.</li>
+                <li>El cubo de todos los números reales es 3.</li>
             </ol>
         </p>
     </li>
     <li>
-        <p>Consider the statement <me>\forall n \in \mathbb{Z} \text{ if } n+1 \text{ is even then } n \text{ is odd.}</me> 
-            Which of the following are also
-            ways of saying this statement? (identify all that apply)
+        <p>Considera el enunciado <me>\forall n \in \mathbb{Z}\text{, si } n+1 \text{ es par, entonces } n \text{ es impar.}</me> 
+            ¿Cuáles de las siguientes también son
+            maneras de expresar este enunciado? (identifica todas las que correspondan)
             <ol>
-                <li>If the sum of an integer and one is even, then that integer is odd.</li>
-                <li>All integers are even once you add one and are odd.</li>
-                <li>Given any integer which once adding one is even, that integer must be odd.</li>
-                <li>For all integers, there are some which you add one then it is even.</li>
-                <li>Any integer which is even once adding one is odd.</li>
-                <li>All odd integers are even once adding one.</li>
+                <li>Si la suma de un entero y uno es par, entonces ese entero es impar.</li>
+                <li>Todos los enteros son pares cuando les sumas uno y son impares.</li>
+                <li>Dado cualquier entero que sea par al sumarle uno, ese entero tiene que ser impar.</li>
+                <li>De todos los enteros, hay algunos que son pares cuando les sumas uno.</li>
+                <li>Cualquier entero que sea par al sumarle uno es impar.</li>
+                <li>Todos los enteros impares son pares al sumarles uno.</li>
             </ol>
         </p>
     </li>
     <li>
         <p>
-            Translate the following English statements into symbolic sentences with quantifiers. The universe for each is given in the parenthetical.
+            Traduce los siguientes enunciados en español a oraciones simbólicas con cuantificadores. El universo de cada uno se da entre paréntesis.
         </p>
         <ol>
             <li>
                 <p>
-                    Not all math students are hardworking. (<m>\mathcal{U}=</m>all students)
+                    No todos los estudiantes de matemáticas son aplicados. (<m>\mathcal{U}=</m> todos los estudiantes)
                 </p>
             </li>
             <li>
                 <p>
-                    All math students are not hardworking. (<m>\mathcal{U}=</m>all students)
+                    Ningún estudiante de matemáticas es aplicado. (<m>\mathcal{U}=</m> todos los estudiantes)
                 </p>
             </li>
             <li>
                 <p>
-                    There is a smallest positive integer (<m>\mathcal{U}=\mathbb{R}</m>)
+                    Hay un entero positivo que es el más pequeño de todos. (<m>\mathcal{U}=\mathbb{R}</m>)
                 </p>
             </li>
             <li>
                 <p>
-                    Some people are happy and some people are not happy. (<m>\mathcal{U}=</m>all people)
+                    Algunas personas son felices y algunas personas no son felices. (<m>\mathcal{U}=</m> todas las personas)
                 </p>
             </li>
             <li>
                 <p>
-                    No one loves everybody (<m>\mathcal{U}=</m> all people)
+                    Nadie ama a todo el mundo. (<m>\mathcal{U}=</m> todas las personas)
                 </p>
             </li>
         </ol>
@@ -107,24 +107,24 @@
    
     
     <li>
-        <p>Rewrite the statement in English without using the symbols 
-            <m>\forall</m> or <m>\exists</m>. Express your answer as simply as possible. 
-            Then write a negation for the statement. Determine which statement is true, the original or the negation.
+        <p>Reescribe el enunciado en español sin usar los símbolos 
+            <m>\forall</m> ni <m>\exists</m>. Expresa tu respuesta de la manera más sencilla posible. 
+            Luego escribe una negación del enunciado. Determina cuál de los dos es verdadero, el original o la negación.
             <ol>
-                <li><m>\exists \text{ a book } b, \forall \text{ people } p, p \text{ has read } b.</m></li>
-                <li><m>\forall \text{ odd integers } n, \exists \text{ an integer } k \text{ such that } n=2k+1</m>.</li>
-                <li><m>\forall r \in \mathbb{Q}, \exists \text{ integers } a \text{ and } b \text{ such that } r=a/b</m>.</li>
+                <li><m>\exists \text{ un libro } b, \forall \text{ persona } p, p \text{ ha leído } b.</m></li>
+                <li><m>\forall \text{ entero impar } n, \exists \text{ un entero } k \text{ tal que } n=2k+1</m>.</li>
+                <li><m>\forall r \in \mathbb{Q}, \exists \text{ enteros } a \text{ y } b \text{ tales que } r=a/b</m>.</li>
               
             </ol>
         </p>
     </li>
     <li>
-        <p>Rewrite the statement formally using quantifiers and variables. Write the negation of the statement.
+        <p>Reescribe el enunciado formalmente usando cuantificadores y variables. Escribe la negación del enunciado.
             <ol>
-                <li>Everybody believes somebody.</li>
-                <li>Somebody believes everybody.</li>
-                <li>Any even integer equals some other integer plus 1.</li>
-                <li>The number of rows in any truth-table is <m>2^n</m> for some integer <m>n</m>.</li>
+                <li>Todo el mundo le cree a alguien.</li>
+                <li>Alguien le cree a todo el mundo.</li>
+                <li>Cualquier entero par es igual a algún otro entero más 1.</li>
+                <li>El número de filas de cualquier tabla de verdad es <m>2^n</m> para algún entero <m>n</m>.</li>
                 
             </ol>
         </p>

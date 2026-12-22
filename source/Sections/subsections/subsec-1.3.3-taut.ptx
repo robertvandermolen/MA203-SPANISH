@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="subsec-2-3-3-taut" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Tautologies and Contradictions</title>
+<title>Tautologías y contradicciones</title>
 <p>
-    Some of the strongest tools in proving are propositional statements that are either always true or always false.
+    Algunas de las herramientas más poderosas para demostrar son los enunciados proposicionales que son siempre verdaderos o siempre falsos.
 </p>
 <definition xml:id="def-tautology">
-  <title>Tautology</title>
-  <idx><h>tautology</h></idx>
+  <title>Tautología</title>
+  <idx><h>tautología</h></idx>
   
     <statement>
         <p>
-            A <term>tautology</term> is a propositional form that is true for any assignment of truth value to its components
+            Una <term>tautología</term> es una forma proposicional que es verdadera para cualquier asignación de valores de verdad a sus componentes.
         </p>
        
     </statement>
 </definition>
 <p>
-  <idx><h>law of the excluded middle</h></idx>
-    One of the most famous, and most meme'd is the <term>Law of the Excluded Middle</term>, <m>P\vee(\sim P)</m>, which is a 
-    tautology. It is the classic "to be or not to be," "today I will do my homework or I will not." We can use a truth table 
-    to see that this statement is always true. 
+  <idx><h>ley del tercero excluido</h></idx>
+    Una de las más famosas, y de las que más memes han inspirado, es la <term>ley del tercero excluido</term>, <m>P\vee(\sim P)</m>, que es una 
+    tautología. Es el clásico “ser o no ser”, “hoy haré mi tarea o no la haré”. Podemos usar una tabla de verdad 
+    para ver que este enunciado es siempre verdadero. 
 </p>
 <figure >
     <tabular halign="center">
@@ -30,14 +30,14 @@
         <cell><m>P\vee (\sim P)</m></cell>
       </row>
       <row>
-        <cell>T</cell>
+        <cell>V</cell>
         <cell>F</cell>
-        <cell>T</cell>
+        <cell>V</cell>
       </row>
       <row>
         <cell>F</cell>
-        <cell>T</cell>
-        <cell>T</cell>
+        <cell>V</cell>
+        <cell>V</cell>
       </row>
      
     </tabular>
@@ -45,7 +45,7 @@
 </figure>
 
 <p>
-    Another example, that may not immediately be as obvious is <me>(P\vee Q)\vee[(\sim P)\wedge(\sim Q)]</me>
+    Otro ejemplo, que quizás no sea tan obvio a primera vista, es <me>(P\vee Q)\vee[(\sim P)\wedge(\sim Q)]</me>
 </p>
 
 <figure >
@@ -60,56 +60,56 @@
         <cell><m>(P\vee Q)\vee[(\sim P)\wedge(\sim Q)]</m></cell>
       </row>
       <row>
-        <cell>T</cell>
-        <cell>T</cell>
-        <cell>T</cell>
+        <cell>V</cell>
+        <cell>V</cell>
+        <cell>V</cell>
         <cell>F</cell>
         <cell>F</cell>
         <cell>F</cell>
-        <cell>T</cell>
+        <cell>V</cell>
       </row>
       <row>
-        <cell>T</cell>
+        <cell>V</cell>
         <cell>F</cell>
-        <cell>T</cell>
+        <cell>V</cell>
         <cell>F</cell>
-        <cell>T</cell>
+        <cell>V</cell>
         <cell>F</cell>
-        <cell>T</cell>
-      </row>
-      <row>
-        <cell>F</cell>
-        <cell>T</cell>
-        <cell>T</cell>
-        <cell>T</cell>
-        <cell>F</cell>
-        <cell>F</cell>
-        <cell>T</cell>
+        <cell>V</cell>
       </row>
       <row>
         <cell>F</cell>
+        <cell>V</cell>
+        <cell>V</cell>
+        <cell>V</cell>
         <cell>F</cell>
         <cell>F</cell>
-        <cell>T</cell>
-        <cell>T</cell>
-        <cell>T</cell>
-        <cell>T</cell>
+        <cell>V</cell>
+      </row>
+      <row>
+        <cell>F</cell>
+        <cell>F</cell>
+        <cell>F</cell>
+        <cell>V</cell>
+        <cell>V</cell>
+        <cell>V</cell>
+        <cell>V</cell>
       </row>
     </tabular>
   </figure>
 <definition xml:id="def-contradiction">
-  <title>Contradiction</title>
+  <title>Contradicción</title>
   
-  <idx><h>contradiction</h></idx>
+  <idx><h>contradicción</h></idx>
   <statement>
     <p>
-      A <term>contradiction</term> is a propositional form that is false for any assignment of truth value to its components.
+      Una <term>contradicción</term> es una forma proposicional que es falsa para cualquier asignación de valores de verdad a sus componentes.
   </p>
   </statement>
 </definition>
   <p>
-  An example of a contradiction is the famous <m>P\wedge (\sim P)</m>. This is the 
-  classic "I will go to bed early and I will not go to bed early."
+  Un ejemplo de contradicción es la famosa <m>P\wedge (\sim P)</m>. Es el 
+  clásico “me acostaré temprano y no me acostaré temprano”.
 </p>
 <figure >
   <tabular halign="center">
@@ -119,13 +119,13 @@
       <cell><m>P\wedge(\sim P)</m></cell>
     </row>
     <row>
-      <cell>T</cell>
+      <cell>V</cell>
       <cell>F</cell>
       <cell>F</cell>
     </row>
     <row>
       <cell>F</cell>
-      <cell>T</cell>
+      <cell>V</cell>
       <cell>F</cell>
     </row>
   </tabular>
@@ -133,7 +133,7 @@
 </figure>
 
 <p>
-  Another example of a contradiction is: <m>\sim[P\vee(\sim P)]</m>, that is of course just a negation of a tautology.
+  Otro ejemplo de contradicción es <m>\sim[P\vee(\sim P)]</m>, que, por supuesto, no es más que la negación de una tautología.
 </p>
 <figure >
   <tabular halign="center">
@@ -144,15 +144,15 @@
       <cell><m>\sim[P\vee(\sim P)]</m></cell>
     </row>
     <row>
-      <cell>T</cell>
+      <cell>V</cell>
       <cell>F</cell>
-      <cell>T</cell>
+      <cell>V</cell>
       <cell>F</cell>
     </row>
     <row>
       <cell>F</cell>
-      <cell>T</cell>
-      <cell>T</cell>
+      <cell>V</cell>
+      <cell>V</cell>
       <cell>F</cell>
     </row>
   </tabular>

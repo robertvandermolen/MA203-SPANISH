@@ -1,122 +1,122 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="sec-4-4-2-dir-example-three" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>Direct Proof Example 3</title>
+<title>Demostración directa: ejemplo 3</title>
 <introduction>
 <p>
-    The last two examples had even in the <m>{\color{red}{P}}</m> and even in the <m>{\color{blue}{Q}}</m>. 
-    In fear of students thinking this is some sort of immutable law/pattern lets change that pattern 
-    this time.
+    Los dos ejemplos anteriores tenían impar en la <m>{\color{red}{P}}</m> y par en la <m>{\color{blue}{Q}}</m>. 
+    Por temor a que los estudiantes piensen que esto es una especie de ley o patrón inmutable, cambiemos ese patrón 
+    esta vez.
 </p>
 <p>
-    <alert>Prove:</alert> For all integers <m>x</m> and <m>y</m> if <m>x</m> and <m>y</m> are both odd
-    then <m>x\cdot y</m> is odd.
+    <alert>Demuestra:</alert> Para todos los enteros <m>x</m> e <m>y</m>, si <m>x</m> e <m>y</m> son ambos impares,
+    entonces <m>x\cdot y</m> es impar.
 </p>
 
 <p></p>
-<p>Before we begin any proof we sing our song (play-along):</p>
-    <p>"What's the <m>{\color{red}{P}}</m>?"</p> 
+<p>Antes de comenzar cualquier demostración, cantamos nuestra canción (¡canta conmigo!):</p>
+    <p>“¿Cuál es la <m>{\color{red}{P}}</m>?”</p> 
     <answer>
-    <p><m>x</m> and <m>y</m> are both odd</p>
+    <p><m>x</m> e <m>y</m> son ambos impares</p>
     </answer>
-    <p>"What's the <m>{\color{blue}{Q}}</m>?"</p> 
+    <p>“¿Cuál es la <m>{\color{blue}{Q}}</m>?”</p> 
     <answer>
-    <p><m>x\cdot y</m> is odd</p>
+    <p><m>x\cdot y</m> es impar</p>
     </answer>
-    <p>"What're the definitions?" </p>
+    <p>“¿Cuáles son las definiciones?” </p>
     <answer>
-    <p>Odd (<xref ref="defn-odd"/>)!</p>
+    <p>¡Impar (<xref ref="defn-odd"/>)!</p>
     </answer>
-    <p>"Now, what to do?"</p> 
+    <p>“Y ahora, ¿qué haces tú?”</p> 
     <answer>
-    <p>A direct proof! (it is the only method we know so far)</p>
+    <p>¡Una demostración directa! (es el único método que conocemos hasta ahora)</p>
     </answer>
     
     
     <p></p>
-    <p>The Breakdown:</p>
+    <p>El desglose:</p>
     <p>
         <me>
-            {\color{orange}{\forall x,y\in\Z}}\text{ if }{\color{red}{x \text{ and }y\text{ are both odd}}}
-            \text{ then }{\color{blue}{x\cdot y \text{ is odd.}}}
+            {\color{orange}{\forall x,y\in\Z}}\text{, si }{\color{red}{x \text{ e }y\text{ son ambos impares}}}
+            \text{, entonces }{\color{blue}{x\cdot y \text{ es impar.}}}
         </me>
         
     </p>
     <p></p>
 </introduction>
 <subsection xml:id="sec-4-4-2-dir-example-three-begin" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title><m>{\color{red}{\text{The Beginning}}}</m></title>
+    <title><m>{\color{red}{\text{El comienzo}}}</m></title>
     <p>
-        We begin by taking care of our leading quantifier, <m>{\color{orange}{\forall x,y\in\Z}}</m>, 
-        trying our best to never forget <xref ref="how-to-quantifiers"/>. To do this we could use a variety of english statements to do this, 
-        for example:
+        Comenzamos ocupándonos de nuestro cuantificador inicial, <m>{\color{orange}{\forall x,y\in\Z}}</m>, 
+        haciendo todo lo posible por no olvidar nunca la <xref ref="how-to-quantifiers"/>. Para hacerlo podríamos usar varias oraciones en español, 
+        por ejemplo:
         <ul>
             <li>
                 <p>
-                    "Select two random integers <m>x</m> and <m>y</m>"
+                    “Seleccionamos al azar dos enteros <m>x</m> e <m>y</m>”
                 </p>
             </li>
 
             <li>
                 <p>
-                    "Choose two arbitrary integers <m>x</m> and <m>y</m>"
+                    “Escogemos dos enteros arbitrarios <m>x</m> e <m>y</m>”
                 </p>
             </li>
             <li>
                 <p>
-                    "Let <m>x</m> and <m>y</m> be integers"
+                    “Sean <m>x</m> e <m>y</m> enteros”
                 </p>
             </li>
         </ul>
     </p>
     <p>
-        Next, we do the <m>{\color{red}{\text{first step}}}</m> of a direct proof, that is, <m>{\color{red}{\text{assume the }P}}</m>.
-        From our song we already know this, and that is:
+        Luego damos el <m>{\color{red}{\text{primer paso}}}</m> de una demostración directa; es decir, <m>{\color{red}{\text{suponemos la }P}}</m>.
+        Por nuestra canción ya sabemos cuál es, así que escribimos:
     </p>
     <p>
-        "Assume <m>x</m> and <m>y</m> are both odd"
+        “Supongamos que <m>x</m> e <m>y</m> son ambos impares”.
     </p>
 </subsection>
 
 <subsection xml:id="sec-4-4-2-dir-example-three-muddle" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title><m>{\color{green}{\text{The Muddle}}}</m></title>
+    <title><m>{\color{green}{\text{El enredo}}}</m></title>
     <p>
-        Now, as we see in this first class of proofs so often, the only tools we really have at our disposal are the definitions from <xref ref="subsec-4-1-2-terms"/>. 
-        In this proof we have to apply a definition twice from our previous line/assumption namely: 
+        Ahora bien, como vemos tan a menudo en esta primera clase de demostraciones, las únicas herramientas que de verdad tenemos a nuestra disposición son las definiciones de la <xref ref="subsec-4-1-2-terms"/>. 
+        En esta demostración tenemos que aplicar una definición dos veces a partir de nuestra línea (suposición) anterior, a saber: 
     </p>
     <ul>
         <li>
             <p>
-                <m>x</m> is odd
+                <m>x</m> es impar
             </p>
         </li>
         <li>
             <p>
-                <m>y</m> is odd
+                <m>y</m> es impar
             </p>
         </li>
     </ul>
     <p>
-        Something that bears repeating over and over and over and over again, is to always remember <xref ref="how-to-quantifiers"/>. Right now we need to remember 
-        this because the definition of odd (<xref ref="defn-odd"/>) invokes an existential quantifier. 
-        So to apply the definition of odd for <m>x</m> we can use language like:
+        Algo que vale la pena repetir una y otra y otra y otra vez es que siempre hay que recordar la <xref ref="how-to-quantifiers"/>. Ahora mismo tenemos que recordarla 
+        porque la definición de impar (<xref ref="defn-odd"/>) invoca un cuantificador existencial. 
+        Así que, para aplicarle la definición de impar a <m>x</m>, podemos decir algo como:
     </p>
     <p>
-        "We can find an <m>a\in\Z</m> so that <m>x=2a+1</m>."
+        “Podemos encontrar un <m>a\in\Z</m> tal que <m>x=2a+1</m>”.
     </p>
     <p>
-        To use the definition of odd for our <m>y</m> we can use language like:
+        Para usar la definición de impar con nuestro <m>y</m>, podemos decir algo como:
     </p>
     <p>
-        "We can also find a <m>b\in\Z</m> so that <m>y=2b+1</m>."
+        “También podemos encontrar un <m>b\in\Z</m> tal que <m>y=2b+1</m>”.
     </p>
     <p>
-        Now that we have used our definitions we can move to our usual <m>{\color{green}{\text{muddle}}}</m> where we use some good ol' <em>college algebra</em>. 
-        In a more general look at proofs as a whole, you should keep in mind what we are trying to conclude, i.e. the <m>{\color{blue}{Q}}</m>, namely 
-        that <m>{\color{blue}{x\cdot y\text{ is odd}}}</m>. So we should calculate <m>{\color{blue}{x\cdot y}}</m>.
+        Ahora que hemos usado nuestras definiciones, podemos pasar a nuestro <m>{\color{green}{\text{enredo}}}</m> de siempre, donde usamos la vieja y confiable <em>álgebra universitaria</em>. 
+        De manera más general, en cualquier demostración debes tener presente lo que intentamos concluir, es decir, la <m>{\color{blue}{Q}}</m>; en este caso, 
+        que <m>{\color{blue}{x\cdot y\text{ es impar}}}</m>. Así que debemos calcular <m>{\color{blue}{x\cdot y}}</m>.
     </p>
     <p>
-        Calculate:
+        Calculamos:
     </p>
     <md>
         <mrow>{\color{blue}{x\cdot y}}\amp=(2a+1)\cdot(2b+1)</mrow>
@@ -126,31 +126,31 @@
 </subsection>
 
 <subsection xml:id="sec-4-4-2-dir-example-three-end" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title><m>{\color{blue}{\text{The End}}}</m></title>
+    <title><m>{\color{blue}{\text{El final}}}</m></title>
     <p>
-        From the <m>{\color{green}{\text{muddle}}}</m> we now have: <me>
+        Del <m>{\color{green}{\text{enredo}}}</m> ahora tenemos: <me>
             x\cdot y=2{\color{purple}{(2ab+a+b)}}+1
         </me>
-        Now, using the definition of odd (<xref ref="defn-odd"/>) and of course <xref ref="how-to-quantifiers"/> we can conclude from the 
-        <m>{\color{green}{\text{muddle}}}</m> that <m>x\cdot y</m> is odd, as <m>2ab</m> is an integer and thus <m>{\color{purple}{(2ab+a+b)}}</m> is an integer, and hence we have that
-        <m>x\cdot y</m> is an integer times 2 then plus one.
+        Ahora, usando la definición de impar (<xref ref="defn-odd"/>) y, por supuesto, la <xref ref="how-to-quantifiers"/>, podemos concluir a partir del 
+        <m>{\color{green}{\text{enredo}}}</m> que <m>x\cdot y</m> es impar, ya que <m>2ab</m> es un entero y, por lo tanto, <m>{\color{purple}{(2ab+a+b)}}</m> es un entero; así tenemos que
+        <m>x\cdot y</m> es un entero multiplicado por 2, más uno.
     </p>
 
    
     <p>
-        Now let's see everything written together in a single spot, with a proper wrap-up.
+        Ahora veamos todo escrito en un solo lugar, con una oración de cierre como es debido.
     </p>
     <example>
        
         
         <p>
-            <alert>Prove:</alert> For all integers <m>x</m> and <m>y</m> if <m>x</m> and <m>y</m> are both odd
-            then <m>x\cdot y</m> is odd.
+            <alert>Demuestra:</alert> Para todos los enteros <m>x</m> e <m>y</m>, si <m>x</m> e <m>y</m> son ambos impares,
+            entonces <m>x\cdot y</m> es impar.
         </p>
         <p>
-            Select two random integers <m>x</m> and <m>y</m>. Assume that <m>x</m> is odd and <m>y</m> is also odd. By definition of even
-            we can find an integer <m>a</m> so that <m>x=2a+1</m>. Also, by the definition of odd we can find an integer <m>b</m> so that 
-            <m>y=2b+1</m>. Now we calculate:
+            Seleccionamos al azar dos enteros <m>x</m> e <m>y</m>. Supongamos que <m>x</m> es impar y que <m>y</m> también es impar. Por la definición de impar,
+            podemos encontrar un entero <m>a</m> tal que <m>x=2a+1</m>. Además, por la definición de impar, podemos encontrar un entero <m>b</m> tal que 
+            <m>y=2b+1</m>. Ahora calculamos:
         </p>
         <md>
             <mrow>x\cdot y\amp=(2a+1)\cdot(2b+1)</mrow>
@@ -158,11 +158,11 @@
             <mrow>\amp=2(2ab+a+b)+1</mrow>
         </md>
         <p>
-            Now since <m>2ab+a+b</m> is an integer, we see that <m>x\cdot y</m> is odd. 
+            Ahora bien, como <m>2ab+a+b</m> es un entero, vemos que <m>x\cdot y</m> es impar. 
         </p>
         <p>
-            To summarize, since we chose arbitrary integers <m>x</m> and <m>y</m> which we assumed were both odd, respectively, by direct proof
-            we proved that for all integers <m>x</m> and <m>y</m>, if <m>x</m> is odd and <m>y</m> is odd, then <m>x\cdot y</m> is odd. <m>\square</m>
+            En resumen, como escogimos enteros arbitrarios <m>x</m> e <m>y</m> y supusimos que ambos eran impares, por demostración directa
+            hemos probado que, para todos los enteros <m>x</m> e <m>y</m>, si <m>x</m> es impar e <m>y</m> es impar, entonces <m>x\cdot y</m> es impar. <m>\square</m>
         </p>
     </example>
 </subsection>

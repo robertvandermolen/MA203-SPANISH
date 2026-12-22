@@ -1,36 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-6-1-what-we-assume" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>What We Will Use</title>
+  <title>Lo que vamos a usar</title>
   <introduction>
 <p>
-    In this chapter you can, as usual, assume anything you had in <xref ref="sec-4-1-1-what-we-assume"/>. 
+    En este capítulo puedes, como de costumbre, suponer todo lo que tenías en la <xref ref="sec-4-1-1-what-we-assume"/>. 
 </p>
 <p>
-    We will be using some constructions from your previous math courses a good bit in this chapter so we will review/establish a bit of notation before we enter this chapter.
+    En este capítulo usaremos bastante algunas construcciones de tus cursos anteriores de matemáticas, así que repasaremos y estableceremos un poco de notación antes de entrar en materia.
 </p>
 </introduction>
 <subsection xml:id="subsec-6-1-1-sum" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Summation</title>
-    <idx><h>summation</h></idx>
+    <title>Sumatoria</title>
+    <idx><h>sumatoria</h></idx>
     <p>
-        We use the summation notation to add up a collection of indexed numbers.
+        Usamos la notación de sumatoria para sumar una colección de números indexados.
         </p>
         <assemblage>
-    <title>Summation Notation</title>
+    <title>Notación de sumatoria</title>
     <p>
-        For any <m>n\in\N</m> and any collection of indexed numbers: <m>a_0,a_1,a_2,...,a_n</m>, define
+        Para cualquier <m>n\in\N</m> y cualquier colección de números indexados <m>a_0,a_1,a_2,...,a_n</m>, definimos
       <me>
             \sum_{i=0}^na_i=a_0+a_1+a_2+a_3+...+a_n
-        </me>
+        </me>.
     </p>
   </assemblage>
   <p>
-    The most basic examples arise when the <m>a_i</m> satisfy some formula with an input of <m>i</m>.
+    Los ejemplos más básicos surgen cuando los <m>a_i</m> satisfacen alguna fórmula que depende de <m>i</m>.
   </p>
   <example>
     <p>
-        Let <m>a_i=2i-1</m>, now we calculate:
+        Sea <m>a_i=2i-1</m>. Ahora calculamos:
         <md>
             <mrow>\sum_{i=0}^3a_i \amp =\sum_{i=0}^3(2i-1)</mrow>
             <mrow> \amp  =(2\cdot(0)-1)+(2\cdot(1)-1)+(2\cdot(2)-1)+(2\cdot(3)-1)</mrow> 
@@ -41,27 +41,27 @@
     </p>
   </example>
   <p>
-    The summation does not need to <em>start at 0</em>; it can start anywhere, the point is that it moves through the successors wherever it is you start, for example:
+    La sumatoria no tiene que <em>empezar en 0</em>; puede empezar en cualquier parte. Lo importante es que recorre los sucesores a partir de donde sea que empieces; por ejemplo:
     <me>
         \sum_{i=2}^5 a_i=a_2+a_3+a_4+a_5
     </me>
-    or in a more general fashion for any <m>k\in\N</m> and any <m>m\in\N</m>, with <m>k\leq m</m>,
+    o, de manera más general, para cualquier <m>k\in\N</m> y cualquier <m>m\in\N</m>, con <m>k\leq m</m>,
     <me>
         \sum_{i=k}^m a_i=a_k+a_{k+1}+a_{k+2}+...+a_m
-    </me>
+    </me>.
     
   </p>
      <p>   
-        This construction lends itself to the use of induction (the object of this chapter) so well as it has a property I like to refer to as <em>peeling off a factor</em>.
+        Esta construcción se presta tan bien al uso de la inducción (el objeto de este capítulo) porque tiene una propiedad que me gusta llamar <em>desprender un término</em>.
     </p>
     <assemblage>
-    <title>Peeling Off a Summation</title>
+    <title>Desprender términos de una sumatoria</title>
     <p>
-      Notice for any <m>k\in\N</m> and any <m>m\in\N</m>, with <m>k\leq m</m>, we can <em>peel off the first term</em>
+      Observa que, para cualquier <m>k\in\N</m> y cualquier <m>m\in\N</m>, con <m>k\leq m</m>, podemos <em>desprender el primer término</em>
     <me>
         \sum_{i=k}^m a_i=a_k+\left(\sum_{i=(k+1)}^m a_i\right)
     </me>
-    or this time <em>peeling off the last term</em>
+    o, esta vez, <em>desprender el último término</em>
     <me>
         \sum_{i=k}^m a_i=\left(\sum_{i=k}^{m-1} a_i\right)+a_m
     </me>
@@ -71,26 +71,26 @@
 </subsection>
 
 <subsection xml:id="subsec-6-1-2-times" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Product</title>
-    <idx><h>product</h></idx>
+    <title>Producto</title>
+    <idx><h>producto</h></idx>
     <p>
-        We use the product notation to multiply together a collection of indexed numbers. 
+        Usamos la notación de producto para multiplicar entre sí una colección de números indexados. 
         </p>
         <assemblage>
-    <title>Product Notation</title>
+    <title>Notación de producto</title>
     <p>
-      For all <m>n\in\N</m> and any collection of indexed numbers: <m>a_0,a_1,a_2,...,a_n</m> 
+      Para todo <m>n\in\N</m> y cualquier colección de números indexados <m>a_0,a_1,a_2,...,a_n</m>, definimos 
         <me>
             \prod_{i=0}^na_i=a_0\cdot a_1\cdot a_2\cdot a_3\cdot\text{ } ...\text{ }\cdot a_n
-        </me>
+        </me>.
     </p>
   </assemblage>
   <p>
-    Our use case of this notation will be again when <m>a_i</m> satisfy some equation in <m>i</m>.
+    De nuevo, usaremos esta notación cuando los <m>a_i</m> satisfagan alguna ecuación en <m>i</m>.
   </p>
    <example>
     <p>
-        Again, for a simple first example consider <m>a_i=2i-1</m>, now we calculate:
+        De nuevo, como primer ejemplo sencillo, considera <m>a_i=2i-1</m>. Ahora calculamos:
         <md>
             <mrow>\prod_{i=0}^3a_i \amp =\prod_{i=0}^3(2i-1)</mrow>
             <mrow> \amp  =(2\cdot(0)-1)\cdot(2\cdot(1)-1)\cdot(2\cdot(2)-1)\cdot(2\cdot(3)-1)</mrow> 
@@ -101,27 +101,27 @@
     </p>
   </example>
   <p>
-    In a similar fashion to the summation, the product does not need to <em>start at 0</em> it can start any where, the point is that it moves through the successors wherever it is you start, for example:
+    Al igual que la sumatoria, el producto no tiene que <em>empezar en 0</em>; puede empezar en cualquier parte. Lo importante es que recorre los sucesores a partir de donde sea que empieces; por ejemplo:
     <me>
         \prod_{i=2}^5 a_i=a_2\cdot a_3\cdot a_4\cdot a_5
     </me>
-    or in a more general fashion for any <m>k\in\N</m> and any <m>m\in\N</m>, with <m>k\leq m</m>,
+    o, de manera más general, para cualquier <m>k\in\N</m> y cualquier <m>m\in\N</m>, con <m>k\leq m</m>,
     <me>
         \prod_{i=k}^m a_i=a_k\cdot a_{k+1}\cdot a_{k+2}\cdot\text{ }...\text{ }\cdot a_m
-    </me>
+    </me>.
     
   </p>
     <p>
-        Just as with the summation the main characteristic we will involve is <em>peeling</em>.
+        Al igual que con la sumatoria, la característica principal que aprovecharemos es la de <em>desprender</em>.
     </p>
     <assemblage>
-    <title>Peeling Off a Product</title>
+    <title>Desprender factores de un producto</title>
     <p>
-      Notice, this time, for any <m>k\in\N</m> and any <m>m\in\N</m> with <m>k\leq m</m>, we can <em>peel off the first term</em>
+      Observa que, esta vez, para cualquier <m>k\in\N</m> y cualquier <m>m\in\N</m>, con <m>k\leq m</m>, podemos <em>desprender el primer factor</em>
     <me>
         \prod_{i=k}^m a_i=a_k\cdot\left(\prod_{i=(k+1)}^m a_i\right)
     </me>
-    or this time <em>peeling off the last term</em>
+    o, esta vez, <em>desprender el último factor</em>
     <me>
         \prod_{i=k}^m a_i=\left(\prod_{i=k}^{m-1} a_i\right)\cdot a_m
     </me>
@@ -132,24 +132,24 @@
     <title>Factorial</title>
     <idx><h>factorial</h></idx>
     <p>
-        We use the factorial notation to count the number of ways to permute a collection of objects.
+        Usamos la notación factorial para contar el número de maneras de permutar una colección de objetos.
     </p>
     <assemblage>
     <title>Factorial</title>
     <p>
-      We define
+      Definimos
         <me>
             0!=1
         </me>
-        and for any <m>n\in\N</m> with <m>n\gt 0</m> we define
+        y, para cualquier <m>n\in\N</m> con <m>n\gt 0</m>, definimos
         <me>
             n!=\prod_{i=0}^{n-1}(n-i)=n\cdot(n-1)\cdot(n-2)\cdot\text{ } ...\text{ }\cdot 1
-        </me>
+        </me>.
     </p>
   </assemblage>
     <example>
         <p>
-            For this example we will calculate some factorials:
+            En este ejemplo calcularemos algunos factoriales:
             <me>
                 2!=2\cdot1=2
             </me>
@@ -165,16 +165,19 @@
         </p>
     </example>
     <p>
-        As is the theme of this chapter, there is definitely a pattern.
+        Muy a tono con el tema de este capítulo, definitivamente hay un patrón.
     </p>
     <assemblage>
-    <title>Peeling Off a Factorial</title>
+    <title>Desprender factores de un factorial</title>
     <p>
-      For any <m>m\in\N</m> we can <em>peel off leading terms</em> of the factorial
+      Para cualquier <m>m\in\N</m>, podemos <em>desprender los primeros factores</em> del factorial
       <me>
         m!=(m)\cdot[(m-1)!]=(m\cdot(m-1))\cdot[(m-2)!]
       </me>
-      and so on.
+      y así sucesivamente.
+    </p>
+    <p>
+        En lo anterior... por supuesto, para la primera igualdad, <m>m\neq 0</m> y, para la segunda igualdad, <m>m\geq 2</m>.
     </p>
   </assemblage>
 

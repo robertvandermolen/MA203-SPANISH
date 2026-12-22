@@ -1,77 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <subsection xml:id="subsec-3-5-1-what-are-cases" xmlns:xi="http://www.w3.org/2001/XInclude">
-<title>What are Cases?</title>
+<title>¿Qué son los casos?</title>
 
 <p>
-    Unlike the example in <xref ref="sec-1-2-checking"/> where there are an unlimited amount of integers to choose from, 
-    sometimes we have a finite and more tenable collection of possibilities than we could actually check or prove in each 
-    of these situations.
+    A diferencia del ejemplo de la <xref ref="sec-1-2-checking"/>, donde hay una cantidad ilimitada de enteros para escoger, 
+    a veces tenemos una colección finita y más manejable de posibilidades, y sí podemos verificar o demostrar lo que queremos en cada una 
+    de esas situaciones.
 </p>
 
     <p>
-        The following is the basic <em>shape</em> of a proof by cases. 
+        La siguiente es la <em>forma</em> básica de una demostración por casos. 
     </p>
     <assemblage>
-        <title>Proof by Cases</title>
-        <idx><h>proof by cases</h></idx>
+        <title>Demostración por casos</title>
+        <idx><h>demostración por casos</h></idx>
         <p>
-          <alert>Case 1:</alert> a proof of the first case
+          <alert>Caso 1:</alert> una demostración del primer caso
         </p>
         <p>
-            <alert>Case 2:</alert> a proof of the second case
+            <alert>Caso 2:</alert> una demostración del segundo caso
           </p>
           <p>
             <m>\vdots</m>
           </p>
           <p>
-            <alert>Case n:</alert> a proof of the <m>n^{\text{th}}</m> case
+            <alert>Caso n:</alert> una demostración del <m>n</m>-ésimo caso
           </p>
       </assemblage>
 <p>
-    At its most basic, a proof by cases is an instance of "Assuming an Or" from <xref ref="subsec-3-5-proofs-of-or"/> where one is tasked to prove <m>(P\vee R)\implies Q</m>. We would split the problem into proving <m>P\implies Q</m> as our <em>first case</em> and then <m>R\implies Q</m> as our <em>second case</em>. For examples of this, the reader is referred to <xref ref="subsec-3-5-proofs-of-or"/>.
+    En su forma más básica, una demostración por casos es un ejemplo de “Suponer un ‘o’”, de la <xref ref="subsec-3-5-proofs-of-or"/>, donde la tarea es demostrar <m>(P\vee R)\implies Q</m>. Dividiríamos el problema en demostrar <m>P\implies Q</m> como nuestro <em>primer caso</em> y luego <m>R\implies Q</m> como nuestro <em>segundo caso</em>. Para ver ejemplos de esto, remitimos al lector a la <xref ref="subsec-3-5-proofs-of-or"/>.
 </p>
       <p>
-        Another common place proof by cases comes up is when we are trying to prove propositions in the form of:
+        Otra situación común en la que surge la demostración por casos es cuando intentamos demostrar proposiciones de la forma
         <me>
             \forall x\text{ }P(x)
         </me>
-        for some predicate <m>P(x)</m>.
-        There are many common places that proof by cases in the previous form come up, for example:
+        para algún predicado <m>P(x)</m>.
+        Hay muchas situaciones comunes en las que aparece una demostración por casos de esta última forma; por ejemplo:
         <ul>
             <li>
                 <p>
-                    <m>\forall x\in\Z</m> we have either <m>x</m> is even or <m>x</m> is odd.
+                    <m>\forall x\in\Z</m>, tenemos que <m>x</m> es par o <m>x</m> es impar.
                 </p>
             </li>
             <li>
                 <p>
-                    <m>\forall x,y\in\Z</m> either <m>x|y</m> or <m>x|(y-r)</m> for some integer <m>0\lt r\lt |x|</m> 
+                    <m>\forall x,y\in\Z</m>, con <m>x\neq 0</m>, tenemos que <m>x|y</m> o <m>x|(y-r)</m> para algún entero <m>0\lt r\lt |x|</m>. 
                 </p>
             </li>
             <li>
                 <p>
-                    <m>\forall x\in\R</m> either <m>x\geq 0</m> or <m>x\lt0</m>
+                    <m>\forall x\in\R</m>, tenemos que <m>x\geq 0</m> o <m>x\lt0</m>.
                 </p>
             </li>
         </ul>
     </p>
         <p>
-            We have already proven that the first point is true in <xref ref="lem-odd-not-even"/>. For the second point, a more general result, we provide the following lemma.
+            Ya hemos demostrado que el primer punto es verdadero en el <xref ref="lem-odd-not-even"/>. Para el segundo punto, un resultado más general, presentamos el siguiente lema.
         </p>
         <lemma xml:id="lem-remainders">
             <statement>
                 <p>
-                    For any two integers <m>x</m> and <m>y</m>, there exists an <m>r\in\Z</m> such that <m>0\leq r\lt |x|</m> and <m>x|(y-r)</m>
+                    Para cualesquiera dos enteros <m>x</m> e <m>y</m>, con <m>x\neq 0</m>, existe un único <m>r\in\Z</m> tal que <m>0\leq r\lt |x|</m> y <m>x|(y-r)</m>.
                 </p>
             </statement>
         </lemma>
         <proof>
             <p>
-                Let <m>x</m> and <m>y</m> be integers. By the division algorithm from <xref ref="sec-4-1-1-what-we-assume"/>
-                we can find <m>q,r\in\Z</m> such that <m>0\leq r\lt |x|</m> and <m>y=qx+r</m>. Hence subtracting both sides
-                by <m>r</m> we get <m>y-r=qx</m>. Since <m>q</m> is an integer by the definition of divides (<xref ref="defn-divides"/>)
-                we have that <m>x|(y-r)</m>.  
+                Sean <m>x</m> e <m>y</m> enteros con <m>x\neq 0</m>. Por el algoritmo de la división de la <xref ref="sec-4-1-1-what-we-assume"/>, 
+                podemos encontrar <m>q,r\in\Z</m> tales que <m>0\leq r\lt |x|</m> e <m>y=qx+r</m>. Así, al restar 
+                <m>r</m> de ambos lados, obtenemos <m>y-r=qx</m>. Como <m>q</m> es un entero, por la definición de divisibilidad (<xref ref="defn-divides"/>), 
+                tenemos que <m>x|(y-r)</m>.
+            </p>
+            <p>
+                Para ver que <m>r</m> es único, supongamos que algún <m>t\in\Z</m> también satisface <m>0\leq t\lt |x|</m> y <m>x|(y-t)</m>.
+                Por la definición de divisibilidad, podemos encontrar un entero <m>p</m> tal que <m>y-t=px</m> y, por lo tanto, <m>y=px+t</m>.
+                Pero el residuo en el algoritmo de la división es único; por lo tanto, <m>t=r</m>.
             </p>
         </proof>
     
